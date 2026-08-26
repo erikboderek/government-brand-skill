@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "Texas",
+    "abbreviation": "TX"
+  },
+  "state": {
+    "name": "Texas",
+    "abbreviation": "TX"
+  },
+  "color": {
+    "primary": "#1A3A5C",
+    "secondary": "#1F5C8B",
+    "accent": "#BF0A30",
+    "background": "#FFFFFF",
+    "surface": "#F0F4F8",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#CCCCCC"
+  },
+  "typography": {
+    "font-heading": "Source Sans Pro, Helvetica, Arial, sans-serif",
+    "font-body": "Source Sans Pro, Helvetica, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://texas.gov",
+    "source": "gov-website",
+    "notes": "Texas Design System (launched 2025, mandated by HB 5195). Dark navy #1A3A5C header/primary. Lone Star flag red #BF0A30 accent. 37 ready-to-use components. Source Sans Pro primary typeface on Texas.gov. WCAG 2.2 AA required."
+  }
+}

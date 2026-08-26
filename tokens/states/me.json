@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "Maine",
+    "abbreviation": "ME"
+  },
+  "state": {
+    "name": "Maine",
+    "abbreviation": "ME"
+  },
+  "color": {
+    "primary": "#003087",
+    "secondary": "#006838",
+    "accent": "#FFFFFF",
+    "background": "#FFFFFF",
+    "surface": "#F0F4F8",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#CCCCCC"
+  },
+  "typography": {
+    "font-heading": "Open Sans, Arial, sans-serif",
+    "font-body": "Open Sans, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://maine.gov",
+    "source": "inferred",
+    "notes": "Maine.gov navy blue primary, pine/forest green secondary (Pine Tree State). State seal features the North Star pine. Open Sans on Maine state properties."
+  }
+}

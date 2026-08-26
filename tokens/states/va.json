@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "Virginia",
+    "abbreviation": "VA"
+  },
+  "state": {
+    "name": "Virginia",
+    "abbreviation": "VA"
+  },
+  "color": {
+    "primary": "#004C97",
+    "secondary": "#002D62",
+    "accent": "#CE1126",
+    "background": "#FFFFFF",
+    "surface": "#EEF4FA",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#CCCCCC"
+  },
+  "typography": {
+    "font-heading": "Open Sans, Arial, sans-serif",
+    "font-body": "Open Sans, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://www.developer.virginia.gov",
+    "source": "official-brand-guide",
+    "notes": "Commonwealth Design System (developer.virginia.gov). Primary navy #004C97 per Commonwealth style guide. Red #CE1126 from state flag (Virtus figure). Figma, Sketch, and Adobe XD design files available. Open Sans on Commonwealth digital properties."
+  }
+}

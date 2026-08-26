@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "Illinois",
+    "abbreviation": "IL"
+  },
+  "state": {
+    "name": "Illinois",
+    "abbreviation": "IL"
+  },
+  "color": {
+    "primary": "#00558A",
+    "secondary": "#003F78",
+    "accent": "#C8102E",
+    "background": "#FFFFFF",
+    "surface": "#F0F4F8",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#CCCCCC"
+  },
+  "typography": {
+    "font-heading": "Lato, Arial, sans-serif",
+    "font-body": "Lato, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://illinois.gov",
+    "source": "gov-website",
+    "notes": "Illinois Design Framework. Medium-dark state blue #00558A consistently used in nav/header across il.gov. Accent red #C8102E from state flag. Lato is the primary typeface on Illinois state digital properties. IITAA 2.1 accessibility compliance enforced."
+  }
+}

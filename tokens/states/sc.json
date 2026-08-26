@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "South Carolina",
+    "abbreviation": "SC"
+  },
+  "state": {
+    "name": "South Carolina",
+    "abbreviation": "SC"
+  },
+  "color": {
+    "primary": "#003087",
+    "secondary": "#004B87",
+    "accent": "#FFFFFF",
+    "background": "#FFFFFF",
+    "surface": "#F0F4F8",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#CCCCCC"
+  },
+  "typography": {
+    "font-heading": "Open Sans, Arial, sans-serif",
+    "font-body": "Open Sans, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://sc.gov",
+    "source": "inferred",
+    "notes": "South Carolina.gov navy blue primary from state flag (Palmetto tree and crescent on deep indigo blue). No public design system. Open Sans on SC digital properties."
+  }
+}

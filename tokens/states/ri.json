@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "Rhode Island",
+    "abbreviation": "RI"
+  },
+  "state": {
+    "name": "Rhode Island",
+    "abbreviation": "RI"
+  },
+  "color": {
+    "primary": "#003087",
+    "secondary": "#0062A3",
+    "accent": "#F0C040",
+    "background": "#FFFFFF",
+    "surface": "#EEF4FA",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#CCCCCC"
+  },
+  "typography": {
+    "font-heading": "Open Sans, Arial, sans-serif",
+    "font-body": "Open Sans, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://ri.gov",
+    "source": "inferred",
+    "notes": "Rhode Island bespoke design system (100+ agencies). Navy blue primary, gold from state flag (white with blue anchor and gold stars). Open Sans observed. Office of Digital Excellence redesigned platforms launched Jan 2025."
+  }
+}

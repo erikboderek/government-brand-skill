@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Missouri Department of Motor Vehicles — Logo Specification</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    color-scheme: light;
+    --space-1: 8px;
+    --space-2: 16px;
+    --space-3: 24px;
+    --space-4: 32px;
+    --space-6: 48px;
+    --border: #e0e0e0;
+    --text-primary: #1a1a1a;
+    --text-secondary: #555;
+    --text-meta: #888;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Open Sans', Helvetica, Arial, sans-serif;
+    background: #fafafa;
+    color: var(--text-primary);
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .page-wrap { max-width: 1040px; margin: 0 auto; padding: var(--space-6) var(--space-4); }
+
+  .doc-header { margin-bottom: var(--space-6); border-bottom: 2px solid var(--border); padding-bottom: var(--space-3); }
+  .doc-header h1 { font-size: 20px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--text-primary); }
+  .doc-meta { margin-top: var(--space-1); font-size: 13px; color: var(--text-secondary); display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+
+  .token-pill {
+    display: inline-flex; align-items: center; gap: 5px;
+    background: #fff; border: 1px solid var(--border);
+    border-radius: 20px; padding: 3px 10px;
+    font-size: 12px; color: var(--text-secondary);
+  }
+  .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; }
+
+  .variant-section { margin-bottom: var(--space-6); }
+  .variant-header { margin-bottom: var(--space-3); }
+  .variant-label { font-size: 12px; font-weight: 600; color: var(--text-primary); }
+  .variant-note { font-size: 11px; color: #888; margin-top: 3px; }
+
+  .swatch-row { display: flex; gap: var(--space-3); flex-wrap: wrap; }
+  .swatch-col { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  .swatch-bg { border-radius: 8px; border: 1px solid var(--border); padding: var(--space-3) var(--space-4); display: flex; align-items: center; justify-content: center; min-width: 200px; }
+  .swatch-bg.transparent { background: repeating-conic-gradient(#ddd 0% 25%, #fff 0% 50%) 0 0 / 12px 12px; }
+  .swatch-footer { text-align: center; }
+  .swatch-bg-label { font-size: 12px; font-weight: 600; color: var(--text-secondary); }
+  .dl-label { font-size: 11px; color: #27ae60; font-weight: 600; display: none; margin-top: 2px; }
+  .btn-download {
+    margin-top: 5px;
+    display: inline-block;
+    padding: 5px 14px;
+    font-size: 11px; font-weight: 600;
+    border: 1px solid #003087;
+    color: #003087;
+    background: transparent;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: background 0.15s, color 0.15s;
+  }
+  .btn-download:hover { background: #003087; color: #fff; }
+
+  .section-rule { border: none; border-top: 1px solid #e0e0e0; margin: var(--space-6) 0; }
+
+  .v06-row { display: flex; gap: var(--space-4); flex-wrap: wrap; }
+  .v06-block { }
+  .v06-sub-label { font-size: 11px; font-weight: 600; color: var(--text-secondary); margin-bottom: var(--space-1); }
+
+  .export-bar { margin-top: var(--space-6); padding-top: var(--space-4); border-top: 2px solid var(--border); display: flex; align-items: center; gap: var(--space-2); }
+  .btn-export-all {
+    padding: 9px 22px;
+    background: #003087; color: #fff;
+    border: none; border-radius: 5px;
+    font-size: 13px; font-weight: 600;
+    cursor: pointer; font-family: inherit;
+    transition: background 0.15s;
+  }
+  .btn-export-all:hover { background: #002070; }
+  .export-note { font-size: 12px; color: #888; }
+</style>
+</head>
+<body>
+<div class="page-wrap">
+
+  <div class="doc-header">
+    <h1>Missouri Department of Motor Vehicles — Logo Specification</h1>
+    <div class="doc-meta">
+      Lockup study · 6 variants · <a href="https://mo.gov" target="_blank" style="color:#003087;text-decoration:none;font-weight:500;">Missouri Brand Standards ↗</a>
+      <span class="token-pill"><span class="dot" style="background:#003087;"></span> #003087 primary</span>
+      <span class="token-pill"><span class="dot" style="background:#C8102E;"></span> #C8102E secondary</span>
+      <span class="token-pill"><span class="dot" style="background:#F0C040;"></span> #F0C040 accent</span>
+      <span class="token-pill"><a href="https://fonts.google.com/specimen/Open+Sans" target="_blank" style="color:inherit;text-decoration:none;">Open Sans ↗</a></span>
+    </div>
+  </div>
+
+  <!-- V01 -->
+  <!-- MISSOURI: 8×43=344 → LEFT_COL_WIDTH=344 RULE_X=356 RIGHT_COL_X=370 VB_W=620 -->
+  <div class="variant-section">
+    <div class="variant-header">
+      <div class="variant-label">V01 — Two-column horizontal lockup</div>
+      <div class="variant-note">Full state name | red rule | department stacked. Min width: 320px.</div>
+    </div>
+    <div class="swatch-row">
+      <!-- White background -->
+      <div class="swatch-col">
+        <div class="swatch-bg" style="background:#fff;">
+          <svg id="v01-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 80" width="310" height="40" role="img" aria-label="Missouri DMV logo on white">
+            <text x="0" y="62" font-family="'Open Sans',sans-serif" font-size="60" font-weight="700" fill="#003087" letter-spacing="-1">MISSOURI</text>
+            <rect x="356" y="8" width="3" height="64" fill="#C8102E"/>
+            <text x="370" y="30" font-family="'Open Sans',sans-serif" font-size="17" font-weight="300" fill="#003087">DEPARTMENT OF</text>
+            <text x="370" y="58" font-family="'Open Sans',sans-serif" font-size="24" font-weight="700" fill="#C8102E">MOTOR VEHICLES</text>
+            <rect x="370" y="68" width="220" height="3" fill="#F0C040"/>
+          </svg>
+        </div>
+        <div class="swatch-footer">
+          <div class="swatch-bg-label">White</div>
+          <div class="dl-label" id="dl-v01-white">Downloaded</div>
+          <button class="btn-download" onclick="download('v01-white','MoDMV-v01-white.svg')">Download</button>
+        </div>
+      </div>
+      <!-- Navy background -->
+      <div class="swatch-col">
+        <div class="swatch-bg" style="background:#003087;">
+          <svg id="v01-navy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 80" width="310" height="40" role="img" aria-label="Missouri DMV logo on navy">
+            <text x="0" y="62" font-family="'Open Sans',sans-serif" font-size="60" font-weight="700" fill="#FFFFFF" letter-spacing="-1">MISSOURI</text>
+            <rect x="356" y="8" width="3" height="64" fill="#F0C040"/>
+            <text x="370" y="30" font-family="'Open Sans',sans-serif" font-size="17" font-weight="300" fill="rgba(255,255,255,0.75)">DEPARTMENT OF</text>
+            <text x="370" y="58" font-family="'Open Sans',sans-serif" font-size="24" font-weight="700" fill="#F0C040">MOTOR VEHICLES</text>
+            <rect x="370" y="68" width="220" height="3" fill="#C8102E"/>
+          </svg>
+        </div>
+        <div class="swatch-footer">
+          <div class="swatch-bg-label">Navy (#003087)</div>
+          <div class="dl-label" id="dl-v01-navy">Downloaded</div>
+          <button class="btn-download" onclick="download('v01-navy','MoDMV-v01-navy.svg')">Download</button>
+        </div>
+      </div>
+      <!-- Transparent background -->
+      <div class="swatch-col">
+        <div class="swatch-bg transparent">
+          <svg id="v01-transparent" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 80" width="310" height="40" role="img" aria-label="Missouri DMV logo transparent">
+            <text x="0" y="62" font-family="'Open Sans',sans-serif" font-size="60" font-weight="700" fill="#003087" letter-spacing="-1">MISSOURI</text>
+            <rect x="356" y="8" width="3" height="64" fill="#C8102E"/>
+            <text x="370" y="30" font-family="'Open Sans',sans-serif" font-size="17" font-weight="300" fill="#003087">DEPARTMENT OF</text>
+            <text x="370" y="58" font-family="'Open Sans',sans-serif" font-size="24" font-weight="700" fill="#C8102E">MOTOR VEHICLES</text>
+            <rect x="370" y="68" width="220" height="3" fill="#F0C040"/>
+          </svg>
+        </div>
+        <div class="swatch-footer">
+          <div class="swatch-bg-label">Transparent</div>
+          <div class="dl-label" id="dl-v01-transparent">Downloaded</div>
+          <button class="btn-download" onclick="download('v01-transparent','MoDMV-v01-transparent.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="section-rule">
+
+  <!-- V02 -->
+  <div class="variant-section">
+    <div class="variant-header">
+      <div class="variant-label">V02 — Road/transport icon badge</div>
+      <div class="variant-note">Gold chevron road icon + navy badge with "MO". Full wordmark right. Min width: 260px.</div>
+    </div>
+    <div class="swatch-row">
+      <div class="swatch-col">
+        <div class="swatch-bg" style="background:#fff;">
+          <svg id="v02-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 72" width="300" height="43" role="img" aria-label="Missouri DMV badge logo on white">
+            <!-- Navy square badge -->
+            <rect x="0" y="0" width="72" height="72" rx="8" fill="#003087"/>
+            <!-- Road chevron icon in gold -->
+            <polygon points="36,12 56,28 50,28 50,54 22,54 22,28 16,28" fill="none" stroke="#F0C040" stroke-width="3" stroke-linejoin="round"/>
+            <line x1="36" y1="28" x2="36" y2="54" stroke="#F0C040" stroke-width="2" stroke-dasharray="4,3"/>
+            <!-- MO letters -->
+            <text x="36" y="46" font-family="'Open Sans',sans-serif" font-size="22" font-weight="900" fill="#F0C040" text-anchor="middle">MO</text>
+            <!-- Wordmark right -->
+            <text x="88" y="30" font-family="'Open Sans',sans-serif" font-size="26" font-weight="700" fill="#003087">MISSOURI</text>
+            <text x="88" y="58" font-family="'Open Sans',sans-serif" font-size="18" font-weight="600" fill="#C8102E">MOTOR VEHICLES</text>
+          </svg>
+        </div>
+        <div class="swatch-footer">
+          <div class="swatch-bg-label">White</div>
+          <div class="dl-label" id="dl-v02-white">Downloaded</div>
+          <button class="btn-download" onclick="download('v02-white','MoDMV-v02-white.svg')">Download</button>
+        </div>
+      </div>
+      <div class="swatch-col">
+        <div class="swatch-bg" style="background:#003087;">
+          <svg id="v02-navy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 72" width="300" height="43" role="img" aria-label="Missouri DMV badge logo on navy">
+            <!-- Badge with accent border -->
+            <rect x="0" y="0" width="72" height="72" rx="8" fill="#F0C040"/>
+            <polygon points="36,12 56,28 50,28 50,54 22,54 22,28 16,28" fill="none" stroke="#003087" stroke-width="3" stroke-linejoin="round"/>
+            <line x1="36" y1="28" x2="36" y2="54" stroke="#003087" stroke-width="2" stroke-dasharray="4,3"/>
+            <text x="36" y="46" font-family="'Open Sans',sans-serif" font-size="22" font-weight="900" fill="#003087" text-anchor="middle">MO</text>
+            <text x="88" y="30" font-family="'Open Sans',sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">MISSOURI</text>
+            <text x="88" y="58" font-family="'Open Sans',sans-serif" font-size="18" font-weight="600" fill="#F0C040">MOTOR VEHICLES</text>
+          </svg>
+        </div>
+        <div class="swatch-footer">
+          <div class="swatch-bg-label">Navy (#003087)</div>
+          <div class="dl-label" id="dl-v02-navy">Downloaded</div>
+          <button class="btn-download" onclick="download('v02-navy','MoDMV-v02-navy.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="section-rule">
+
+  <!-- V03 -->
+  <div class="variant-section">
+    <div class="variant-header">
+      <div class="variant-label">V03 — All-caps stacked wordmark</div>
+      <div class="variant-note">Pure type. Gold rule separator. Min width: 240px.</div>
+    </div>
+    <div class="swatch-row">
+      <div class="swatch-col">
+        <div class="swatch-bg" style="background:#fff; min-width:280px;">
+          <svg id="v03-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" width="280" height="70" role="img" aria-label="Missouri DMV stacked logo on white">
+            <text x="0" y="56" font-family="'Open Sans',sans-serif" font-size="64" font-weight="900" fill="#003087" letter-spacing="-2">MISSOURI</text>
+            <rect x="0" y="64" width="380" height="4" fill="#F0C040"/>
+            <text x="0" y="90" font-family="'Open Sans',sans-serif" font-size="16" font-weight="300" fill="#C8102E" letter-spacing="4">DEPARTMENT OF MOTOR VEHICLES</text>
+          </svg>
+        </div>
+        <div class="swatch-footer">
+          <div class="swatch-bg-label">White</div>
+          <div class="dl-label" id="dl-v03-white">Downloaded</div>
+          <button class="btn-download" onclick="download('v03-white','MoDMV-v03-white.svg')">Download</button>
+        </div>
+      </div>
+      <div class="swatch-col">
+        <div class="swatch-bg" style="background:#003087; min-width:280px;">
+          <svg id="v03-navy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" width="280" height="70" role="img" aria-label="Missouri DMV stacked logo on navy">
+            <text x="0" y="56" font-family="'Open Sans',sans-serif" font-size="64" font-weight="900" fill="#FFFFFF" letter-spacing="-2">MISSOURI</text>
+            <rect x="0" y="64" width="380" height="4" fill="#F0C040"/>
+            <text x="0" y="90" font-family="'Open Sans',sans-serif" font-size="16" font-weight="300" fill="rgba(255,255,255,0.85)" letter-spacing="4">DEPARTMENT OF MOTOR VEHICLES</text>
+          </svg>
+        </div>
+        <div class="swatch-footer">
+          <div class="swatch-bg-label">Navy (#003087)</div>
+          <div class="dl-label" id="dl-v03-navy">Downloaded</div>
+          <button class="btn-download" onclick="download('v03-navy','MoDMV-v03-navy.svg')">Download</button>
+        </div>
+      </div>
+      <div class="swatch-col">
+        <div class="swatch-bg transparent" style="min-width:280px;">
+          <svg id="v03-transparent" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" width="280" height="70" role="img" aria-label="Missouri DMV stacked logo transparent">
+            <text x="0" y="56" font-family="'Open Sans',sans-serif" font-size="64" font-weight="900" fill="#003087" letter-spacing="-2">MISSOURI</text>
+            <rect x="0" y="64" width="380" height="4" fill="#F0C040"/>
+            <text x="0" y="90" font-family="'Open Sans',sans-serif" font-size="16" font-weight="300" fill="#C8102E" letter-spacing="4">DEPARTMENT OF MOTOR VEHICLES</text>
+          </svg>
+        </div>
+        <div class="swatch-footer">
+          <div class="swatch-bg-label">Transparent</div>
+          <div class="dl-label" id="dl-v03-transparent">Downloaded</div>
+          <button class="btn-download" onclick="download('v03-transparent','MoDMV-v03-transparent.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="section-rule">
+
+  <!-- V04 -->
+  <!-- MISSOURI at 36px: 8×26=208 → LEFT_COL_WIDTH=208 RULE_X=220 RIGHT_COL_X=234 VB_W=234+200+20=454 -->
+  <div class="variant-section">
+    <div class="variant-header">
+      <div class="variant-label">V04 — Compact nav lockup (40px height)</div>
+      <div class="variant-note">Scaled to 40px nav bar height. Min width: 300px.</div>
+    </div>
+    <div class="swatch-row">
+      <div class="swatch-col">
+        <div class="swatch-bg" style="background:#fff; padding: 8px 16px;">
+          <svg id="v04-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 454 40" width="340" height="30" role="img" aria-label="Missouri DMV compact nav logo on white">
+            <text x="0" y="32" font-family="'Open Sans',sans-serif" font-size="36" font-weight="700" fill="#003087" letter-spacing="-0.5">MISSOURI</text>
+            <rect x="220" y="4" width="2" height="32" fill="#C8102E"/>
+            <text x="234" y="16" font-family="'Open Sans',sans-serif" font-size="10" font-weight="300" fill="#003087" letter-spacing="0.5">DEPARTMENT OF</text>
+            <text x="234" y="33" font-family="'Open Sans',sans-serif" font-size="13" font-weight="700" fill="#C8102E">MOTOR VEHICLES</text>
+          </svg>
+        </div>
+        <div class="swatch-footer">
+          <div class="swatch-bg-label">White</div>
+          <div class="dl-label" id="dl-v04-white">Downloaded</div>
+          <button class="btn-download" onclick="download('v04-white','MoDMV-v04-white.svg')">Download</button>
+        </div>
+      </div>
+      <div class="swatch-col">
+        <div class="swatch-bg" style="background:#003087; padding: 8px 16px;">
+          <svg id="v04-navy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 454 40" width="340" height="30" role="img" aria-label="Missouri DMV compact nav logo on navy">
+            <text x="0" y="32" font-family="'Open Sans',sans-serif" font-size="36" font-weight="700" fill="#FFFFFF" letter-spacing="-0.5">MISSOURI</text>
+            <rect x="220" y="4" width="2" height="32" fill="#F0C040"/>
+            <text x="234" y="16" font-family="'Open Sans',sans-serif" font-size="10" font-weight="300" fill="rgba(255,255,255,0.7)" letter-spacing="0.5">DEPARTMENT OF</text>
+            <text x="234" y="33" font-family="'Open Sans',sans-serif" font-size="13" font-weight="700" fill="#F0C040">MOTOR VEHICLES</text>
+          </svg>
+        </div>
+        <div class="swatch-footer">
+          <div class="swatch-bg-label">Navy (#003087)</div>
+          <div class="dl-label" id="dl-v04-navy">Downloaded</div>
+          <button class="btn-download" onclick="download('v04-navy','MoDMV-v04-navy.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="section-rule">
+
+  <!-- V05 -->
+  <div class="variant-section">
+    <div class="variant-header">
+      <div class="variant-label">V05 — Department name only (no state name)</div>
+      <div class="variant-note">Left navy rule as brand anchor. Sub-pages, LWC headers. Min width: 200px.</div>
+    </div>
+    <div class="swatch-row">
+      <div class="swatch-col">
+        <div class="swatch-bg" style="background:#fff; min-width:240px;">
+          <svg id="v05-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 80" width="255" height="60" role="img" aria-label="Missouri DMV dept-only logo on white">
+            <rect x="0" y="0" width="5" height="80" fill="#003087"/>
+            <text x="20" y="38" font-family="'Open Sans',sans-serif" font-size="32" font-weight="700" fill="#003087">Motor Vehicles</text>
+            <text x="20" y="58" font-family="'Open Sans',sans-serif" font-size="14" font-weight="300" fill="#003087" letter-spacing="5">DEPARTMENT</text>
+            <rect x="20" y="65" width="200" height="2" fill="#C8102E"/>
+            <rect x="20" y="70" width="120" height="2" fill="#F0C040"/>
+          </svg>
+        </div>
+        <div class="swatch-footer">
+          <div class="swatch-bg-label">White</div>
+          <div class="dl-label" id="dl-v05-white">Downloaded</div>
+          <button class="btn-download" onclick="download('v05-white','MoDMV-v05-white.svg')">Download</button>
+        </div>
+      </div>
+      <div class="swatch-col">
+        <div class="swatch-bg" style="background:#003087; min-width:240px;">
+          <svg id="v05-navy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 80" width="255" height="60" role="img" aria-label="Missouri DMV dept-only logo on navy">
+            <rect x="0" y="0" width="5" height="80" fill="#F0C040"/>
+            <text x="20" y="38" font-family="'Open Sans',sans-serif" font-size="32" font-weight="700" fill="#FFFFFF">Motor Vehicles</text>
+            <text x="20" y="58" font-family="'Open Sans',sans-serif" font-size="14" font-weight="300" fill="rgba(255,255,255,0.7)" letter-spacing="5">DEPARTMENT</text>
+            <rect x="20" y="65" width="200" height="2" fill="#F0C040"/>
+            <rect x="20" y="70" width="120" height="2" fill="#C8102E"/>
+          </svg>
+        </div>
+        <div class="swatch-footer">
+          <div class="swatch-bg-label">Navy (#003087)</div>
+          <div class="dl-label" id="dl-v05-navy">Downloaded</div>
+          <button class="btn-download" onclick="download('v05-navy','MoDMV-v05-navy.svg')">Download</button>
+        </div>
+      </div>
+      <div class="swatch-col">
+        <div class="swatch-bg transparent" style="min-width:240px;">
+          <svg id="v05-transparent" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 80" width="255" height="60" role="img" aria-label="Missouri DMV dept-only logo transparent">
+            <rect x="0" y="0" width="5" height="80" fill="#003087"/>
+            <text x="20" y="38" font-family="'Open Sans',sans-serif" font-size="32" font-weight="700" fill="#003087">Motor Vehicles</text>
+            <text x="20" y="58" font-family="'Open Sans',sans-serif" font-size="14" font-weight="300" fill="#003087" letter-spacing="5">DEPARTMENT</text>
+            <rect x="20" y="65" width="200" height="2" fill="#C8102E"/>
+            <rect x="20" y="70" width="120" height="2" fill="#F0C040"/>
+          </svg>
+        </div>
+        <div class="swatch-footer">
+          <div class="swatch-bg-label">Transparent</div>
+          <div class="dl-label" id="dl-v05-transparent">Downloaded</div>
+          <button class="btn-download" onclick="download('v05-transparent','MoDMV-v05-transparent.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="section-rule">
+
+  <!-- V06 -->
+  <div class="variant-section">
+    <div class="variant-header">
+      <div class="variant-label">V06 — State abbreviation variants (three sub-variants)</div>
+      <div class="variant-note">V06a: type-only monogram (min 80px) · V06b: filled badge (min 48px) · V06c: circle mark (min 32px)</div>
+    </div>
+    <div class="v06-row">
+
+      <!-- V06a -->
+      <div class="v06-block">
+        <div class="v06-sub-label">V06a — Bold type monogram</div>
+        <div style="display:flex; gap:12px; margin-top:8px;">
+          <div class="swatch-col">
+            <div class="swatch-bg" style="background:#fff; min-width:120px; padding:16px;">
+              <svg id="v06a-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="80" height="80" role="img" aria-label="MO monogram on white">
+                <text x="50" y="66" font-family="'Open Sans',sans-serif" font-size="72" font-weight="900" fill="#003087" text-anchor="middle">MO</text>
+                <text x="50" y="88" font-family="'Open Sans',sans-serif" font-size="11" font-weight="500" fill="#C8102E" text-anchor="middle" letter-spacing="3">MOTOR VEHICLES</text>
+              </svg>
+            </div>
+            <div class="swatch-footer">
+              <div class="swatch-bg-label">White</div>
+              <div class="dl-label" id="dl-v06a-white">Downloaded</div>
+              <button class="btn-download" onclick="download('v06a-white','MoDMV-v06a-white.svg')">Download</button>
+            </div>
+          </div>
+          <div class="swatch-col">
+            <div class="swatch-bg" style="background:#003087; min-width:120px; padding:16px;">
+              <svg id="v06a-navy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="80" height="80" role="img" aria-label="MO monogram on navy">
+                <text x="50" y="66" font-family="'Open Sans',sans-serif" font-size="72" font-weight="900" fill="#FFFFFF" text-anchor="middle">MO</text>
+                <text x="50" y="88" font-family="'Open Sans',sans-serif" font-size="11" font-weight="500" fill="#F0C040" text-anchor="middle" letter-spacing="3">MOTOR VEHICLES</text>
+              </svg>
+            </div>
+            <div class="swatch-footer">
+              <div class="swatch-bg-label">Navy (#003087)</div>
+              <div class="dl-label" id="dl-v06a-navy">Downloaded</div>
+              <button class="btn-download" onclick="download('v06a-navy','MoDMV-v06a-navy.svg')">Download</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- V06b -->
+      <div class="v06-block">
+        <div class="v06-sub-label">V06b — Filled rectangle badge</div>
+        <div style="display:flex; gap:12px; margin-top:8px;">
+          <div class="swatch-col">
+            <div class="swatch-bg" style="background:#fff; min-width:220px; padding:16px;">
+              <svg id="v06b-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" width="208" height="51" role="img" aria-label="MO badge on white">
+                <rect x="0" y="0" width="100" height="64" rx="6" fill="#003087"/>
+                <text x="50" y="46" font-family="'Open Sans',sans-serif" font-size="42" font-weight="900" fill="#F0C040" text-anchor="middle">MO</text>
+                <text x="116" y="30" font-family="'Open Sans',sans-serif" font-size="11" font-weight="300" fill="#003087" letter-spacing="1">MISSOURI</text>
+                <text x="116" y="50" font-family="'Open Sans',sans-serif" font-size="14" font-weight="600" fill="#003087">MOTOR VEHICLES</text>
+              </svg>
+            </div>
+            <div class="swatch-footer">
+              <div class="swatch-bg-label">White</div>
+              <div class="dl-label" id="dl-v06b-white">Downloaded</div>
+              <button class="btn-download" onclick="download('v06b-white','MoDMV-v06b-white.svg')">Download</button>
+            </div>
+          </div>
+          <div class="swatch-col">
+            <div class="swatch-bg" style="background:#003087; min-width:220px; padding:16px;">
+              <svg id="v06b-navy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" width="208" height="51" role="img" aria-label="MO badge on navy">
+                <rect x="0" y="0" width="100" height="64" rx="6" fill="#F0C040"/>
+                <text x="50" y="46" font-family="'Open Sans',sans-serif" font-size="42" font-weight="900" fill="#003087" text-anchor="middle">MO</text>
+                <text x="116" y="30" font-family="'Open Sans',sans-serif" font-size="11" font-weight="300" fill="rgba(255,255,255,0.7)" letter-spacing="1">MISSOURI</text>
+                <text x="116" y="50" font-family="'Open Sans',sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">MOTOR VEHICLES</text>
+              </svg>
+            </div>
+            <div class="swatch-footer">
+              <div class="swatch-bg-label">Navy (#003087)</div>
+              <div class="dl-label" id="dl-v06b-navy">Downloaded</div>
+              <button class="btn-download" onclick="download('v06b-navy','MoDMV-v06b-navy.svg')">Download</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- V06c -->
+      <div class="v06-block">
+        <div class="v06-sub-label">V06c — Circle mark</div>
+        <div style="display:flex; gap:12px; margin-top:8px;">
+          <div class="swatch-col">
+            <div class="swatch-bg" style="background:#fff; min-width:110px; padding:16px;">
+              <svg id="v06c-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="80" height="80" role="img" aria-label="MO circle mark on white">
+                <circle cx="50" cy="50" r="44" fill="none" stroke="#003087" stroke-width="3"/>
+                <text x="50" y="60" font-family="'Open Sans',sans-serif" font-size="26" font-weight="900" fill="#003087" text-anchor="middle">MO</text>
+                <circle cx="50" cy="88" r="4" fill="#F0C040"/>
+                <line x1="30" y1="72" x2="70" y2="72" stroke="#003087" stroke-width="1.5" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="swatch-footer">
+              <div class="swatch-bg-label">White</div>
+              <div class="dl-label" id="dl-v06c-white">Downloaded</div>
+              <button class="btn-download" onclick="download('v06c-white','MoDMV-v06c-white.svg')">Download</button>
+            </div>
+          </div>
+          <div class="swatch-col">
+            <div class="swatch-bg" style="background:#003087; min-width:110px; padding:16px;">
+              <svg id="v06c-navy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="80" height="80" role="img" aria-label="MO circle mark on navy">
+                <circle cx="50" cy="50" r="44" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+                <text x="50" y="60" font-family="'Open Sans',sans-serif" font-size="26" font-weight="900" fill="#FFFFFF" text-anchor="middle">MO</text>
+                <circle cx="50" cy="88" r="4" fill="#F0C040"/>
+                <line x1="30" y1="72" x2="70" y2="72" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <div class="swatch-footer">
+              <div class="swatch-bg-label">Navy (#003087)</div>
+              <div class="dl-label" id="dl-v06c-navy">Downloaded</div>
+              <button class="btn-download" onclick="download('v06c-navy','MoDMV-v06c-navy.svg')">Download</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Export bar -->
+  <div class="export-bar">
+    <button class="btn-export-all" onclick="dlAll()">Export all SVGs</button>
+    <span class="export-note">Files named MoDMV-[variant]-[background].svg</span>
+  </div>
+
+</div>
+
+<script>
+function dl(id, name) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  const blob = new Blob([el.outerHTML], {type:'image/svg+xml'});
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; a.click();
+}
+function download(svgId, filename) {
+  dl(svgId, filename);
+  const label = document.getElementById('dl-' + svgId);
+  if (label) label.style.display = 'inline';
+}
+function dlAll() {
+  [
+    ['v01-white','MoDMV-v01-white.svg'],
+    ['v01-navy','MoDMV-v01-navy.svg'],
+    ['v01-transparent','MoDMV-v01-transparent.svg'],
+    ['v02-white','MoDMV-v02-white.svg'],
+    ['v02-navy','MoDMV-v02-navy.svg'],
+    ['v03-white','MoDMV-v03-white.svg'],
+    ['v03-navy','MoDMV-v03-navy.svg'],
+    ['v03-transparent','MoDMV-v03-transparent.svg'],
+    ['v04-white','MoDMV-v04-white.svg'],
+    ['v04-navy','MoDMV-v04-navy.svg'],
+    ['v05-white','MoDMV-v05-white.svg'],
+    ['v05-navy','MoDMV-v05-navy.svg'],
+    ['v05-transparent','MoDMV-v05-transparent.svg'],
+    ['v06a-white','MoDMV-v06a-white.svg'],
+    ['v06a-navy','MoDMV-v06a-navy.svg'],
+    ['v06b-white','MoDMV-v06b-white.svg'],
+    ['v06b-navy','MoDMV-v06b-navy.svg'],
+    ['v06c-white','MoDMV-v06c-white.svg'],
+    ['v06c-navy','MoDMV-v06c-navy.svg']
+  ].forEach(([id,n]) => dl(id,n));
+}
+</script>
+</body>
+</html>

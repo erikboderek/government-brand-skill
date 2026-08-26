@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "Washington",
+    "abbreviation": "WA"
+  },
+  "state": {
+    "name": "Washington",
+    "abbreviation": "WA"
+  },
+  "color": {
+    "primary": "#00543A",
+    "secondary": "#1A876A",
+    "accent": "#C68C15",
+    "background": "#FFFFFF",
+    "surface": "#EEF6F2",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#CCCCCC"
+  },
+  "typography": {
+    "font-heading": "Open Sans, Arial, sans-serif",
+    "font-body": "Open Sans, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://wa.gov",
+    "source": "official-brand-guide",
+    "notes": "Washington State Design System (OCIO/WaTech). State green #00543A from the state flag (George Washington portrait on green). Gold #C68C15 accent. Open Sans primary digital typeface. Some WA agency properties use blue #004BC1 for action elements."
+  }
+}

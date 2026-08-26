@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ohio Department of Public Health — Logo Specification</title>
+<style>
+  :root {
+    color-scheme: light;
+    --space-1: 8px;
+    --space-2: 16px;
+    --space-3: 24px;
+    --space-4: 32px;
+    --space-6: 48px;
+    --border: #e0e0e0;
+    --text-primary: #1a1a1a;
+    --text-secondary: #555;
+    --text-meta: #888;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: #fafafa;
+    color: var(--text-primary);
+    padding: var(--space-6) var(--space-4);
+    max-width: 1200px;
+  }
+
+  /* Header */
+  .doc-header {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: var(--space-3);
+    margin-bottom: var(--space-4);
+  }
+
+  h1 {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--text-primary);
+    margin-bottom: var(--space-1);
+  }
+
+  .doc-meta {
+    display: flex;
+    gap: var(--space-3);
+    align-items: center;
+    font-size: 12px;
+    color: var(--text-meta);
+  }
+
+  .token-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #efefef;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 2px var(--space-1) 2px 5px;
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--text-secondary);
+  }
+
+  .dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+    flex-shrink: 0;
+  }
+
+  /* Variant sections */
+  .variant-group {
+    margin-bottom: var(--space-6);
+  }
+
+  .variant-header {
+    display: flex;
+    align-items: baseline;
+    gap: var(--space-2);
+    margin-bottom: var(--space-1);
+  }
+
+  .variant-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-primary);
+  }
+
+  .variant-note {
+    font-size: 11px;
+    color: var(--text-meta);
+    margin-bottom: var(--space-2);
+    line-height: 1.5;
+  }
+
+  .swatches-row {
+    display: flex;
+    gap: var(--space-2);
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+
+  .swatch-col {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+  }
+
+  .swatch {
+    display: inline-block;
+    border-radius: 4px;
+    padding: var(--space-3) var(--space-4);
+  }
+
+  .swatch svg { display: block; }
+
+  .on-white  { background: #ffffff; border: 1px solid var(--border); }
+  .on-navy   { background: #002B5C; }
+  .on-red    { background: #BB0000; }
+  .on-transparent { background: #ffffff; border: 1px solid var(--border); }
+
+  /* Swatch footer: label + approve button side by side */
+  .swatch-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-1);
+  }
+
+  .bg-label {
+    font-size: 11px;
+    color: var(--text-meta);
+    font-weight: 400;
+  }
+
+  /* Buttons */
+  .btn {
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 4px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    border: 1px solid var(--border);
+    background: #fff;
+    color: var(--text-secondary);
+    transition: background 0.1s, color 0.1s, border-color 0.1s;
+    white-space: nowrap;
+  }
+
+  .btn:hover {
+    background: var(--text-primary);
+    color: #fff;
+    border-color: var(--text-primary);
+  }
+
+  .btn-download {
+    background: #fff;
+    color: #BB0000;
+    border-color: #BB0000;
+  }
+
+  .btn-download:hover {
+    background: #BB0000;
+    color: #fff;
+    border-color: #BB0000;
+  }
+
+  /* Downloaded state */
+  .downloaded-label {
+    font-size: 11px;
+    font-weight: 500;
+    color: #2a7a2a;
+    display: none;
+  }
+
+  /* Section divider */
+  .section-rule {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: var(--space-4) 0;
+  }
+
+  /* Bottom export row */
+  .export-row {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding-top: var(--space-3);
+    border-top: 1px solid var(--border);
+  }
+
+  .export-row .btn {
+    font-size: 12px;
+    padding: 6px var(--space-2);
+  }
+
+  .export-note {
+    font-size: 11px;
+    color: var(--text-meta);
+  }
+</style>
+</head>
+<body>
+
+<div class="doc-header">
+  <h1>Ohio Department of Public Health — Logo Specification</h1>
+  <div class="doc-meta">
+    Lockup study · 5 variants ·
+    <a href="https://dam.assets.ohio.gov/image/upload/ohio.org/uploads/pdfs/Ohio-Brand_Guide-v1-9.pdf" target="_blank" style="color:#BB0000;text-decoration:none;font-weight:500;">Ohio Brand Guide v1.9 ↗</a>
+    <span class="token-pill"><span class="dot" style="background:#BB0000;"></span> #BB0000 primary</span>
+    <span class="token-pill"><span class="dot" style="background:#002B5C;"></span> #002B5C secondary</span>
+    <span class="token-pill"><a href="https://fonts.google.com/specimen/Source+Sans+3" target="_blank" style="color:inherit;text-decoration:none;">Source Sans Pro ↗</a></span>
+  </div>
+</div>
+
+<!-- Variant 01 -->
+<div class="variant-group">
+  <div class="variant-header">
+    <span class="variant-label">Variant 01 — Slash wordmark</span>
+  </div>
+  <p class="variant-note">Horizontal layout with vertical rule divider. Min width 300px. For use on white, light, or dark backgrounds.</p>
+
+  <div class="swatches-row">
+    <div class="swatch-col">
+      <div class="swatch on-white">
+        <svg id="v1-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 120" width="520" height="80">
+          <text x="0" y="88" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="100" letter-spacing="-2" fill="#002B5C">OHIO</text>
+          <rect x="298" y="8" width="6" height="104" rx="3" fill="#BB0000"/>
+          <text x="318" y="52" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="300" font-size="20" letter-spacing="3" fill="#002B5C">DEPARTMENT OF</text>
+          <text x="318" y="80" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="28" letter-spacing="1.5" fill="#BB0000">PUBLIC HEALTH</text>
+          <rect x="318" y="90" width="320" height="3" rx="1.5" fill="#002B5C" opacity="0.25"/>
+        </svg>
+      </div>
+      <div class="swatch-footer">
+        <span class="bg-label">White</span>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="downloaded-label" id="dl-v1-white">Approved</span>
+          <button class="btn btn-download" onclick="download('v1-white','OhioDPHLogo-v01-white.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="swatch-col">
+      <div class="swatch on-navy">
+        <svg id="v1-navy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 120" width="520" height="80">
+          <text x="0" y="88" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="100" letter-spacing="-2" fill="#FFFFFF">OHIO</text>
+          <rect x="298" y="8" width="6" height="104" rx="3" fill="#BB0000"/>
+          <text x="318" y="52" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="300" font-size="20" letter-spacing="3" fill="#aac8ef">DEPARTMENT OF</text>
+          <text x="318" y="80" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="28" letter-spacing="1.5" fill="#BB0000">PUBLIC HEALTH</text>
+          <rect x="318" y="90" width="320" height="3" rx="1.5" fill="#FFFFFF" opacity="0.2"/>
+        </svg>
+      </div>
+      <div class="swatch-footer">
+        <span class="bg-label">Navy (#002B5C)</span>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="downloaded-label" id="dl-v1-navy">Approved</span>
+          <button class="btn btn-download" onclick="download('v1-navy','OhioDPHLogo-v01-navy.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="swatch-col">
+      <div class="swatch on-transparent">
+        <svg id="v1-trans" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 120" width="520" height="80">
+          <text x="0" y="88" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="100" letter-spacing="-2" fill="#002B5C">OHIO</text>
+          <rect x="298" y="8" width="6" height="104" rx="3" fill="#BB0000"/>
+          <text x="318" y="52" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="300" font-size="20" letter-spacing="3" fill="#002B5C">DEPARTMENT OF</text>
+          <text x="318" y="80" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="28" letter-spacing="1.5" fill="#BB0000">PUBLIC HEALTH</text>
+        </svg>
+      </div>
+      <div class="swatch-footer">
+        <span class="bg-label">Transparent</span>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="downloaded-label" id="dl-v1-trans">Approved</span>
+          <button class="btn btn-download" onclick="download('v1-trans','OhioDPHLogo-v01-transparent.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="section-rule">
+
+<!-- Variant 02 -->
+<div class="variant-group">
+  <div class="variant-header">
+    <span class="variant-label">Variant 02 — Monogram with pulse mark</span>
+  </div>
+  <p class="variant-note">Icon-forward. Suitable for avatar crops and app tiles at 32px and above. Do not use below 120px wide.</p>
+
+  <div class="swatches-row">
+    <div class="swatch-col">
+      <div class="swatch on-white">
+        <svg id="v2-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 110" width="510" height="82">
+          <text x="0" y="90" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="110" letter-spacing="-4" fill="#002B5C">OH</text>
+          <polyline points="10,62 28,62 36,38 46,86 54,54 62,54 70,66 78,54 88,54 96,62 116,62" fill="none" stroke="#BB0000" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="145" y="15" width="2.5" height="80" rx="1.25" fill="#ddd"/>
+          <text x="162" y="50" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="30" letter-spacing="1" fill="#BB0000">PUBLIC HEALTH</text>
+          <text x="162" y="76" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="300" font-size="16" letter-spacing="3" fill="#002B5C">STATE OF OHIO</text>
+        </svg>
+      </div>
+      <div class="swatch-footer">
+        <span class="bg-label">White</span>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="downloaded-label" id="dl-v2-white">Approved</span>
+          <button class="btn btn-download" onclick="download('v2-white','OhioDPHLogo-v02-white.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="swatch-col">
+      <div class="swatch on-red">
+        <svg id="v2-red" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 110" width="510" height="82">
+          <text x="0" y="90" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="110" letter-spacing="-4" fill="#FFFFFF">OH</text>
+          <polyline points="10,62 28,62 36,38 46,86 54,54 62,54 70,66 78,54 88,54 96,62 116,62" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+          <rect x="145" y="15" width="2.5" height="80" rx="1.25" fill="rgba(255,255,255,0.3)"/>
+          <text x="162" y="50" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="30" letter-spacing="1" fill="#FFFFFF">PUBLIC HEALTH</text>
+          <text x="162" y="76" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="300" font-size="16" letter-spacing="3" fill="rgba(255,255,255,0.75)">STATE OF OHIO</text>
+        </svg>
+      </div>
+      <div class="swatch-footer">
+        <span class="bg-label">Red (#BB0000)</span>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="downloaded-label" id="dl-v2-red">Approved</span>
+          <button class="btn btn-download" onclick="download('v2-red','OhioDPHLogo-v02-red.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="section-rule">
+
+<!-- Variant 03 -->
+<div class="variant-group">
+  <div class="variant-header">
+    <span class="variant-label">Variant 03 — All-caps stacked wordmark</span>
+  </div>
+  <p class="variant-note">No icon. For use on white or light backgrounds only. Minimum width 240px. Suitable for formal documents and site headers.</p>
+
+  <div class="swatches-row">
+    <div class="swatch-col">
+      <div class="swatch on-white">
+        <svg id="v3-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 110" width="480" height="88">
+          <text x="0" y="62" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="72" letter-spacing="-1" fill="#002B5C">OHIO</text>
+          <rect x="0" y="68" width="420" height="4" rx="2" fill="#BB0000"/>
+          <text x="2" y="92" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="300" font-size="17" letter-spacing="5" fill="#002B5C">DEPARTMENT OF PUBLIC HEALTH</text>
+        </svg>
+      </div>
+      <div class="swatch-footer">
+        <span class="bg-label">White</span>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="downloaded-label" id="dl-v3-white">Approved</span>
+          <button class="btn btn-download" onclick="download('v3-white','OhioDPHLogo-v03-white.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="swatch-col">
+      <div class="swatch on-navy">
+        <svg id="v3-navy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 110" width="480" height="88">
+          <text x="0" y="62" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="72" letter-spacing="-1" fill="#FFFFFF">OHIO</text>
+          <rect x="0" y="68" width="420" height="4" rx="2" fill="#BB0000"/>
+          <text x="2" y="92" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="300" font-size="17" letter-spacing="5" fill="#aac8ef">DEPARTMENT OF PUBLIC HEALTH</text>
+        </svg>
+      </div>
+      <div class="swatch-footer">
+        <span class="bg-label">Navy (#002B5C)</span>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="downloaded-label" id="dl-v3-navy">Approved</span>
+          <button class="btn btn-download" onclick="download('v3-navy','OhioDPHLogo-v03-navy.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="swatch-col">
+      <div class="swatch on-transparent">
+        <svg id="v3-trans" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 110" width="480" height="88">
+          <text x="0" y="62" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="72" letter-spacing="-1" fill="#002B5C">OHIO</text>
+          <rect x="0" y="68" width="420" height="4" rx="2" fill="#BB0000"/>
+          <text x="2" y="92" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="300" font-size="17" letter-spacing="5" fill="#002B5C">DEPARTMENT OF PUBLIC HEALTH</text>
+        </svg>
+      </div>
+      <div class="swatch-footer">
+        <span class="bg-label">Transparent</span>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="downloaded-label" id="dl-v3-trans">Approved</span>
+          <button class="btn btn-download" onclick="download('v3-trans','OhioDPHLogo-v03-transparent.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="section-rule">
+
+<!-- Variant 04 (nav) -->
+<div class="variant-group">
+  <div class="variant-header">
+    <span class="variant-label">Variant 04 — Compact nav lockup</span>
+  </div>
+  <p class="variant-note">Sized for use in site headers at 40px height. Same slash-divider structure as Variant 01.</p>
+
+  <div class="swatches-row">
+    <div class="swatch-col">
+      <div class="swatch on-white" style="padding: 16px 24px;">
+        <svg id="v4-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 40" width="500" height="40">
+          <text x="0" y="33" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="38" letter-spacing="-1" fill="#002B5C">OHIO</text>
+          <rect x="110" y="4" width="3" height="34" rx="1.5" fill="#BB0000"/>
+          <text x="120" y="20" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="300" font-size="10" letter-spacing="2.5" fill="#002B5C">DEPARTMENT OF</text>
+          <text x="120" y="34" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="13" letter-spacing="1.5" fill="#BB0000">PUBLIC HEALTH</text>
+        </svg>
+      </div>
+      <div class="swatch-footer">
+        <span class="bg-label">White</span>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="downloaded-label" id="dl-v4-white">Approved</span>
+          <button class="btn btn-download" onclick="download('v4-white','OhioDPHLogo-v04-nav-white.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="swatch-col">
+      <div class="swatch on-navy" style="padding: 16px 24px;">
+        <svg id="v4-navy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 40" width="500" height="40">
+          <text x="0" y="33" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="38" letter-spacing="-1" fill="#FFFFFF">OHIO</text>
+          <rect x="110" y="4" width="3" height="34" rx="1.5" fill="#BB0000"/>
+          <text x="120" y="20" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="300" font-size="10" letter-spacing="2.5" fill="#aac8ef">DEPARTMENT OF</text>
+          <text x="120" y="34" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="13" letter-spacing="1.5" fill="#BB0000">PUBLIC HEALTH</text>
+        </svg>
+      </div>
+      <div class="swatch-footer">
+        <span class="bg-label">Navy (#002B5C)</span>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="downloaded-label" id="dl-v4-navy">Approved</span>
+          <button class="btn btn-download" onclick="download('v4-navy','OhioDPHLogo-v04-nav-navy.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="section-rule">
+
+<!-- Variant 05: Department name only, no state name -->
+<div class="variant-group">
+  <div class="variant-header">
+    <span class="variant-label">Variant 05 — Department name only</span>
+  </div>
+  <p class="variant-note">State name omitted. For use where state context is established by surrounding UI. Colors remain on-brand. Min width 200px.</p>
+
+  <div class="swatches-row">
+    <div class="swatch-col">
+      <div class="swatch on-white">
+        <svg id="v5-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 100" width="432" height="80">
+          <!-- Red rule top -->
+          <rect x="0" y="0" width="4" height="100" rx="2" fill="#BB0000"/>
+          <text x="20" y="42" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="34" letter-spacing="0.5" fill="#002B5C">Public Health</text>
+          <text x="20" y="66" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="300" font-size="15" letter-spacing="3.5" fill="#002B5C">DEPARTMENT</text>
+          <rect x="20" y="74" width="370" height="2.5" rx="1.25" fill="#BB0000" opacity="0.4"/>
+        </svg>
+      </div>
+      <div class="swatch-footer">
+        <span class="bg-label">White</span>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="downloaded-label" id="dl-v5-white">Downloaded</span>
+          <button class="btn btn-download" onclick="download('v5-white','OhioDPHLogo-v05-dept-white.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="swatch-col">
+      <div class="swatch on-navy">
+        <svg id="v5-navy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 100" width="432" height="80">
+          <rect x="0" y="0" width="4" height="100" rx="2" fill="#BB0000"/>
+          <text x="20" y="42" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="34" letter-spacing="0.5" fill="#FFFFFF">Public Health</text>
+          <text x="20" y="66" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="300" font-size="15" letter-spacing="3.5" fill="#aac8ef">DEPARTMENT</text>
+          <rect x="20" y="74" width="370" height="2.5" rx="1.25" fill="#BB0000" opacity="0.6"/>
+        </svg>
+      </div>
+      <div class="swatch-footer">
+        <span class="bg-label">Navy (#002B5C)</span>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="downloaded-label" id="dl-v5-navy">Downloaded</span>
+          <button class="btn btn-download" onclick="download('v5-navy','OhioDPHLogo-v05-dept-navy.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="swatch-col">
+      <div class="swatch on-transparent">
+        <svg id="v5-trans" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 100" width="432" height="80">
+          <rect x="0" y="0" width="4" height="100" rx="2" fill="#BB0000"/>
+          <text x="20" y="42" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="34" letter-spacing="0.5" fill="#002B5C">Public Health</text>
+          <text x="20" y="66" font-family="'Source Sans Pro','Helvetica Neue',Arial,sans-serif" font-weight="300" font-size="15" letter-spacing="3.5" fill="#002B5C">DEPARTMENT</text>
+          <rect x="20" y="74" width="370" height="2.5" rx="1.25" fill="#BB0000" opacity="0.4"/>
+        </svg>
+      </div>
+      <div class="swatch-footer">
+        <span class="bg-label">Transparent</span>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="downloaded-label" id="dl-v5-trans">Downloaded</span>
+          <button class="btn btn-download" onclick="download('v5-trans','OhioDPHLogo-v05-dept-transparent.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="export-row">
+  <button class="btn" onclick="dlAll()">Export all SVGs</button>
+  <span class="export-note">Files named OhioDPHLogo-[variant]-[background].svg</span>
+</div>
+
+<script>
+function dl(id, name) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  const blob = new Blob([el.outerHTML], { type: 'image/svg+xml' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = name;
+  a.click();
+}
+
+function download(svgId, filename) {
+  dl(svgId, filename);
+  const label = document.getElementById('dl-' + svgId);
+  if (label) label.style.display = 'inline';
+}
+
+function dlAll() {
+  [
+    ['v1-white', 'OhioDPHLogo-v01-white.svg'],
+    ['v1-navy',  'OhioDPHLogo-v01-navy.svg'],
+    ['v1-trans', 'OhioDPHLogo-v01-transparent.svg'],
+    ['v2-white', 'OhioDPHLogo-v02-white.svg'],
+    ['v2-red',   'OhioDPHLogo-v02-red.svg'],
+    ['v3-white', 'OhioDPHLogo-v03-white.svg'],
+    ['v3-navy',  'OhioDPHLogo-v03-navy.svg'],
+    ['v3-trans', 'OhioDPHLogo-v03-transparent.svg'],
+    ['v4-white', 'OhioDPHLogo-v04-nav-white.svg'],
+    ['v4-navy',  'OhioDPHLogo-v04-nav-navy.svg'],
+    ['v5-white', 'OhioDPHLogo-v05-dept-white.svg'],
+    ['v5-navy',  'OhioDPHLogo-v05-dept-navy.svg'],
+    ['v5-trans', 'OhioDPHLogo-v05-dept-transparent.svg']
+  ].forEach(([id, name]) => dl(id, name));
+}
+</script>
+</body>
+</html>

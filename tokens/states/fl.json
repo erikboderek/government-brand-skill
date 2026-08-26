@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "Florida",
+    "abbreviation": "FL"
+  },
+  "state": {
+    "name": "Florida",
+    "abbreviation": "FL"
+  },
+  "color": {
+    "primary": "#003087",
+    "secondary": "#00205B",
+    "accent": "#F47920",
+    "background": "#FFFFFF",
+    "surface": "#F0F4F8",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#CCCCCC"
+  },
+  "typography": {
+    "font-heading": "Open Sans, Arial, sans-serif",
+    "font-body": "Open Sans, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://www.myflorida.com",
+    "source": "gov-website",
+    "notes": "Florida Digital Service. Deep royal blue #003087 header/primary. Orange #F47920 accent matches Florida state seal and citrus brand identity. Open Sans observed on MyFlorida.com properties."
+  }
+}

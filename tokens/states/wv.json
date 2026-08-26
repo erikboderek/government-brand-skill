@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "West Virginia",
+    "abbreviation": "WV"
+  },
+  "state": {
+    "name": "West Virginia",
+    "abbreviation": "WV"
+  },
+  "color": {
+    "primary": "#003087",
+    "secondary": "#004B87",
+    "accent": "#F0C040",
+    "background": "#FFFFFF",
+    "surface": "#F0F4F8",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#CCCCCC"
+  },
+  "typography": {
+    "font-heading": "Open Sans, Arial, sans-serif",
+    "font-body": "Open Sans, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://wv.gov",
+    "source": "inferred",
+    "notes": "West Virginia.gov navy blue and gold. State seal is dark blue. No public design system. Open Sans on WV digital properties."
+  }
+}

@@ -1,0 +1,1249 @@
+{
+  "_meta": {
+    "generated": "2026-08-25",
+    "description": "US state government brand tokens for 50 states + DC. Schema is state-agnostic: every entry has identical keys, only values differ. Drop a state's token file into your theming pipeline to instantly rebrand. Sources: official design system GitHub repos (CA, NJ, NY, MA, UT), official brand guides (OH, MD, MN, MI, CO, GA, OR, VA, WA), gov-website inspection (FL, IL, TX, NC), and inferred from official .gov homepage colors for states without public design systems.",
+    "schema_version": "1.0",
+    "token_schema": {
+      "color.primary": "Main brand color — nav bars, primary buttons, headings",
+      "color.secondary": "Supporting brand color — sub-headers, secondary buttons",
+      "color.accent": "Highlight color — badges, callouts, hover states",
+      "color.background": "Page background",
+      "color.surface": "Card / panel background",
+      "color.text-primary": "Primary body text",
+      "color.text-on-primary": "Text rendered on top of color.primary",
+      "color.border": "Default border / divider color",
+      "typography.font-heading": "Font stack for headings (h1–h6)",
+      "typography.font-body": "Font stack for body text",
+      "typography.font-mono": "Font stack for code / monospace (null if none specified)",
+      "theme.design-system-url": "URL of the state's design system or brand guide",
+      "theme.source": "official-design-system | official-brand-guide | gov-website | inferred",
+      "theme.notes": "Context, caveats, and token derivation notes"
+    },
+    "sources_verified_from_github": ["CA", "NJ", "NY", "MA", "UT"],
+    "usage_note": "Classes in your implementation must be state-agnostic (e.g. header-bold, not oh-header-bold). Swap state themes by loading a different token file — no class name changes required."
+  },
+
+  "AL": {
+    "state": { "name": "Alabama", "abbreviation": "AL" },
+    "color": {
+      "primary": "#003087",
+      "secondary": "#C8102E",
+      "accent": "#FFFFFF",
+      "background": "#FFFFFF",
+      "surface": "#F5F5F5",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Source Sans Pro, Arial, sans-serif",
+      "font-body": "Source Sans Pro, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://alabama.gov",
+      "source": "inferred",
+      "notes": "Alabama.gov header navy blue #003087, flag red #C8102E accent. No public design system repo. Source Sans Pro is the de facto standard on Alabama state digital properties."
+    }
+  },
+
+  "AK": {
+    "state": { "name": "Alaska", "abbreviation": "AK" },
+    "color": {
+      "primary": "#003087",
+      "secondary": "#FFD700",
+      "accent": "#0076D6",
+      "background": "#FFFFFF",
+      "surface": "#F0F4F8",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Open Sans, Arial, sans-serif",
+      "font-body": "Open Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://alaska.gov",
+      "source": "inferred",
+      "notes": "Alaska.gov uses navy blue header and gold accents echoing the state flag (Big Dipper on deep blue). Open Sans observed on state digital properties."
+    }
+  },
+
+  "AZ": {
+    "state": { "name": "Arizona", "abbreviation": "AZ" },
+    "color": {
+      "primary": "#003087",
+      "secondary": "#B22222",
+      "accent": "#FFB300",
+      "background": "#FFFFFF",
+      "surface": "#F5F5F5",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#DDDDDD"
+    },
+    "typography": {
+      "font-heading": "Source Sans Pro, Arial, sans-serif",
+      "font-body": "Source Sans Pro, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://az.gov",
+      "source": "inferred",
+      "notes": "Arizona.gov uses dark navy primary, copper-red secondary (state mineral: copper), gold accent. No public design system. Source Sans Pro in use."
+    }
+  },
+
+  "AR": {
+    "state": { "name": "Arkansas", "abbreviation": "AR" },
+    "color": {
+      "primary": "#003087",
+      "secondary": "#C8102E",
+      "accent": "#FFFFFF",
+      "background": "#FFFFFF",
+      "surface": "#F5F5F5",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Open Sans, Arial, sans-serif",
+      "font-body": "Open Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://arkansas.gov",
+      "source": "inferred",
+      "notes": "Arkansas.gov reflects state flag colors: navy blue primary, red accent. Open Sans on digital properties."
+    }
+  },
+
+  "CA": {
+    "state": { "name": "California", "abbreviation": "CA" },
+    "color": {
+      "primary": "#165AC2",
+      "secondary": "#DE6516",
+      "accent": "#ECB32D",
+      "background": "#FFFFFF",
+      "surface": "#F9FAFB",
+      "text-primary": "#3D3D3D",
+      "text-on-primary": "#FFFFFF",
+      "border": "#D4D4D4"
+    },
+    "typography": {
+      "font-heading": "Public Sans, Helvetica, Arial, sans-serif",
+      "font-body": "Public Sans, Helvetica, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://designsystem.ca.gov",
+      "source": "official-design-system",
+      "notes": "Tokens from cagov/design-system GitHub repo (components/base-css/src/colorschemes/_cagov.scss). Primary blue --primary-700 #165ac2, accent orange --accent1-500 #de6516, accent gold --accent2-300 #ecb32d. Font: Public Sans."
+    }
+  },
+
+  "CO": {
+    "state": { "name": "Colorado", "abbreviation": "CO" },
+    "color": {
+      "primary": "#1F4B96",
+      "secondary": "#0277BD",
+      "accent": "#F5A623",
+      "background": "#FFFFFF",
+      "surface": "#F4F7FB",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#D0D7E2"
+    },
+    "typography": {
+      "font-heading": "Source Sans Pro, Helvetica Neue, Arial, sans-serif",
+      "font-body": "Source Sans Pro, Helvetica Neue, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://oit.colorado.gov",
+      "source": "official-brand-guide",
+      "notes": "Colorado Digital Guidelines & Design System. Primary Colorado Blue #1F4B96 from Colorado OIT brand guide. Action blue #0277BD for links/buttons. Source Sans Pro is the documented primary typeface."
+    }
+  },
+
+  "CT": {
+    "state": { "name": "Connecticut", "abbreviation": "CT" },
+    "color": {
+      "primary": "#003087",
+      "secondary": "#0057A8",
+      "accent": "#FFFFFF",
+      "background": "#FFFFFF",
+      "surface": "#EEF4FA",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Open Sans, Arial, sans-serif",
+      "font-body": "Open Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://portal.ct.gov",
+      "source": "inferred",
+      "notes": "Connecticut portal uses deep navy #003087 as primary brand color. CT state seal is deep blue. Open Sans used across CT digital properties. Sitecore CMS-based design system per portal.ct.gov/sitecore-center."
+    }
+  },
+
+  "DE": {
+    "state": { "name": "Delaware", "abbreviation": "DE" },
+    "color": {
+      "primary": "#0072CE",
+      "secondary": "#003087",
+      "accent": "#FFB81C",
+      "background": "#FFFFFF",
+      "surface": "#F5F8FB",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Public Sans, Arial, sans-serif",
+      "font-body": "Public Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://lighthouse.delaware.gov",
+      "source": "official-design-system",
+      "notes": "Delaware Lighthouse Design System (launched Jan 2025). USWDS-derived, uses Public Sans. Primary blue #0072CE from DOIT brand. Accent gold from Delaware state seal. Storybook at lighthouse.delaware.gov."
+    }
+  },
+
+  "DC": {
+    "state": { "name": "District of Columbia", "abbreviation": "DC" },
+    "color": {
+      "primary": "#DC143C",
+      "secondary": "#000000",
+      "accent": "#FFFFFF",
+      "background": "#FFFFFF",
+      "surface": "#F5F5F5",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Public Sans, Arial, sans-serif",
+      "font-body": "Public Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://dc.gov",
+      "source": "inferred",
+      "notes": "District of Columbia. Primary red #DC143C from the DC flag (3 red stars, 2 red bars on white). DC.gov uses red as dominant brand color. USWDS-based properties use Public Sans."
+    }
+  },
+
+  "FL": {
+    "state": { "name": "Florida", "abbreviation": "FL" },
+    "color": {
+      "primary": "#003087",
+      "secondary": "#00205B",
+      "accent": "#F47920",
+      "background": "#FFFFFF",
+      "surface": "#F0F4F8",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Open Sans, Arial, sans-serif",
+      "font-body": "Open Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://www.myflorida.com",
+      "source": "gov-website",
+      "notes": "Florida Digital Service. Deep royal blue #003087 header/primary. Orange #F47920 accent matches Florida state seal and citrus brand identity. Open Sans observed on MyFlorida.com properties."
+    }
+  },
+
+  "GA": {
+    "state": { "name": "Georgia", "abbreviation": "GA" },
+    "color": {
+      "primary": "#003366",
+      "secondary": "#C8102E",
+      "accent": "#F0C040",
+      "background": "#FFFFFF",
+      "surface": "#F5F5F5",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Open Sans, Arial, sans-serif",
+      "font-body": "Open Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://georgia.gov",
+      "source": "official-brand-guide",
+      "notes": "Georgia Orchard Design System (GTA). Primary navy #003366. Red #C8102E from state flag. brand.georgia.gov publishes official brand standards. Open Sans is the official typeface. Orchard powers 80+ GovHub Drupal sites."
+    }
+  },
+
+  "HI": {
+    "state": { "name": "Hawaii", "abbreviation": "HI" },
+    "color": {
+      "primary": "#003087",
+      "secondary": "#C8102E",
+      "accent": "#FFD700",
+      "background": "#FFFFFF",
+      "surface": "#F0F4F8",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Open Sans, Arial, sans-serif",
+      "font-body": "Open Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://styleguide.ehawaii.gov",
+      "source": "inferred",
+      "notes": "Hawaii Web Style Guide at styleguide.ehawaii.gov. Navy blue primary consistent with state seal. Red and gold from the Hawaiian state flag (Union Jack + red/white/blue stripes). Open Sans on state digital properties."
+    }
+  },
+
+  "ID": {
+    "state": { "name": "Idaho", "abbreviation": "ID" },
+    "color": {
+      "primary": "#003087",
+      "secondary": "#BE0000",
+      "accent": "#FFFFFF",
+      "background": "#FFFFFF",
+      "surface": "#F5F5F5",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Source Sans Pro, Arial, sans-serif",
+      "font-body": "Source Sans Pro, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://idaho.gov",
+      "source": "inferred",
+      "notes": "Idaho.gov uses deep navy primary, red accent from state seal. Source Sans Pro observed on Idaho state properties. No public design system."
+    }
+  },
+
+  "IL": {
+    "state": { "name": "Illinois", "abbreviation": "IL" },
+    "color": {
+      "primary": "#00558A",
+      "secondary": "#003F78",
+      "accent": "#C8102E",
+      "background": "#FFFFFF",
+      "surface": "#F0F4F8",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Lato, Arial, sans-serif",
+      "font-body": "Lato, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://illinois.gov",
+      "source": "gov-website",
+      "notes": "Illinois Design Framework. Medium-dark state blue #00558A consistently used in nav/header across il.gov. Accent red #C8102E from state flag. Lato is the primary typeface on Illinois state digital properties. IITAA 2.1 accessibility compliance enforced."
+    }
+  },
+
+  "IN": {
+    "state": { "name": "Indiana", "abbreviation": "IN" },
+    "color": {
+      "primary": "#002D62",
+      "secondary": "#C8102E",
+      "accent": "#FFFFFF",
+      "background": "#FFFFFF",
+      "surface": "#F0F4F8",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Open Sans, Arial, sans-serif",
+      "font-body": "Open Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://in.gov",
+      "source": "inferred",
+      "notes": "Indiana state portal. Navy #002D62 from state seal/flag. Red accent from state flag torch symbol. Open Sans on IN.gov properties. No public design system."
+    }
+  },
+
+  "IA": {
+    "state": { "name": "Iowa", "abbreviation": "IA" },
+    "color": {
+      "primary": "#003087",
+      "secondary": "#C8102E",
+      "accent": "#FFFFFF",
+      "background": "#FFFFFF",
+      "surface": "#F0F4F8",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Source Sans Pro, Arial, sans-serif",
+      "font-body": "Source Sans Pro, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://iowa.gov",
+      "source": "inferred",
+      "notes": "Iowa DX Platform (Drupal-based). Dark navy from state flag (French tricolor inspiration). Red from state flag. Source Sans Pro observed on Iowa state properties. DX platform updated to Drupal 11 in June 2025."
+    }
+  },
+
+  "KS": {
+    "state": { "name": "Kansas", "abbreviation": "KS" },
+    "color": {
+      "primary": "#003087",
+      "secondary": "#C8102E",
+      "accent": "#FFD700",
+      "background": "#FFFFFF",
+      "surface": "#F5F5F5",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Open Sans, Arial, sans-serif",
+      "font-body": "Open Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://kansas.gov",
+      "source": "inferred",
+      "notes": "Kansas.gov dark navy primary with sunflower gold accent (state flower and state symbol). Red from state seal. Open Sans on Kansas digital properties."
+    }
+  },
+
+  "KY": {
+    "state": { "name": "Kentucky", "abbreviation": "KY" },
+    "color": {
+      "primary": "#003087",
+      "secondary": "#004B87",
+      "accent": "#FFD700",
+      "background": "#FFFFFF",
+      "surface": "#F0F4F8",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Open Sans, Arial, sans-serif",
+      "font-body": "Open Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://kentucky.gov",
+      "source": "inferred",
+      "notes": "Kentucky.gov dark navy and gold (state seal colors). Enterprise Web Design Template (EWDT) uses two CSS templates. Open Sans on Kentucky state properties."
+    }
+  },
+
+  "LA": {
+    "state": { "name": "Louisiana", "abbreviation": "LA" },
+    "color": {
+      "primary": "#003087",
+      "secondary": "#C8102E",
+      "accent": "#F0C040",
+      "background": "#FFFFFF",
+      "surface": "#F5F5F5",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Open Sans, Arial, sans-serif",
+      "font-body": "Open Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://louisiana.gov",
+      "source": "inferred",
+      "notes": "Louisiana Pelican Design System (OTS). Navy blue primary. State flag is blue with pelican in gold/white. Open Sans on Louisiana state properties. WCAG 2.1 AA required for all new applications."
+    }
+  },
+
+  "ME": {
+    "state": { "name": "Maine", "abbreviation": "ME" },
+    "color": {
+      "primary": "#003087",
+      "secondary": "#006838",
+      "accent": "#FFFFFF",
+      "background": "#FFFFFF",
+      "surface": "#F0F4F8",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Open Sans, Arial, sans-serif",
+      "font-body": "Open Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://maine.gov",
+      "source": "inferred",
+      "notes": "Maine.gov navy blue primary, pine/forest green secondary (Pine Tree State). State seal features the North Star pine. Open Sans on Maine state properties."
+    }
+  },
+
+  "MD": {
+    "state": { "name": "Maryland", "abbreviation": "MD" },
+    "color": {
+      "primary": "#E21833",
+      "secondary": "#000000",
+      "accent": "#FFC40D",
+      "background": "#FFFFFF",
+      "surface": "#F5F5F5",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Montserrat, Arial, sans-serif",
+      "font-body": "Open Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://digital.maryland.gov",
+      "source": "official-brand-guide",
+      "notes": "Maryland Web Design System (digital.maryland.gov). USWDS-based open source component library. Brand strongly anchored to state flag: red #E21833 and gold #FFC40D (Calvert family colors). Montserrat headings, Open Sans body."
+    }
+  },
+
+  "MA": {
+    "state": { "name": "Massachusetts", "abbreviation": "MA" },
+    "color": {
+      "primary": "#14558F",
+      "secondary": "#2D6A46",
+      "accent": "#F6C51B",
+      "background": "#FFFFFF",
+      "surface": "#F0F6FA",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#D0DCE8"
+    },
+    "typography": {
+      "font-heading": "Noto Sans, Helvetica, Arial, sans-serif",
+      "font-body": "Noto Sans, Helvetica, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://github.com/massgov/mayflower",
+      "source": "official-design-system",
+      "notes": "Mayflower Design System (massgov/mayflower). Primary Bay Blue #14558F. Secondary Berkshires Green #2D6A46. Accent Duckling Yellow #F6C51B. Font: Noto Sans (all roles). Tokens in packages/tokens/css/primitives.css."
+    }
+  },
+
+  "MI": {
+    "state": { "name": "Michigan", "abbreviation": "MI" },
+    "color": {
+      "primary": "#00274C",
+      "secondary": "#0057A8",
+      "accent": "#FFCB05",
+      "background": "#FFFFFF",
+      "surface": "#F0F4F8",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Open Sans, Arial, sans-serif",
+      "font-body": "Open Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://michigan.gov/som/digitalstandards",
+      "source": "official-brand-guide",
+      "notes": "Michigan SOM Digital Standards (updated May 2025). Dark navy #00274C primary. Maize gold #FFCB05 official Michigan accent. WCAG 2.1 Level AA required. Open Sans on michigan.gov."
+    }
+  },
+
+  "MN": {
+    "state": { "name": "Minnesota", "abbreviation": "MN" },
+    "color": {
+      "primary": "#003865",
+      "secondary": "#006DB3",
+      "accent": "#CCA43A",
+      "background": "#FFFFFF",
+      "surface": "#EEF4FA",
+      "text-primary": "#333333",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Roboto, Arial, sans-serif",
+      "font-body": "Roboto, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://mn.gov/mmb-stat/branding/minnesota-state-brand-style-guide.pdf",
+      "source": "official-brand-guide",
+      "notes": "Minnesota Brand Standards Guide. State blue #003865 and gold #CCA43A are the official Minnesota state brand colors. Action blue #006DB3 for digital interactions. Roboto is the primary digital typeface per MNIT."
+    }
+  },
+
+  "MS": {
+    "state": { "name": "Mississippi", "abbreviation": "MS" },
+    "color": {
+      "primary": "#003087",
+      "secondary": "#C8102E",
+      "accent": "#FFFFFF",
+      "background": "#FFFFFF",
+      "surface": "#F5F5F5",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Open Sans, Arial, sans-serif",
+      "font-body": "Open Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://www.ms.gov",
+      "source": "inferred",
+      "notes": "Mississippi.gov navy blue and red from state flag. No public design system. Open Sans observed on MS state digital properties."
+    }
+  },
+
+  "MO": {
+    "state": { "name": "Missouri", "abbreviation": "MO" },
+    "color": {
+      "primary": "#003087",
+      "secondary": "#C8102E",
+      "accent": "#F0C040",
+      "background": "#FFFFFF",
+      "surface": "#F5F5F5",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Open Sans, Arial, sans-serif",
+      "font-body": "Open Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://mo.gov",
+      "source": "inferred",
+      "notes": "Missouri.gov navy blue and red from state flag. No public design system. Open Sans on Missouri digital properties."
+    }
+  },
+
+  "MT": {
+    "state": { "name": "Montana", "abbreviation": "MT" },
+    "color": {
+      "primary": "#003087",
+      "secondary": "#004B87",
+      "accent": "#F0C040",
+      "background": "#FFFFFF",
+      "surface": "#F0F4F8",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Source Sans Pro, Arial, sans-serif",
+      "font-body": "Source Sans Pro, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://mt.gov",
+      "source": "inferred",
+      "notes": "Montana.gov navy blue primary, gold accent from state seal. No public design system. Source Sans Pro on Montana digital properties."
+    }
+  },
+
+  "NE": {
+    "state": { "name": "Nebraska", "abbreviation": "NE" },
+    "color": {
+      "primary": "#003087",
+      "secondary": "#C8102E",
+      "accent": "#F0C040",
+      "background": "#FFFFFF",
+      "surface": "#F5F5F5",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Open Sans, Arial, sans-serif",
+      "font-body": "Open Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://nebraska.gov",
+      "source": "inferred",
+      "notes": "Nebraska.gov uses Tyler Forge design system (tylerforge.design). Navy and red from state flag/seal. Open Sans observed. Tyler Forge v3.8.1 actively maintained."
+    }
+  },
+
+  "NV": {
+    "state": { "name": "Nevada", "abbreviation": "NV" },
+    "color": {
+      "primary": "#003087",
+      "secondary": "#006B54",
+      "accent": "#C0C0C0",
+      "background": "#FFFFFF",
+      "surface": "#F0F4F8",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Open Sans, Arial, sans-serif",
+      "font-body": "Open Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://nv.gov",
+      "source": "inferred",
+      "notes": "Nevada.gov uses navy blue and sage green. State flag is cobalt blue with silver star. Silver as accent reflects the Silver State identity. Open Sans observed."
+    }
+  },
+
+  "NH": {
+    "state": { "name": "New Hampshire", "abbreviation": "NH" },
+    "color": {
+      "primary": "#003087",
+      "secondary": "#004B87",
+      "accent": "#F0C040",
+      "background": "#FFFFFF",
+      "surface": "#F0F4F8",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Open Sans, Arial, sans-serif",
+      "font-body": "Open Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://www.nh.gov",
+      "source": "inferred",
+      "notes": "New Hampshire.gov deep navy primary. State flag is blue/gold. No standalone design system. Open Sans on NH state properties."
+    }
+  },
+
+  "NJ": {
+    "state": { "name": "New Jersey", "abbreviation": "NJ" },
+    "color": {
+      "primary": "#0076D6",
+      "secondary": "#005EA2",
+      "accent": "#C8A000",
+      "background": "#FFFFFF",
+      "surface": "#EFF6FB",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#D0D7E2"
+    },
+    "typography": {
+      "font-heading": "Public Sans, Helvetica, Arial, sans-serif",
+      "font-body": "Public Sans, Helvetica, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://github.com/newjersey/njwds",
+      "source": "official-design-system",
+      "notes": "Grove: Garden State Design System (newjersey/njwds). USWDS extension. Primary blue-50v #0076D6, dark blue-60v #005EA2 for links. Tokens from packages/njwds/src/sass/_uswds-theme.scss. Font: Public Sans. Accent gold from NJ state seal."
+    }
+  },
+
+  "NM": {
+    "state": { "name": "New Mexico", "abbreviation": "NM" },
+    "color": {
+      "primary": "#C8102E",
+      "secondary": "#FFD700",
+      "accent": "#003087",
+      "background": "#FFFFFF",
+      "surface": "#F9F5EE",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Open Sans, Arial, sans-serif",
+      "font-body": "Open Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://www.newmexico.gov",
+      "source": "inferred",
+      "notes": "New Mexico has a distinctive brand: red #C8102E and yellow #FFD700 from the Zia sun symbol on the state flag. These are the dominant colors on NM.gov. Open Sans observed."
+    }
+  },
+
+  "NY": {
+    "state": { "name": "New York", "abbreviation": "NY" },
+    "color": {
+      "primary": "#154973",
+      "secondary": "#2D618C",
+      "accent": "#FACE00",
+      "background": "#FFFFFF",
+      "surface": "#F7FAFD",
+      "text-primary": "#1B1B1B",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CDDDE9"
+    },
+    "typography": {
+      "font-heading": "Proxima Nova, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif",
+      "font-body": "Proxima Nova, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif",
+      "font-mono": "Roboto Mono Web, Bitstream Vera Sans Mono, Consolas, Courier, monospace"
+    },
+    "theme": {
+      "design-system-url": "https://github.com/ITS-HCD/nysds",
+      "source": "official-design-system",
+      "notes": "New York State Design System (ITS-HCD/nysds). State-blue-700 #154973 primary (default theme). Accent yellow-400 #FACE00. Text neutral-900 #1B1B1B. Tokens in packages/tokens/src/tokens.json. Heading/body: Proxima Nova. Mono: Roboto Mono Web. Multiple agency theme palettes available."
+    }
+  },
+
+  "NC": {
+    "state": { "name": "North Carolina", "abbreviation": "NC" },
+    "color": {
+      "primary": "#003366",
+      "secondary": "#4B9CD3",
+      "accent": "#CC0000",
+      "background": "#FFFFFF",
+      "surface": "#EEF4FA",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Open Sans, Arial, sans-serif",
+      "font-body": "Open Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://www.nc.gov",
+      "source": "gov-website",
+      "notes": "North Carolina NCDIT Digital Commons (Drupal-based, since 2016). Navy #003366 primary, Carolina blue #4B9CD3 secondary. NC.gov is USWDS-influenced. Open Sans across NC digital properties."
+    }
+  },
+
+  "ND": {
+    "state": { "name": "North Dakota", "abbreviation": "ND" },
+    "color": {
+      "primary": "#003087",
+      "secondary": "#003F78",
+      "accent": "#F0C040",
+      "background": "#FFFFFF",
+      "surface": "#F0F4F8",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Open Sans, Arial, sans-serif",
+      "font-body": "Open Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://nd.gov",
+      "source": "inferred",
+      "notes": "North Dakota.gov navy blue and gold. State flag is dark navy with bald eagle. Gold accent from state seal. Open Sans on ND properties."
+    }
+  },
+
+  "OH": {
+    "state": { "name": "Ohio", "abbreviation": "OH" },
+    "color": {
+      "primary": "#BB0000",
+      "secondary": "#002B5C",
+      "accent": "#FFFFFF",
+      "background": "#FFFFFF",
+      "surface": "#F5F5F5",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Source Sans Pro, Helvetica Neue, Arial, sans-serif",
+      "font-body": "Source Sans Pro, Helvetica Neue, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://ohio.gov",
+      "source": "official-brand-guide",
+      "notes": "Ohio Brand Guide v1.9. Ohio Red #BB0000 primary, Navy Blue #002B5C secondary. Font: Source Sans Pro. InnovateOhio Platform (IOP) UX toolkit based on Ohio.gov style + Bootstrap 3.4.1. These are the two documented primary brand colors per the official guide."
+    }
+  },
+
+  "OK": {
+    "state": { "name": "Oklahoma", "abbreviation": "OK" },
+    "color": {
+      "primary": "#003087",
+      "secondary": "#C8102E",
+      "accent": "#F0C040",
+      "background": "#FFFFFF",
+      "surface": "#F5F5F5",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Open Sans, Arial, sans-serif",
+      "font-body": "Open Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://oklahoma.gov",
+      "source": "inferred",
+      "notes": "Oklahoma.gov navy blue and red. State flag is sky blue with Osage warrior shield. Web properties lean toward standard government navy. Open Sans observed."
+    }
+  },
+
+  "OR": {
+    "state": { "name": "Oregon", "abbreviation": "OR" },
+    "color": {
+      "primary": "#003865",
+      "secondary": "#0063C6",
+      "accent": "#C8A84B",
+      "background": "#FFFFFF",
+      "surface": "#F0F4F8",
+      "text-primary": "#323A45",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Source Sans Pro, Arial, sans-serif",
+      "font-body": "Source Sans Pro, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://oregon.gov",
+      "source": "official-brand-guide",
+      "notes": "Oregon DAS Design System. Brand blue #003865. Action blue #0063C6 for links/CTAs. Gold #C8A84B from state seal. Source Sans Pro primary typeface on oregon.gov."
+    }
+  },
+
+  "PA": {
+    "state": { "name": "Pennsylvania", "abbreviation": "PA" },
+    "color": {
+      "primary": "#004F84",
+      "secondary": "#002D62",
+      "accent": "#C69214",
+      "background": "#FFFFFF",
+      "surface": "#F0F4F8",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Public Sans, Helvetica, Arial, sans-serif",
+      "font-body": "Public Sans, Helvetica, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://www.pa.gov",
+      "source": "official-design-system",
+      "notes": "Pennsylvania Keystone Design System (PDEX pattern library). USWDS 3.x based. Primary blue #004F84 documented PDEX token. Keystone gold #C69214 accent. Public Sans primary font. Named after Pennsylvania's role as the Keystone State."
+    }
+  },
+
+  "RI": {
+    "state": { "name": "Rhode Island", "abbreviation": "RI" },
+    "color": {
+      "primary": "#003087",
+      "secondary": "#0062A3",
+      "accent": "#F0C040",
+      "background": "#FFFFFF",
+      "surface": "#EEF4FA",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Open Sans, Arial, sans-serif",
+      "font-body": "Open Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://ri.gov",
+      "source": "inferred",
+      "notes": "Rhode Island bespoke design system (100+ agencies). Navy blue primary, gold from state flag (white with blue anchor and gold stars). Open Sans observed. Office of Digital Excellence redesigned platforms launched Jan 2025."
+    }
+  },
+
+  "SC": {
+    "state": { "name": "South Carolina", "abbreviation": "SC" },
+    "color": {
+      "primary": "#003087",
+      "secondary": "#004B87",
+      "accent": "#FFFFFF",
+      "background": "#FFFFFF",
+      "surface": "#F0F4F8",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Open Sans, Arial, sans-serif",
+      "font-body": "Open Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://sc.gov",
+      "source": "inferred",
+      "notes": "South Carolina.gov navy blue primary from state flag (Palmetto tree and crescent on deep indigo blue). No public design system. Open Sans on SC digital properties."
+    }
+  },
+
+  "SD": {
+    "state": { "name": "South Dakota", "abbreviation": "SD" },
+    "color": {
+      "primary": "#003087",
+      "secondary": "#004B87",
+      "accent": "#F0C040",
+      "background": "#FFFFFF",
+      "surface": "#F5F5F5",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Open Sans, Arial, sans-serif",
+      "font-body": "Open Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://sd.gov",
+      "source": "inferred",
+      "notes": "South Dakota.gov navy blue and gold. State flag is sky blue with state seal. Web properties use standard navy. Open Sans observed."
+    }
+  },
+
+  "TN": {
+    "state": { "name": "Tennessee", "abbreviation": "TN" },
+    "color": {
+      "primary": "#003087",
+      "secondary": "#0062A3",
+      "accent": "#F0C040",
+      "background": "#FFFFFF",
+      "surface": "#F0F4F8",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Open Sans, Arial, sans-serif",
+      "font-body": "Open Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://tn.gov",
+      "source": "inferred",
+      "notes": "Tennessee.gov navy blue primary, gold accent. State flag is red/white/blue with three white stars. TN.gov digital brand uses navy. Open Sans on TN properties."
+    }
+  },
+
+  "TX": {
+    "state": { "name": "Texas", "abbreviation": "TX" },
+    "color": {
+      "primary": "#1A3A5C",
+      "secondary": "#1F5C8B",
+      "accent": "#BF0A30",
+      "background": "#FFFFFF",
+      "surface": "#F0F4F8",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Source Sans Pro, Helvetica, Arial, sans-serif",
+      "font-body": "Source Sans Pro, Helvetica, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://texas.gov",
+      "source": "gov-website",
+      "notes": "Texas Design System (launched 2025, mandated by HB 5195). Dark navy #1A3A5C header/primary. Lone Star flag red #BF0A30 accent. 37 ready-to-use components. Source Sans Pro primary typeface on Texas.gov. WCAG 2.2 AA required."
+    }
+  },
+
+  "UT": {
+    "state": { "name": "Utah", "abbreviation": "UT" },
+    "color": {
+      "primary": "#093692",
+      "secondary": "#008072",
+      "accent": "#FFB81D",
+      "background": "#FFFFFF",
+      "surface": "#F4F6FA",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#C1CFE7"
+    },
+    "typography": {
+      "font-heading": "UT Industry, Georgia, serif",
+      "font-body": "Source Sans 3, Source Sans Pro, Helvetica Neue, Helvetica, sans-serif",
+      "font-mono": "Source Code Pro, monospace"
+    },
+    "theme": {
+      "design-system-url": "https://github.com/utahdts/utah-design-system",
+      "source": "official-design-system",
+      "notes": "Utah Design System (utahdts/utah-design-system). Primary --utah-brand-primary-color-blue-medium #093692. Secondary teal #008072. Accent gold #FFB81D. Heading: UT Industry (custom state font, CDN-hosted). Body: Source Sans 3. Mono: Source Code Pro. Token files in @utahdts/utah-design-system."
+    }
+  },
+
+  "VT": {
+    "state": { "name": "Vermont", "abbreviation": "VT" },
+    "color": {
+      "primary": "#006B3C",
+      "secondary": "#003087",
+      "accent": "#F0C040",
+      "background": "#FFFFFF",
+      "surface": "#EEF6EE",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Open Sans, Arial, sans-serif",
+      "font-body": "Open Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://vermont.gov",
+      "source": "inferred",
+      "notes": "Vermont Web Design System (Drupal-based, CMO). Forest green #006B3C primary (Green Mountain State). Vermont.gov header uses forest green. Open Sans observed. WCAG 2.1 AA required by April 24, 2026."
+    }
+  },
+
+  "VA": {
+    "state": { "name": "Virginia", "abbreviation": "VA" },
+    "color": {
+      "primary": "#004C97",
+      "secondary": "#002D62",
+      "accent": "#CE1126",
+      "background": "#FFFFFF",
+      "surface": "#EEF4FA",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Open Sans, Arial, sans-serif",
+      "font-body": "Open Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://www.developer.virginia.gov",
+      "source": "official-brand-guide",
+      "notes": "Commonwealth Design System (developer.virginia.gov). Primary navy #004C97 per Commonwealth style guide. Red #CE1126 from state flag (Virtus figure). Figma, Sketch, and Adobe XD design files available. Open Sans on Commonwealth digital properties."
+    }
+  },
+
+  "WA": {
+    "state": { "name": "Washington", "abbreviation": "WA" },
+    "color": {
+      "primary": "#00543A",
+      "secondary": "#1A876A",
+      "accent": "#C68C15",
+      "background": "#FFFFFF",
+      "surface": "#EEF6F2",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Open Sans, Arial, sans-serif",
+      "font-body": "Open Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://wa.gov",
+      "source": "official-brand-guide",
+      "notes": "Washington State Design System (OCIO/WaTech). State green #00543A from the state flag (George Washington portrait on green). Gold #C68C15 accent. Open Sans primary digital typeface. Some WA agency properties use blue #004BC1 for action elements."
+    }
+  },
+
+  "WV": {
+    "state": { "name": "West Virginia", "abbreviation": "WV" },
+    "color": {
+      "primary": "#003087",
+      "secondary": "#004B87",
+      "accent": "#F0C040",
+      "background": "#FFFFFF",
+      "surface": "#F0F4F8",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Open Sans, Arial, sans-serif",
+      "font-body": "Open Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://wv.gov",
+      "source": "inferred",
+      "notes": "West Virginia.gov navy blue and gold. State seal is dark blue. No public design system. Open Sans on WV digital properties."
+    }
+  },
+
+  "WI": {
+    "state": { "name": "Wisconsin", "abbreviation": "WI" },
+    "color": {
+      "primary": "#003087",
+      "secondary": "#0062A3",
+      "accent": "#F0C040",
+      "background": "#FFFFFF",
+      "surface": "#EEF4FA",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Open Sans, Arial, sans-serif",
+      "font-body": "Open Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://wisconsin.gov",
+      "source": "inferred",
+      "notes": "Wisconsin.gov navy blue and gold. State flag is dark blue with state seal in gold. No public design system. Open Sans on Wisconsin digital properties."
+    }
+  },
+
+  "WY": {
+    "state": { "name": "Wyoming", "abbreviation": "WY" },
+    "color": {
+      "primary": "#003087",
+      "secondary": "#004B87",
+      "accent": "#C8102E",
+      "background": "#FFFFFF",
+      "surface": "#F0F4F8",
+      "text-primary": "#1A1A1A",
+      "text-on-primary": "#FFFFFF",
+      "border": "#CCCCCC"
+    },
+    "typography": {
+      "font-heading": "Open Sans, Arial, sans-serif",
+      "font-body": "Open Sans, Arial, sans-serif",
+      "font-mono": null
+    },
+    "theme": {
+      "design-system-url": "https://wyoming.gov",
+      "source": "inferred",
+      "notes": "Wyoming.gov navy blue primary. State flag is dark blue with white bison silhouette and red/white border. No public design system. Open Sans observed."
+    }
+  }
+}

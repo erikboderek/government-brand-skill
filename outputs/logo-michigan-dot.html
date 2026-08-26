@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Michigan Dept of Transportation — Logo Variants</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: #F0EFED;
+    padding: 40px 32px;
+    color: #1a1a1a;
+  }
+  h1 { font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; color: #888; margin-bottom: 6px; }
+  .meta { font-size: 12px; color: #aaa; margin-bottom: 36px; display: flex; gap: 20px; align-items: center; }
+  .token-pill { display: inline-flex; align-items: center; gap: 6px; background: #e8e7e5; border-radius: 20px; padding: 3px 10px 3px 6px; font-size: 11px; color: #666; font-weight: 600; }
+  .dot { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+  .variant-group { margin-bottom: 52px; }
+  .variant-label { font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 700; color: #999; margin-bottom: 6px; }
+  .variant-note { font-size: 12px; color: #aaa; margin-bottom: 16px; line-height: 1.5; max-width: 680px; }
+  .swatch { display: inline-block; border-radius: 4px; padding: 28px 36px; margin-bottom: 6px; }
+  .swatch svg { display: block; }
+  .on-white   { background: #FFFFFF; border: 1px solid #E5E5E5; }
+  .on-navy    { background: #00274C; }
+  .on-gold    { background: #FFCB05; }
+  .on-checker { background: repeating-conic-gradient(#ccc 0% 25%, #e8e7e5 0% 50%) 0 0 / 18px 18px; border: 1px solid #ccc; }
+  .row { display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-start; }
+  .col { display: flex; flex-direction: column; gap: 8px; }
+  .bg-label { font-size: 10px; color: #bbb; text-align: center; letter-spacing: 0.06em; }
+  .download-row { margin-top: 48px; padding-top: 24px; border-top: 1px solid #ddd; display: flex; gap: 10px; align-items: center; }
+  .dl-btn { font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 8px 16px; border-radius: 6px; cursor: pointer; border: 1px solid #ccc; background: #fff; color: #333; font-family: inherit; transition: all 0.15s; }
+  .dl-btn:hover { background: #1a1a1a; color: #fff; border-color: #1a1a1a; }
+  .dl-btn.approve { background: #00274C; color: #FFCB05; border-color: #00274C; }
+  .dl-btn.approve:hover { background: #001a36; border-color: #001a36; }
+  .toast { position: fixed; bottom: 24px; right: 24px; background: #1a3a1a; border: 1px solid #2d6a2d; color: #90ee90; border-radius: 8px; padding: 10px 18px; font-size: 12px; display: none; z-index: 999; }
+</style>
+</head>
+<body>
+
+<h1>Michigan Department of Transportation — Logo Variants</h1>
+<div class="meta">
+  Lockup Study · 4 Variants
+  <span class="token-pill"><span class="dot" style="background:#00274C;"></span> Primary #00274C</span>
+  <span class="token-pill"><span class="dot" style="background:#FFCB05;"></span> Accent #FFCB05</span>
+  <span class="token-pill"><span class="dot" style="background:#0057A8;"></span> Link #0057A8</span>
+  <span class="token-pill" style="letter-spacing:0;">Open Sans</span>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════
+     VARIANT 01 — MDOT · Diamond motif · Navy + Gold
+     Highway diamond sign as a natural DOT icon language
+ ═══════════════════════════════════════════════════════ -->
+<div class="variant-group">
+  <div class="variant-label">01 — Diamond Motif · MDOT · Navy + Gold</div>
+  <div class="variant-note">"MDOT" as the strong anchor in Michigan navy. A rotated diamond (referencing highway signage language) carries the gold accent. "Michigan Department of Transportation" tracked out below.</div>
+  <div class="row">
+    <div class="col">
+      <div class="swatch on-white">
+        <svg id="v1-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 110" width="510" height="82">
+          <!-- Diamond icon -->
+          <rect x="12" y="28" width="44" height="44" rx="4" transform="rotate(45 34 50)" fill="#FFCB05"/>
+          <rect x="18" y="34" width="32" height="32" rx="2" transform="rotate(45 34 50)" fill="none" stroke="#00274C" stroke-width="2.5"/>
+          <!-- M inside diamond -->
+          <text x="34" y="55" font-family="'Open Sans',Arial,sans-serif" font-weight="800" font-size="18" fill="#00274C" text-anchor="middle">M</text>
+          <!-- MDOT wordmark -->
+          <text x="80" y="64" font-family="'Open Sans',Arial,sans-serif" font-weight="800" font-size="62" letter-spacing="-1.5" fill="#00274C">MDOT</text>
+          <!-- Full name -->
+          <text x="80" y="86" font-family="'Open Sans',Arial,sans-serif" font-weight="300" font-size="13.5" letter-spacing="2.8" fill="#00274C">MICHIGAN DEPT OF TRANSPORTATION</text>
+          <rect x="80" y="90" width="500" height="2.5" rx="1.25" fill="#FFCB05"/>
+        </svg>
+      </div>
+      <div class="bg-label">white</div>
+    </div>
+    <div class="col">
+      <div class="swatch on-navy">
+        <svg id="v1-navy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 110" width="510" height="82">
+          <rect x="12" y="28" width="44" height="44" rx="4" transform="rotate(45 34 50)" fill="#FFCB05"/>
+          <rect x="18" y="34" width="32" height="32" rx="2" transform="rotate(45 34 50)" fill="none" stroke="#00274C" stroke-width="2.5"/>
+          <text x="34" y="55" font-family="'Open Sans',Arial,sans-serif" font-weight="800" font-size="18" fill="#00274C" text-anchor="middle">M</text>
+          <text x="80" y="64" font-family="'Open Sans',Arial,sans-serif" font-weight="800" font-size="62" letter-spacing="-1.5" fill="#FFFFFF">MDOT</text>
+          <text x="80" y="86" font-family="'Open Sans',Arial,sans-serif" font-weight="300" font-size="13.5" letter-spacing="2.8" fill="#aac4de">MICHIGAN DEPT OF TRANSPORTATION</text>
+          <rect x="80" y="90" width="500" height="2.5" rx="1.25" fill="#FFCB05"/>
+        </svg>
+      </div>
+      <div class="bg-label">navy bg</div>
+    </div>
+    <div class="col">
+      <div class="swatch on-checker">
+        <svg id="v1-trans" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 110" width="510" height="82">
+          <rect x="12" y="28" width="44" height="44" rx="4" transform="rotate(45 34 50)" fill="#FFCB05"/>
+          <rect x="18" y="34" width="32" height="32" rx="2" transform="rotate(45 34 50)" fill="none" stroke="#00274C" stroke-width="2.5"/>
+          <text x="34" y="55" font-family="'Open Sans',Arial,sans-serif" font-weight="800" font-size="18" fill="#00274C" text-anchor="middle">M</text>
+          <text x="80" y="64" font-family="'Open Sans',Arial,sans-serif" font-weight="800" font-size="62" letter-spacing="-1.5" fill="#00274C">MDOT</text>
+          <text x="80" y="86" font-family="'Open Sans',Arial,sans-serif" font-weight="300" font-size="13.5" letter-spacing="2.8" fill="#00274C">MICHIGAN DEPT OF TRANSPORTATION</text>
+          <rect x="80" y="90" width="500" height="2.5" rx="1.25" fill="#FFCB05"/>
+        </svg>
+      </div>
+      <div class="bg-label">transparent</div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════
+     VARIANT 02 — Road / path chevron · Moving forward
+     DOT-specific motion language
+ ═══════════════════════════════════════════════════════ -->
+<div class="variant-group">
+  <div class="variant-label">02 — Forward Chevron · Motion Language · Navy + Gold</div>
+  <div class="variant-note">Converging chevron lines suggest a road vanishing point — pure DOT visual language. "Michigan" in light weight over "TRANSPORTATION" bold creates a strong two-line read.</div>
+  <div class="row">
+    <div class="col">
+      <div class="swatch on-white">
+        <svg id="v2-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 100" width="496" height="80">
+          <!-- Chevron road marks -->
+          <polygon points="0,90 28,10 40,10 12,90" fill="#FFCB05"/>
+          <polygon points="16,90 44,10 56,10 28,90" fill="#00274C" opacity="0.4"/>
+          <polygon points="32,90 60,10 72,10 44,90" fill="#00274C" opacity="0.18"/>
+          <!-- Wordmark -->
+          <text x="88" y="46" font-family="'Open Sans',Arial,sans-serif" font-weight="300" font-size="22" letter-spacing="5" fill="#00274C">MICHIGAN</text>
+          <text x="86" y="80" font-family="'Open Sans',Arial,sans-serif" font-weight="800" font-size="36" letter-spacing="1" fill="#00274C">TRANSPORTATION</text>
+        </svg>
+      </div>
+      <div class="bg-label">white</div>
+    </div>
+    <div class="col">
+      <div class="swatch on-navy">
+        <svg id="v2-navy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 100" width="496" height="80">
+          <polygon points="0,90 28,10 40,10 12,90" fill="#FFCB05"/>
+          <polygon points="16,90 44,10 56,10 28,90" fill="#FFFFFF" opacity="0.25"/>
+          <polygon points="32,90 60,10 72,10 44,90" fill="#FFFFFF" opacity="0.1"/>
+          <text x="88" y="46" font-family="'Open Sans',Arial,sans-serif" font-weight="300" font-size="22" letter-spacing="5" fill="#aac4de">MICHIGAN</text>
+          <text x="86" y="80" font-family="'Open Sans',Arial,sans-serif" font-weight="800" font-size="36" letter-spacing="1" fill="#FFFFFF">TRANSPORTATION</text>
+        </svg>
+      </div>
+      <div class="bg-label">navy bg</div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════
+     VARIANT 03 — Big "MI" monogram · Gold on Navy
+     State abbreviation as badge, very recognizable
+ ═══════════════════════════════════════════════════════ -->
+<div class="variant-group">
+  <div class="variant-label">03 — MI Monogram Badge · Gold + Navy</div>
+  <div class="variant-note">The "MI" abbreviation in Michigan gold on a navy square badge. Clean DOT acronym "DEPT OF TRANSPORTATION" to the right. Crisp and authoritative — looks great as an avatar or tile icon.</div>
+  <div class="row">
+    <div class="col">
+      <div class="swatch on-white">
+        <svg id="v3-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 100" width="464" height="80">
+          <!-- Badge -->
+          <rect x="0" y="6" width="86" height="86" rx="8" fill="#00274C"/>
+          <text x="43" y="68" font-family="'Open Sans',Arial,sans-serif" font-weight="800" font-size="58" letter-spacing="-2" fill="#FFCB05" text-anchor="middle">MI</text>
+          <!-- Separator -->
+          <rect x="104" y="18" width="3" height="62" rx="1.5" fill="#ddd"/>
+          <!-- Right side -->
+          <text x="122" y="46" font-family="'Open Sans',Arial,sans-serif" font-weight="800" font-size="24" letter-spacing="0.5" fill="#00274C">MICHIGAN</text>
+          <text x="122" y="68" font-family="'Open Sans',Arial,sans-serif" font-weight="300" font-size="14" letter-spacing="3" fill="#555">DEPT OF TRANSPORTATION</text>
+          <rect x="122" y="76" width="380" height="3" rx="1.5" fill="#FFCB05"/>
+        </svg>
+      </div>
+      <div class="bg-label">white</div>
+    </div>
+    <div class="col">
+      <div class="swatch on-gold">
+        <svg id="v3-gold" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 100" width="464" height="80">
+          <rect x="0" y="6" width="86" height="86" rx="8" fill="#00274C"/>
+          <text x="43" y="68" font-family="'Open Sans',Arial,sans-serif" font-weight="800" font-size="58" letter-spacing="-2" fill="#FFCB05" text-anchor="middle">MI</text>
+          <rect x="104" y="18" width="3" height="62" rx="1.5" fill="rgba(0,39,76,0.2)"/>
+          <text x="122" y="46" font-family="'Open Sans',Arial,sans-serif" font-weight="800" font-size="24" letter-spacing="0.5" fill="#00274C">MICHIGAN</text>
+          <text x="122" y="68" font-family="'Open Sans',Arial,sans-serif" font-weight="300" font-size="14" letter-spacing="3" fill="#003060">DEPT OF TRANSPORTATION</text>
+          <rect x="122" y="76" width="380" height="3" rx="1.5" fill="#00274C"/>
+        </svg>
+      </div>
+      <div class="bg-label">gold bg</div>
+    </div>
+    <div class="col">
+      <div class="swatch on-checker">
+        <svg id="v3-trans" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 100" width="464" height="80">
+          <rect x="0" y="6" width="86" height="86" rx="8" fill="#00274C"/>
+          <text x="43" y="68" font-family="'Open Sans',Arial,sans-serif" font-weight="800" font-size="58" letter-spacing="-2" fill="#FFCB05" text-anchor="middle">MI</text>
+          <rect x="104" y="18" width="3" height="62" rx="1.5" fill="#ccc"/>
+          <text x="122" y="46" font-family="'Open Sans',Arial,sans-serif" font-weight="800" font-size="24" letter-spacing="0.5" fill="#00274C">MICHIGAN</text>
+          <text x="122" y="68" font-family="'Open Sans',Arial,sans-serif" font-weight="300" font-size="14" letter-spacing="3" fill="#555">DEPT OF TRANSPORTATION</text>
+          <rect x="122" y="76" width="380" height="3" rx="1.5" fill="#FFCB05"/>
+        </svg>
+      </div>
+      <div class="bg-label">transparent</div>
+    </div>
+  </div>
+</div>
+
+<!-- BONUS: nav bar -->
+<div class="variant-group">
+  <div class="variant-label">BONUS — Compact Nav Bar Size</div>
+  <div class="variant-note">Diamond icon + "MDOT" abbreviated for header/nav use. Gold accent survives at small scale.</div>
+  <div class="row">
+    <div class="col">
+      <div class="swatch on-white" style="padding:12px 24px;">
+        <svg id="v4-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 40" width="440" height="40">
+          <rect x="4" y="8" width="22" height="22" rx="2" transform="rotate(45 15 19)" fill="#FFCB05"/>
+          <text x="15" y="23" font-family="'Open Sans',Arial,sans-serif" font-weight="800" font-size="9" fill="#00274C" text-anchor="middle">M</text>
+          <text x="42" y="30" font-family="'Open Sans',Arial,sans-serif" font-weight="800" font-size="28" letter-spacing="-0.5" fill="#00274C">MDOT</text>
+          <rect x="133" y="6" width="2" height="28" rx="1" fill="#ddd"/>
+          <text x="143" y="20" font-family="'Open Sans',Arial,sans-serif" font-weight="300" font-size="9" letter-spacing="2" fill="#00274C">MICHIGAN DEPT OF</text>
+          <text x="143" y="33" font-family="'Open Sans',Arial,sans-serif" font-weight="700" font-size="11" letter-spacing="1" fill="#00274C">TRANSPORTATION</text>
+        </svg>
+      </div>
+      <div class="bg-label">nav · white</div>
+    </div>
+    <div class="col">
+      <div class="swatch on-navy" style="padding:12px 24px;">
+        <svg id="v4-navy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 40" width="440" height="40">
+          <rect x="4" y="8" width="22" height="22" rx="2" transform="rotate(45 15 19)" fill="#FFCB05"/>
+          <text x="15" y="23" font-family="'Open Sans',Arial,sans-serif" font-weight="800" font-size="9" fill="#00274C" text-anchor="middle">M</text>
+          <text x="42" y="30" font-family="'Open Sans',Arial,sans-serif" font-weight="800" font-size="28" letter-spacing="-0.5" fill="#FFFFFF">MDOT</text>
+          <rect x="133" y="6" width="2" height="28" rx="1" fill="rgba(255,255,255,0.2)"/>
+          <text x="143" y="20" font-family="'Open Sans',Arial,sans-serif" font-weight="300" font-size="9" letter-spacing="2" fill="#aac4de">MICHIGAN DEPT OF</text>
+          <text x="143" y="33" font-family="'Open Sans',Arial,sans-serif" font-weight="700" font-size="11" letter-spacing="1" fill="#FFFFFF">TRANSPORTATION</text>
+        </svg>
+      </div>
+      <div class="bg-label">nav · navy</div>
+    </div>
+  </div>
+</div>
+
+<div class="download-row">
+  <button class="dl-btn" onclick="dlAll()">⬇ Export All SVGs</button>
+  <button class="dl-btn approve" onclick="approve()">✓ Approve &amp; Add to Static Resources</button>
+  <span style="font-size:11px;color:#aaa;margin-left:8px;">Approved file saves as <code>MichiganDOTLogo.svg</code></span>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+function dl(id,name){const el=document.getElementById(id);if(!el)return;const b=new Blob([el.outerHTML],{type:'image/svg+xml'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click();}
+function dlAll(){[['v1-white','mi-dot-v01-white.svg'],['v1-navy','mi-dot-v01-navy.svg'],['v1-trans','mi-dot-v01-transparent.svg'],['v2-white','mi-dot-v02-white.svg'],['v2-navy','mi-dot-v02-navy.svg'],['v3-white','mi-dot-v03-white.svg'],['v3-gold','mi-dot-v03-gold.svg'],['v3-trans','mi-dot-v03-transparent.svg'],['v4-white','mi-dot-v04-nav-white.svg'],['v4-navy','mi-dot-v04-nav-navy.svg']].forEach(([id,n])=>dl(id,n));toast('✓ All SVG variants downloaded');}
+function approve(){dl('v1-white','MichiganDOTLogo.svg');toast('✓ MichiganDOTLogo.svg saved — upload to Salesforce Static Resources');}
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',3500);}
+</script>
+</body>
+</html>

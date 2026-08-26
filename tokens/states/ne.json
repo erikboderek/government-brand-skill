@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "Nebraska",
+    "abbreviation": "NE"
+  },
+  "state": {
+    "name": "Nebraska",
+    "abbreviation": "NE"
+  },
+  "color": {
+    "primary": "#003087",
+    "secondary": "#C8102E",
+    "accent": "#F0C040",
+    "background": "#FFFFFF",
+    "surface": "#F5F5F5",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#CCCCCC"
+  },
+  "typography": {
+    "font-heading": "Open Sans, Arial, sans-serif",
+    "font-body": "Open Sans, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://nebraska.gov",
+    "source": "inferred",
+    "notes": "Nebraska.gov uses Tyler Forge design system (tylerforge.design). Navy and red from state flag/seal. Open Sans observed. Tyler Forge v3.8.1 actively maintained."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "Vermont",
+    "abbreviation": "VT"
+  },
+  "state": {
+    "name": "Vermont",
+    "abbreviation": "VT"
+  },
+  "color": {
+    "primary": "#006B3C",
+    "secondary": "#003087",
+    "accent": "#F0C040",
+    "background": "#FFFFFF",
+    "surface": "#EEF6EE",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#CCCCCC"
+  },
+  "typography": {
+    "font-heading": "Open Sans, Arial, sans-serif",
+    "font-body": "Open Sans, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://vermont.gov",
+    "source": "inferred",
+    "notes": "Vermont Web Design System (Drupal-based, CMO). Forest green #006B3C primary (Green Mountain State). Vermont.gov header uses forest green. Open Sans observed. WCAG 2.1 AA required by April 24, 2026."
+  }
+}

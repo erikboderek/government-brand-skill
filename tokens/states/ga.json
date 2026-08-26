@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "Georgia",
+    "abbreviation": "GA"
+  },
+  "state": {
+    "name": "Georgia",
+    "abbreviation": "GA"
+  },
+  "color": {
+    "primary": "#003366",
+    "secondary": "#C8102E",
+    "accent": "#F0C040",
+    "background": "#FFFFFF",
+    "surface": "#F5F5F5",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#CCCCCC"
+  },
+  "typography": {
+    "font-heading": "Open Sans, Arial, sans-serif",
+    "font-body": "Open Sans, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://georgia.gov",
+    "source": "official-brand-guide",
+    "notes": "Georgia Orchard Design System (GTA). Primary navy #003366. Red #C8102E from state flag. brand.georgia.gov publishes official brand standards. Open Sans is the official typeface. Orchard powers 80+ GovHub Drupal sites."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "Idaho",
+    "abbreviation": "ID"
+  },
+  "state": {
+    "name": "Idaho",
+    "abbreviation": "ID"
+  },
+  "color": {
+    "primary": "#003087",
+    "secondary": "#BE0000",
+    "accent": "#FFFFFF",
+    "background": "#FFFFFF",
+    "surface": "#F5F5F5",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#CCCCCC"
+  },
+  "typography": {
+    "font-heading": "Source Sans Pro, Arial, sans-serif",
+    "font-body": "Source Sans Pro, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://idaho.gov",
+    "source": "inferred",
+    "notes": "Idaho.gov uses deep navy primary, red accent from state seal. Source Sans Pro observed on Idaho state properties. No public design system."
+  }
+}

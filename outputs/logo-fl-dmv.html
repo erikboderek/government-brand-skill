@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Florida DMV — Logo Variants</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      color-scheme: light;
+      --primary: #003087;
+      --secondary: #00205B;
+      --accent: #F47920;
+      --border: #CCCCCC;
+      --surface: #F0F4F8;
+      --text: #1A1A1A;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background: #fafafa;
+      color: var(--text);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    .page-header {
+      background: var(--primary);
+      color: #fff;
+      padding: 26px 40px 22px;
+    }
+    .page-header h1 { font-size: 22px; font-weight: 700; margin-bottom: 6px; }
+    .header-meta {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      opacity: .85;
+    }
+    .header-meta a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    .header-meta a:hover { text-decoration: underline; }
+    .token-pills { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1px solid rgba(255,255,255,.3);
+      border-radius: 20px;
+      padding: 3px 10px;
+      font-size: 11.5px;
+      font-weight: 500;
+      background: rgba(255,255,255,.1);
+    }
+    .pill-dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+    .container { max-width: 1040px; margin: 0 auto; padding: 36px 40px 60px; }
+    .variant-block { margin-bottom: 0; }
+    hr.section-rule {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 40px 0;
+    }
+    .variant-header {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .variant-tag {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: var(--primary);
+      background: #E8EEF8;
+      border-radius: 4px;
+      padding: 3px 8px;
+    }
+    .variant-title { font-size: 15px; font-weight: 600; color: var(--text); }
+    .variant-desc { font-size: 12.5px; color: #666; margin-top: 2px; }
+    .swatches-row {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-top: 16px;
+    }
+    .swatch-panel {
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+    .swatch-panel-inner {
+      padding: 24px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 200px;
+    }
+    .swatch-panel-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 12px;
+      background: #fff;
+      border-top: 1px solid var(--border);
+      gap: 8px;
+    }
+    .swatch-bg-label { font-size: 11px; color: #777; font-weight: 500; }
+    .dl-btn {
+      font-family: 'Open Sans', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--primary);
+      background: transparent;
+      border: 1.5px solid var(--primary);
+      border-radius: 4px;
+      padding: 3px 10px;
+      cursor: pointer;
+      transition: all .15s;
+      white-space: nowrap;
+    }
+    .dl-btn:hover { background: var(--primary); color: #fff; }
+    .dl-btn.downloaded { color: #27AE60; border-color: #27AE60; }
+    .export-bar {
+      margin-top: 48px;
+      padding: 20px 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .export-bar p { font-size: 12.5px; color: #555; flex: 1; }
+    .export-bar p strong { color: var(--text); }
+    .export-all-btn {
+      font-family: 'Open Sans', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      color: #fff;
+      background: var(--primary);
+      border: none;
+      border-radius: 5px;
+      padding: 9px 20px;
+      cursor: pointer;
+      transition: background .15s;
+      white-space: nowrap;
+    }
+    .export-all-btn:hover { background: var(--secondary); }
+    /* V06 sub-variants layout */
+    .v06-grid {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-top: 16px;
+    }
+    .v06-subblock { }
+    .v06-label {
+      font-size: 11px;
+      font-weight: 600;
+      color: #888;
+      text-transform: uppercase;
+      letter-spacing: .8px;
+      margin-bottom: 8px;
+    }
+    @media (max-width: 640px) {
+      .container { padding: 24px 20px 40px; }
+      .page-header { padding: 20px; }
+      .swatch-panel-inner { min-width: 160px; padding: 20px 18px; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="page-header">
+  <h1>Florida Department of Motor Vehicles — Logo Variants</h1>
+  <div class="header-meta">
+    <span>Lockup study · 6 variants</span>
+    <a href="https://www.myflorida.com" target="_blank" rel="noopener">Florida Digital Service ↗</a>
+  </div>
+  <div class="token-pills">
+    <span class="pill"><span class="pill-dot" style="background:#003087;"></span>#003087 primary</span>
+    <span class="pill"><span class="pill-dot" style="background:#00205B;"></span>#00205B secondary</span>
+    <span class="pill"><span class="pill-dot" style="background:#F47920;"></span>#F47920 accent</span>
+    <span class="pill">
+      <a href="https://fonts.google.com/specimen/Open+Sans" target="_blank" rel="noopener" style="color:#F47920;text-decoration:none;font-weight:600;">Open Sans ↗</a>
+    </span>
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- ═══════════════════════════════════════════
+       V01 — Horizontal wordmark with dept stack
+  ═══════════════════════════════════════════ -->
+  <div class="variant-block" id="v01">
+    <div class="variant-header">
+      <span class="variant-tag">V01</span>
+      <div>
+        <div class="variant-title">Horizontal Wordmark + Department Stack</div>
+        <div class="variant-desc">"FLORIDA" navy 60px 700 | orange vertical rule | "DEPARTMENT OF / MOTOR VEHICLES" stacked right</div>
+      </div>
+    </div>
+
+    <!-- Layout math:
+         "FLORIDA" = 7 chars × ~43px/char at 60px ≈ 301px → LEFT_COL_WIDTH=310
+         RULE_X = 322 (310 + 12 gap), RIGHT_COL_X = 336 (322 + 14 gap)
+         viewBox width = 566 (336 + ~230 for right text)
+    -->
+    <div class="swatches-row">
+
+      <!-- White background -->
+      <div class="swatch-panel">
+        <div class="swatch-panel-inner" style="background:#fff;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 566 80" width="566" height="80" id="svg-v01-white">
+            <!-- LEFT: FLORIDA -->
+            <text x="0" y="62" font-family="'Open Sans', sans-serif" font-weight="700" font-size="60" fill="#003087" letter-spacing="2">FLORIDA</text>
+            <!-- Orange vertical rule -->
+            <rect x="322" y="4" width="4" height="72" fill="#F47920" rx="2"/>
+            <!-- RIGHT: DEPARTMENT OF (light) -->
+            <text x="336" y="30" font-family="'Open Sans', sans-serif" font-weight="300" font-size="17" fill="#003087" letter-spacing="1">DEPARTMENT OF</text>
+            <!-- RIGHT: MOTOR VEHICLES (bold orange) -->
+            <text x="336" y="58" font-family="'Open Sans', sans-serif" font-weight="700" font-size="24" fill="#F47920" letter-spacing="0.5">MOTOR VEHICLES</text>
+            <!-- deep navy accent line under right column -->
+            <rect x="336" y="66" width="220" height="3" fill="#00205B" rx="1"/>
+          </svg>
+        </div>
+        <div class="swatch-panel-footer">
+          <span class="swatch-bg-label">White</span>
+          <button class="dl-btn" onclick="dl('svg-v01-white','FlDMV-V01-White')">Download</button>
+        </div>
+      </div>
+
+      <!-- Navy background -->
+      <div class="swatch-panel">
+        <div class="swatch-panel-inner" style="background:#003087;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 566 80" width="566" height="80" id="svg-v01-navy">
+            <text x="0" y="62" font-family="'Open Sans', sans-serif" font-weight="700" font-size="60" fill="#ffffff" letter-spacing="2">FLORIDA</text>
+            <rect x="322" y="4" width="4" height="72" fill="#F47920" rx="2"/>
+            <text x="336" y="30" font-family="'Open Sans', sans-serif" font-weight="300" font-size="17" fill="rgba(255,255,255,0.75)" letter-spacing="1">DEPARTMENT OF</text>
+            <text x="336" y="58" font-family="'Open Sans', sans-serif" font-weight="700" font-size="24" fill="#F47920" letter-spacing="0.5">MOTOR VEHICLES</text>
+            <rect x="336" y="66" width="220" height="3" fill="rgba(255,255,255,0.4)" rx="1"/>
+          </svg>
+        </div>
+        <div class="swatch-panel-footer">
+          <span class="swatch-bg-label">Navy</span>
+          <button class="dl-btn" onclick="dl('svg-v01-navy','FlDMV-V01-Navy')">Download</button>
+        </div>
+      </div>
+
+      <!-- Transparent -->
+      <div class="swatch-panel">
+        <div class="swatch-panel-inner" style="background: repeating-conic-gradient(#e0e0e0 0% 25%, #fff 0% 50%) 0 0/20px 20px;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 566 80" width="566" height="80" id="svg-v01-transparent">
+            <text x="0" y="62" font-family="'Open Sans', sans-serif" font-weight="700" font-size="60" fill="#003087" letter-spacing="2">FLORIDA</text>
+            <rect x="322" y="4" width="4" height="72" fill="#F47920" rx="2"/>
+            <text x="336" y="30" font-family="'Open Sans', sans-serif" font-weight="300" font-size="17" fill="#003087" letter-spacing="1">DEPARTMENT OF</text>
+            <text x="336" y="58" font-family="'Open Sans', sans-serif" font-weight="700" font-size="24" fill="#F47920" letter-spacing="0.5">MOTOR VEHICLES</text>
+            <rect x="336" y="66" width="220" height="3" fill="#00205B" rx="1"/>
+          </svg>
+        </div>
+        <div class="swatch-panel-footer">
+          <span class="swatch-bg-label">Transparent</span>
+          <button class="dl-btn" onclick="dlTransparent('svg-v01-transparent','FlDMV-V01-Transparent')">Download</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <hr class="section-rule" />
+
+  <!-- ═══════════════════════════════════════════
+       V02 — Sunburst icon + FL badge + wordmark
+  ═══════════════════════════════════════════ -->
+  <div class="variant-block" id="v02">
+    <div class="variant-header">
+      <span class="variant-tag">V02</span>
+      <div>
+        <div class="variant-title">Sunburst Icon + Badge + Wordmark</div>
+        <div class="variant-desc">Stylized 8-point orange sunburst + navy square "FL" badge · wordmark right</div>
+      </div>
+    </div>
+
+    <div class="swatches-row">
+
+      <!-- White -->
+      <div class="swatch-panel">
+        <div class="swatch-panel-inner" style="background:#fff;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 80" width="480" height="80" id="svg-v02-white">
+            <!-- 8-point sunburst in orange, centered at 36,40 -->
+            <g transform="translate(36,40)">
+              <!-- 8 rays -->
+              <rect x="-4" y="-34" width="8" height="22" fill="#F47920" rx="3"/>
+              <rect x="-4" y="12" width="8" height="22" fill="#F47920" rx="3"/>
+              <rect x="12" y="-4" width="22" height="8" fill="#F47920" rx="3"/>
+              <rect x="-34" y="-4" width="22" height="8" fill="#F47920" rx="3"/>
+              <rect x="6" y="-30" width="8" height="22" fill="#F47920" rx="3" transform="rotate(45)"/>
+              <rect x="-14" y="-30" width="8" height="22" fill="#F47920" rx="3" transform="rotate(-45)"/>
+              <rect x="6" y="8" width="8" height="22" fill="#F47920" rx="3" transform="rotate(-45)"/>
+              <rect x="-14" y="8" width="8" height="22" fill="#F47920" rx="3" transform="rotate(45)"/>
+              <!-- center circle -->
+              <circle r="13" fill="#F47920"/>
+              <circle r="8" fill="#fff"/>
+            </g>
+            <!-- Navy badge -->
+            <rect x="78" y="12" width="46" height="56" fill="#003087" rx="5"/>
+            <text x="101" y="50" font-family="'Open Sans', sans-serif" font-weight="800" font-size="26" fill="#fff" text-anchor="middle" letter-spacing="-1">FL</text>
+            <!-- Wordmark -->
+            <text x="136" y="34" font-family="'Open Sans', sans-serif" font-weight="700" font-size="22" fill="#003087" letter-spacing=".5">Florida</text>
+            <text x="136" y="58" font-family="'Open Sans', sans-serif" font-weight="400" font-size="14" fill="#00205B" letter-spacing="1.5">MOTOR VEHICLES</text>
+          </svg>
+        </div>
+        <div class="swatch-panel-footer">
+          <span class="swatch-bg-label">White</span>
+          <button class="dl-btn" onclick="dl('svg-v02-white','FlDMV-V02-White')">Download</button>
+        </div>
+      </div>
+
+      <!-- Navy -->
+      <div class="swatch-panel">
+        <div class="swatch-panel-inner" style="background:#003087;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 80" width="480" height="80" id="svg-v02-navy">
+            <g transform="translate(36,40)">
+              <rect x="-4" y="-34" width="8" height="22" fill="#F47920" rx="3"/>
+              <rect x="-4" y="12" width="8" height="22" fill="#F47920" rx="3"/>
+              <rect x="12" y="-4" width="22" height="8" fill="#F47920" rx="3"/>
+              <rect x="-34" y="-4" width="22" height="8" fill="#F47920" rx="3"/>
+              <rect x="6" y="-30" width="8" height="22" fill="#F47920" rx="3" transform="rotate(45)"/>
+              <rect x="-14" y="-30" width="8" height="22" fill="#F47920" rx="3" transform="rotate(-45)"/>
+              <rect x="6" y="8" width="8" height="22" fill="#F47920" rx="3" transform="rotate(-45)"/>
+              <rect x="-14" y="8" width="8" height="22" fill="#F47920" rx="3" transform="rotate(45)"/>
+              <circle r="13" fill="#F47920"/>
+              <circle r="8" fill="#003087"/>
+            </g>
+            <rect x="78" y="12" width="46" height="56" fill="rgba(255,255,255,0.15)" rx="5" stroke="#fff" stroke-width="1.5"/>
+            <text x="101" y="50" font-family="'Open Sans', sans-serif" font-weight="800" font-size="26" fill="#fff" text-anchor="middle" letter-spacing="-1">FL</text>
+            <text x="136" y="34" font-family="'Open Sans', sans-serif" font-weight="700" font-size="22" fill="#fff" letter-spacing=".5">Florida</text>
+            <text x="136" y="58" font-family="'Open Sans', sans-serif" font-weight="400" font-size="14" fill="rgba(255,255,255,0.75)" letter-spacing="1.5">MOTOR VEHICLES</text>
+          </svg>
+        </div>
+        <div class="swatch-panel-footer">
+          <span class="swatch-bg-label">Navy</span>
+          <button class="dl-btn" onclick="dl('svg-v02-navy','FlDMV-V02-Navy')">Download</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <hr class="section-rule" />
+
+  <!-- ═══════════════════════════════════════════
+       V03 — Stacked all-caps
+  ═══════════════════════════════════════════ -->
+  <div class="variant-block" id="v03">
+    <div class="variant-header">
+      <span class="variant-tag">V03</span>
+      <div>
+        <div class="variant-title">Stacked All-Caps Wordmark</div>
+        <div class="variant-desc">"FLORIDA" 900 64px navy / orange 4px rule / "DEPARTMENT OF MOTOR VEHICLES" 300 tracked #00205B</div>
+      </div>
+    </div>
+
+    <div class="swatches-row">
+
+      <!-- White -->
+      <div class="swatch-panel">
+        <div class="swatch-panel-inner" style="background:#fff; padding: 28px 32px;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 118" width="460" height="118" id="svg-v03-white">
+            <text x="0" y="64" font-family="'Open Sans', sans-serif" font-weight="900" font-size="64" fill="#003087" letter-spacing="-1">FLORIDA</text>
+            <rect x="0" y="72" width="460" height="4" fill="#F47920" rx="2"/>
+            <text x="2" y="106" font-family="'Open Sans', sans-serif" font-weight="300" font-size="18" fill="#00205B" letter-spacing="4">DEPARTMENT OF MOTOR VEHICLES</text>
+          </svg>
+        </div>
+        <div class="swatch-panel-footer">
+          <span class="swatch-bg-label">White</span>
+          <button class="dl-btn" onclick="dl('svg-v03-white','FlDMV-V03-White')">Download</button>
+        </div>
+      </div>
+
+      <!-- Navy -->
+      <div class="swatch-panel">
+        <div class="swatch-panel-inner" style="background:#003087; padding: 28px 32px;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 118" width="460" height="118" id="svg-v03-navy">
+            <text x="0" y="64" font-family="'Open Sans', sans-serif" font-weight="900" font-size="64" fill="#fff" letter-spacing="-1">FLORIDA</text>
+            <rect x="0" y="72" width="460" height="4" fill="#F47920" rx="2"/>
+            <text x="2" y="106" font-family="'Open Sans', sans-serif" font-weight="300" font-size="18" fill="rgba(255,255,255,0.8)" letter-spacing="4">DEPARTMENT OF MOTOR VEHICLES</text>
+          </svg>
+        </div>
+        <div class="swatch-panel-footer">
+          <span class="swatch-bg-label">Navy</span>
+          <button class="dl-btn" onclick="dl('svg-v03-navy','FlDMV-V03-Navy')">Download</button>
+        </div>
+      </div>
+
+      <!-- Transparent -->
+      <div class="swatch-panel">
+        <div class="swatch-panel-inner" style="background: repeating-conic-gradient(#e0e0e0 0% 25%, #fff 0% 50%) 0 0/20px 20px; padding: 28px 32px;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 118" width="460" height="118" id="svg-v03-transparent">
+            <text x="0" y="64" font-family="'Open Sans', sans-serif" font-weight="900" font-size="64" fill="#003087" letter-spacing="-1">FLORIDA</text>
+            <rect x="0" y="72" width="460" height="4" fill="#F47920" rx="2"/>
+            <text x="2" y="106" font-family="'Open Sans', sans-serif" font-weight="300" font-size="18" fill="#00205B" letter-spacing="4">DEPARTMENT OF MOTOR VEHICLES</text>
+          </svg>
+        </div>
+        <div class="swatch-panel-footer">
+          <span class="swatch-bg-label">Transparent</span>
+          <button class="dl-btn" onclick="dlTransparent('svg-v03-transparent','FlDMV-V03-Transparent')">Download</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <hr class="section-rule" />
+
+  <!-- ═══════════════════════════════════════════
+       V04 — Compact nav 40px
+  ═══════════════════════════════════════════ -->
+  <div class="variant-block" id="v04">
+    <div class="variant-header">
+      <span class="variant-tag">V04</span>
+      <div>
+        <div class="variant-title">Compact Nav Lockup (40px)</div>
+        <div class="variant-desc">"FLORIDA" 36px bold | orange rule | dept text — designed for nav bars</div>
+      </div>
+    </div>
+
+    <!-- Layout math (compact):
+         "FLORIDA" at 36px ≈ 185px → LEFT_COL_WIDTH=195
+         RULE_X=203, RIGHT_COL_X=214, vb_w=430
+    -->
+    <div class="swatches-row">
+
+      <!-- White -->
+      <div class="swatch-panel">
+        <div class="swatch-panel-inner" style="background:#fff; padding: 16px 24px;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 40" width="430" height="40" id="svg-v04-white">
+            <text x="0" y="30" font-family="'Open Sans', sans-serif" font-weight="700" font-size="36" fill="#003087" letter-spacing="1">FLORIDA</text>
+            <rect x="203" y="2" width="3" height="36" fill="#F47920" rx="1.5"/>
+            <text x="214" y="18" font-family="'Open Sans', sans-serif" font-weight="300" font-size="11" fill="#003087" letter-spacing=".8">DEPARTMENT OF</text>
+            <text x="214" y="34" font-family="'Open Sans', sans-serif" font-weight="700" font-size="14" fill="#F47920" letter-spacing=".3">MOTOR VEHICLES</text>
+          </svg>
+        </div>
+        <div class="swatch-panel-footer">
+          <span class="swatch-bg-label">White</span>
+          <button class="dl-btn" onclick="dl('svg-v04-white','FlDMV-V04-White')">Download</button>
+        </div>
+      </div>
+
+      <!-- Navy -->
+      <div class="swatch-panel">
+        <div class="swatch-panel-inner" style="background:#003087; padding: 16px 24px;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 40" width="430" height="40" id="svg-v04-navy">
+            <text x="0" y="30" font-family="'Open Sans', sans-serif" font-weight="700" font-size="36" fill="#fff" letter-spacing="1">FLORIDA</text>
+            <rect x="203" y="2" width="3" height="36" fill="#F47920" rx="1.5"/>
+            <text x="214" y="18" font-family="'Open Sans', sans-serif" font-weight="300" font-size="11" fill="rgba(255,255,255,0.7)" letter-spacing=".8">DEPARTMENT OF</text>
+            <text x="214" y="34" font-family="'Open Sans', sans-serif" font-weight="700" font-size="14" fill="#F47920" letter-spacing=".3">MOTOR VEHICLES</text>
+          </svg>
+        </div>
+        <div class="swatch-panel-footer">
+          <span class="swatch-bg-label">Navy</span>
+          <button class="dl-btn" onclick="dl('svg-v04-navy','FlDMV-V04-Navy')">Download</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <hr class="section-rule" />
+
+  <!-- ═══════════════════════════════════════════
+       V05 — Department only with left rule
+  ═══════════════════════════════════════════ -->
+  <div class="variant-block" id="v05">
+    <div class="variant-header">
+      <span class="variant-tag">V05</span>
+      <div>
+        <div class="variant-title">Department-Only Lockup</div>
+        <div class="variant-desc">Left navy rule | "Motor Vehicles" 700 32px / "DEPARTMENT" tracked 300 / orange + navy underlines</div>
+      </div>
+    </div>
+
+    <div class="swatches-row">
+
+      <!-- White -->
+      <div class="swatch-panel">
+        <div class="swatch-panel-inner" style="background:#fff; padding: 20px 28px;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 82" width="360" height="82" id="svg-v05-white">
+            <!-- Left navy rule -->
+            <rect x="0" y="0" width="4" height="82" fill="#003087" rx="2"/>
+            <!-- DEPARTMENT (tracked 300) -->
+            <text x="18" y="22" font-family="'Open Sans', sans-serif" font-weight="300" font-size="14" fill="#003087" letter-spacing="4">DEPARTMENT</text>
+            <!-- Motor Vehicles (bold 32px) -->
+            <text x="18" y="58" font-family="'Open Sans', sans-serif" font-weight="700" font-size="32" fill="#003087">Motor Vehicles</text>
+            <!-- orange underline -->
+            <rect x="18" y="64" width="320" height="3" fill="#F47920" rx="1.5"/>
+            <!-- deep navy underline -->
+            <rect x="18" y="70" width="320" height="2" fill="#00205B" rx="1"/>
+          </svg>
+        </div>
+        <div class="swatch-panel-footer">
+          <span class="swatch-bg-label">White</span>
+          <button class="dl-btn" onclick="dl('svg-v05-white','FlDMV-V05-White')">Download</button>
+        </div>
+      </div>
+
+      <!-- Navy -->
+      <div class="swatch-panel">
+        <div class="swatch-panel-inner" style="background:#003087; padding: 20px 28px;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 82" width="360" height="82" id="svg-v05-navy">
+            <rect x="0" y="0" width="4" height="82" fill="#F47920" rx="2"/>
+            <text x="18" y="22" font-family="'Open Sans', sans-serif" font-weight="300" font-size="14" fill="rgba(255,255,255,0.7)" letter-spacing="4">DEPARTMENT</text>
+            <text x="18" y="58" font-family="'Open Sans', sans-serif" font-weight="700" font-size="32" fill="#fff">Motor Vehicles</text>
+            <rect x="18" y="64" width="320" height="3" fill="#F47920" rx="1.5"/>
+            <rect x="18" y="70" width="320" height="2" fill="rgba(255,255,255,0.3)" rx="1"/>
+          </svg>
+        </div>
+        <div class="swatch-panel-footer">
+          <span class="swatch-bg-label">Navy</span>
+          <button class="dl-btn" onclick="dl('svg-v05-navy','FlDMV-V05-Navy')">Download</button>
+        </div>
+      </div>
+
+      <!-- Transparent -->
+      <div class="swatch-panel">
+        <div class="swatch-panel-inner" style="background: repeating-conic-gradient(#e0e0e0 0% 25%, #fff 0% 50%) 0 0/20px 20px; padding: 20px 28px;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 82" width="360" height="82" id="svg-v05-transparent">
+            <rect x="0" y="0" width="4" height="82" fill="#003087" rx="2"/>
+            <text x="18" y="22" font-family="'Open Sans', sans-serif" font-weight="300" font-size="14" fill="#003087" letter-spacing="4">DEPARTMENT</text>
+            <text x="18" y="58" font-family="'Open Sans', sans-serif" font-weight="700" font-size="32" fill="#003087">Motor Vehicles</text>
+            <rect x="18" y="64" width="320" height="3" fill="#F47920" rx="1.5"/>
+            <rect x="18" y="70" width="320" height="2" fill="#00205B" rx="1"/>
+          </svg>
+        </div>
+        <div class="swatch-panel-footer">
+          <span class="swatch-bg-label">Transparent</span>
+          <button class="dl-btn" onclick="dlTransparent('svg-v05-transparent','FlDMV-V05-Transparent')">Download</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <hr class="section-rule" />
+
+  <!-- ═══════════════════════════════════════════
+       V06 — Three sub-variants
+  ═══════════════════════════════════════════ -->
+  <div class="variant-block" id="v06">
+    <div class="variant-header">
+      <span class="variant-tag">V06</span>
+      <div>
+        <div class="variant-title">Monogram Variants</div>
+        <div class="variant-desc">Three sub-variants: typographic monogram (a), filled badge (b), circle seal (c)</div>
+      </div>
+    </div>
+
+    <div class="v06-grid">
+
+      <!-- V06a -->
+      <div class="v06-subblock">
+        <div class="v06-label">V06a — Stacked monogram</div>
+        <div class="swatches-row" style="margin-top:0;">
+
+          <!-- White -->
+          <div class="swatch-panel">
+            <div class="swatch-panel-inner" style="background:#fff; padding: 24px 28px;">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 110" width="140" height="110" id="svg-v06a-white">
+                <text x="70" y="76" font-family="'Open Sans', sans-serif" font-weight="900" font-size="72" fill="#003087" text-anchor="middle" letter-spacing="-3">FL</text>
+                <text x="70" y="100" font-family="'Open Sans', sans-serif" font-weight="500" font-size="14" fill="#003087" text-anchor="middle" letter-spacing="2">MOTOR VEHICLES</text>
+              </svg>
+            </div>
+            <div class="swatch-panel-footer">
+              <span class="swatch-bg-label">White</span>
+              <button class="dl-btn" onclick="dl('svg-v06a-white','FlDMV-V06a-White')">Download</button>
+            </div>
+          </div>
+
+          <!-- Navy -->
+          <div class="swatch-panel">
+            <div class="swatch-panel-inner" style="background:#003087; padding: 24px 28px;">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 110" width="140" height="110" id="svg-v06a-navy">
+                <text x="70" y="76" font-family="'Open Sans', sans-serif" font-weight="900" font-size="72" fill="#fff" text-anchor="middle" letter-spacing="-3">FL</text>
+                <text x="70" y="100" font-family="'Open Sans', sans-serif" font-weight="500" font-size="14" fill="rgba(255,255,255,0.8)" text-anchor="middle" letter-spacing="2">MOTOR VEHICLES</text>
+              </svg>
+            </div>
+            <div class="swatch-panel-footer">
+              <span class="swatch-bg-label">Navy</span>
+              <button class="dl-btn" onclick="dl('svg-v06a-navy','FlDMV-V06a-Navy')">Download</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- V06b -->
+      <div class="v06-subblock">
+        <div class="v06-label">V06b — Filled rect badge + wordmark</div>
+        <div class="swatches-row" style="margin-top:0;">
+
+          <!-- White -->
+          <div class="swatch-panel">
+            <div class="swatch-panel-inner" style="background:#fff; padding: 20px 24px;">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 70" width="280" height="70" id="svg-v06b-white">
+                <!-- Badge rect 100x64 rx:6 -->
+                <rect x="0" y="3" width="100" height="64" fill="#003087" rx="6"/>
+                <!-- FL in accent -->
+                <text x="50" y="54" font-family="'Open Sans', sans-serif" font-weight="900" font-size="42" fill="#F47920" text-anchor="middle" letter-spacing="-2">FL</text>
+                <!-- MOTOR VEHICLES right -->
+                <text x="116" y="32" font-family="'Open Sans', sans-serif" font-weight="700" font-size="14" fill="#003087" letter-spacing=".5">FLORIDA</text>
+                <text x="116" y="54" font-family="'Open Sans', sans-serif" font-weight="600" font-size="14" fill="#003087" letter-spacing=".5">MOTOR VEHICLES</text>
+              </svg>
+            </div>
+            <div class="swatch-panel-footer">
+              <span class="swatch-bg-label">White</span>
+              <button class="dl-btn" onclick="dl('svg-v06b-white','FlDMV-V06b-White')">Download</button>
+            </div>
+          </div>
+
+          <!-- Navy -->
+          <div class="swatch-panel">
+            <div class="swatch-panel-inner" style="background:#003087; padding: 20px 24px;">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 70" width="280" height="70" id="svg-v06b-navy">
+                <rect x="0" y="3" width="100" height="64" fill="rgba(255,255,255,0.12)" rx="6" stroke="#fff" stroke-width="1.5"/>
+                <text x="50" y="54" font-family="'Open Sans', sans-serif" font-weight="900" font-size="42" fill="#F47920" text-anchor="middle" letter-spacing="-2">FL</text>
+                <text x="116" y="32" font-family="'Open Sans', sans-serif" font-weight="700" font-size="14" fill="#fff" letter-spacing=".5">FLORIDA</text>
+                <text x="116" y="54" font-family="'Open Sans', sans-serif" font-weight="600" font-size="14" fill="rgba(255,255,255,0.8)" letter-spacing=".5">MOTOR VEHICLES</text>
+              </svg>
+            </div>
+            <div class="swatch-panel-footer">
+              <span class="swatch-bg-label">Navy</span>
+              <button class="dl-btn" onclick="dl('svg-v06b-navy','FlDMV-V06b-Navy')">Download</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- V06c -->
+      <div class="v06-subblock">
+        <div class="v06-label">V06c — Circle seal</div>
+        <div class="swatches-row" style="margin-top:0;">
+
+          <!-- White -->
+          <div class="swatch-panel">
+            <div class="swatch-panel-inner" style="background:#fff; padding: 20px 28px;">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" id="svg-v06c-white">
+                <!-- Circle 44px radius, 3px stroke -->
+                <circle cx="50" cy="50" r="44" fill="#fff" stroke="#003087" stroke-width="3"/>
+                <!-- FL inside navy 900 26px -->
+                <text x="50" y="60" font-family="'Open Sans', sans-serif" font-weight="900" font-size="34" fill="#003087" text-anchor="middle" letter-spacing="-2">FL</text>
+                <!-- orange dot bottom-center -->
+                <circle cx="50" cy="88" r="5" fill="#F47920"/>
+              </svg>
+            </div>
+            <div class="swatch-panel-footer">
+              <span class="swatch-bg-label">White</span>
+              <button class="dl-btn" onclick="dl('svg-v06c-white','FlDMV-V06c-White')">Download</button>
+            </div>
+          </div>
+
+          <!-- Navy -->
+          <div class="swatch-panel">
+            <div class="swatch-panel-inner" style="background:#003087; padding: 20px 28px;">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" id="svg-v06c-navy">
+                <circle cx="50" cy="50" r="44" fill="rgba(255,255,255,0.08)" stroke="#fff" stroke-width="3"/>
+                <text x="50" y="60" font-family="'Open Sans', sans-serif" font-weight="900" font-size="34" fill="#fff" text-anchor="middle" letter-spacing="-2">FL</text>
+                <circle cx="50" cy="88" r="5" fill="#F47920"/>
+              </svg>
+            </div>
+            <div class="swatch-panel-footer">
+              <span class="swatch-bg-label">Navy</span>
+              <button class="dl-btn" onclick="dl('svg-v06c-navy','FlDMV-V06c-Navy')">Download</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Export bar -->
+  <div class="export-bar">
+    <p><strong>Export all SVGs</strong> — Files named <code>FlDMV-[variant]-[background].svg</code></p>
+    <button class="export-all-btn" onclick="dlAll()">Export all SVGs</button>
+  </div>
+
+</div>
+
+<script>
+  function getSvgString(svgEl) {
+    const clone = svgEl.cloneNode(true);
+    clone.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
+    return '<?xml version="1.0" encoding="UTF-8"?>\n' + clone.outerHTML;
+  }
+
+  function dl(svgId, filename) {
+    const el = document.getElementById(svgId);
+    if (!el) return;
+    const str = getSvgString(el);
+    const blob = new Blob([str], { type: 'image/svg+xml' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = filename + '.svg';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+    const btn = el.closest('.swatch-panel').querySelector('.dl-btn');
+    if (btn) { btn.textContent = 'Downloaded'; btn.classList.add('downloaded'); setTimeout(() => { btn.textContent = 'Download'; btn.classList.remove('downloaded'); }, 2200); }
+  }
+
+  function dlTransparent(svgId, filename) {
+    const el = document.getElementById(svgId);
+    if (!el) return;
+    const clone = el.cloneNode(true);
+    clone.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
+    const str = '<?xml version="1.0" encoding="UTF-8"?>\n' + clone.outerHTML;
+    const blob = new Blob([str], { type: 'image/svg+xml' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = filename + '.svg';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+    const btn = el.closest('.swatch-panel').querySelector('.dl-btn');
+    if (btn) { btn.textContent = 'Downloaded'; btn.classList.add('downloaded'); setTimeout(() => { btn.textContent = 'Download'; btn.classList.remove('downloaded'); }, 2200); }
+  }
+
+  const allSvgs = [
+    ['svg-v01-white','FlDMV-V01-White'],['svg-v01-navy','FlDMV-V01-Navy'],['svg-v01-transparent','FlDMV-V01-Transparent'],
+    ['svg-v02-white','FlDMV-V02-White'],['svg-v02-navy','FlDMV-V02-Navy'],
+    ['svg-v03-white','FlDMV-V03-White'],['svg-v03-navy','FlDMV-V03-Navy'],['svg-v03-transparent','FlDMV-V03-Transparent'],
+    ['svg-v04-white','FlDMV-V04-White'],['svg-v04-navy','FlDMV-V04-Navy'],
+    ['svg-v05-white','FlDMV-V05-White'],['svg-v05-navy','FlDMV-V05-Navy'],['svg-v05-transparent','FlDMV-V05-Transparent'],
+    ['svg-v06a-white','FlDMV-V06a-White'],['svg-v06a-navy','FlDMV-V06a-Navy'],
+    ['svg-v06b-white','FlDMV-V06b-White'],['svg-v06b-navy','FlDMV-V06b-Navy'],
+    ['svg-v06c-white','FlDMV-V06c-White'],['svg-v06c-navy','FlDMV-V06c-Navy']
+  ];
+
+  function dlAll() {
+    allSvgs.forEach(([id, name], i) => {
+      setTimeout(() => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        const str = getSvgString(el);
+        const blob = new Blob([str], { type: 'image/svg+xml' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = name + '.svg';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      }, i * 120);
+    });
+  }
+</script>
+
+</body>
+</html>

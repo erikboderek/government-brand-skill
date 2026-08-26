@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "Indiana",
+    "abbreviation": "IN"
+  },
+  "state": {
+    "name": "Indiana",
+    "abbreviation": "IN"
+  },
+  "color": {
+    "primary": "#002D62",
+    "secondary": "#C8102E",
+    "accent": "#FFFFFF",
+    "background": "#FFFFFF",
+    "surface": "#F0F4F8",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#CCCCCC"
+  },
+  "typography": {
+    "font-heading": "Open Sans, Arial, sans-serif",
+    "font-body": "Open Sans, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://in.gov",
+    "source": "inferred",
+    "notes": "Indiana state portal. Navy #002D62 from state seal/flag. Red accent from state flag torch symbol. Open Sans on IN.gov properties. No public design system."
+  }
+}

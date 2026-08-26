@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Georgia Department of Corrections — Logo Specification</title>
+<style>
+  :root {
+    color-scheme: light;
+    --space-1: 8px;
+    --space-2: 16px;
+    --space-3: 24px;
+    --space-4: 32px;
+    --space-6: 48px;
+    --border: #e0e0e0;
+    --text-primary: #1a1a1a;
+    --text-secondary: #555;
+    --text-meta: #888;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: #fafafa;
+    color: var(--text-primary);
+    padding: var(--space-6) var(--space-4);
+    max-width: 1280px;
+  }
+
+  .doc-header {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: var(--space-3);
+    margin-bottom: var(--space-4);
+  }
+
+  h1 {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--text-primary);
+    margin-bottom: var(--space-1);
+  }
+
+  .doc-meta {
+    display: flex;
+    gap: var(--space-3);
+    align-items: center;
+    font-size: 12px;
+    color: var(--text-meta);
+    flex-wrap: wrap;
+  }
+
+  .token-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #efefef;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 2px 8px 2px 5px;
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--text-secondary);
+  }
+
+  .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
+
+  .variant-group { margin-bottom: var(--space-6); }
+
+  .variant-header { display: flex; align-items: baseline; gap: var(--space-2); margin-bottom: var(--space-1); }
+
+  .variant-label { font-size: 12px; font-weight: 600; color: var(--text-primary); }
+
+  .variant-note { font-size: 11px; color: var(--text-meta); margin-bottom: var(--space-2); line-height: 1.5; }
+
+  .swatches-row { display: flex; gap: var(--space-2); flex-wrap: wrap; align-items: flex-start; }
+
+  .swatch-col { display: flex; flex-direction: column; gap: var(--space-1); }
+
+  .swatch { display: inline-block; border-radius: 4px; padding: var(--space-3) var(--space-4); }
+
+  .swatch svg { display: block; }
+
+  .on-white       { background: #ffffff; border: 1px solid var(--border); }
+  .on-navy        { background: #003366; }
+  .on-transparent { background: #ffffff; border: 1px solid var(--border); }
+
+  .swatch-footer { display: flex; align-items: center; justify-content: space-between; gap: var(--space-1); }
+
+  .bg-label { font-size: 11px; color: var(--text-meta); font-weight: 400; }
+
+  .btn {
+    font-family: inherit; font-size: 11px; font-weight: 500;
+    padding: 4px 10px; border-radius: 4px; cursor: pointer;
+    border: 1px solid var(--border); background: #fff; color: var(--text-secondary);
+    transition: background 0.1s, color 0.1s, border-color 0.1s; white-space: nowrap;
+  }
+
+  .btn:hover { background: var(--text-primary); color: #fff; border-color: var(--text-primary); }
+
+  .btn-download { background: #fff; color: #003366; border-color: #003366; }
+  .btn-download:hover { background: #003366; color: #fff; }
+
+  .downloaded-label { font-size: 11px; font-weight: 500; color: #2a7a2a; display: none; }
+
+  .section-rule { border: none; border-top: 1px solid var(--border); margin: var(--space-4) 0; }
+
+  .export-row {
+    display: flex; align-items: center; gap: var(--space-2);
+    padding-top: var(--space-3); border-top: 1px solid var(--border);
+  }
+
+  .export-row .btn { font-size: 12px; padding: 6px var(--space-2); }
+
+  .export-note { font-size: 11px; color: var(--text-meta); }
+</style>
+</head>
+<body>
+
+<div class="doc-header">
+  <h1>Georgia Department of Corrections — Logo Specification</h1>
+  <div class="doc-meta">
+    Lockup study · 5 variants ·
+    <a href="https://georgia.gov" target="_blank" style="color:#003366;text-decoration:none;font-weight:500;">Georgia Brand Standards ↗</a>
+    <span class="token-pill"><span class="dot" style="background:#003366;"></span> #003366 primary</span>
+    <span class="token-pill"><span class="dot" style="background:#C8102E;"></span> #C8102E secondary</span>
+    <span class="token-pill"><span class="dot" style="background:#F0C040;"></span> #F0C040 accent</span>
+    <span class="token-pill"><a href="https://fonts.google.com/specimen/Open+Sans" target="_blank" style="color:inherit;text-decoration:none;">Open Sans ↗</a></span>
+  </div>
+</div>
+
+<!--
+  Layout grid for V01/V04 two-column variants:
+  "GEORGIA" = 7 chars × 43px/char at 60px = 301px → LEFT_COL_WIDTH = 310
+  RULE_X = 322, RIGHT_COL_X = 336
+  ViewBox width = 336 + 210 (dept text) + 20 = 566
+-->
+
+<!-- Variant 01 -->
+<div class="variant-group">
+  <div class="variant-header">
+    <span class="variant-label">Variant 01 — State name + rule + department</span>
+  </div>
+  <p class="variant-note">Two-column horizontal lockup with red vertical rule. Min width 340px. Suitable for white, navy, or light backgrounds.</p>
+
+  <div class="swatches-row">
+    <div class="swatch-col">
+      <div class="swatch on-white">
+        <svg id="v1-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 566 110" width="566" height="110">
+          <!-- State name: LEFT_COL_WIDTH=310, 60px, baseline y=82 -->
+          <text x="0" y="82" font-family="'Open Sans',Arial,sans-serif" font-weight="700" font-size="60" letter-spacing="-1" fill="#003366">GEORGIA</text>
+          <!-- Vertical rule: x=322, spans text block y=8 to y=98 -->
+          <rect x="322" y="8" width="4" height="90" rx="2" fill="#C8102E"/>
+          <!-- Dept line 1: x=336, y=44 -->
+          <text x="336" y="44" font-family="'Open Sans',Arial,sans-serif" font-weight="300" font-size="17" letter-spacing="2" fill="#003366">DEPARTMENT OF</text>
+          <!-- Dept line 2: x=336, y=72 -->
+          <text x="336" y="72" font-family="'Open Sans',Arial,sans-serif" font-weight="700" font-size="24" letter-spacing="1" fill="#C8102E">CORRECTIONS</text>
+          <!-- Gold accent line -->
+          <rect x="336" y="82" width="210" height="3" rx="1.5" fill="#F0C040"/>
+        </svg>
+      </div>
+      <div class="swatch-footer">
+        <span class="bg-label">White</span>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="downloaded-label" id="dl-v1-white">Downloaded</span>
+          <button class="btn btn-download" onclick="download('v1-white','GaDOC-v01-white.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="swatch-col">
+      <div class="swatch on-navy">
+        <svg id="v1-navy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 566 110" width="566" height="110">
+          <text x="0" y="82" font-family="'Open Sans',Arial,sans-serif" font-weight="700" font-size="60" letter-spacing="-1" fill="#FFFFFF">GEORGIA</text>
+          <rect x="322" y="8" width="4" height="90" rx="2" fill="#C8102E"/>
+          <text x="336" y="44" font-family="'Open Sans',Arial,sans-serif" font-weight="300" font-size="17" letter-spacing="2" fill="#aac4de">DEPARTMENT OF</text>
+          <text x="336" y="72" font-family="'Open Sans',Arial,sans-serif" font-weight="700" font-size="24" letter-spacing="1" fill="#C8102E">CORRECTIONS</text>
+          <rect x="336" y="82" width="210" height="3" rx="1.5" fill="#F0C040"/>
+        </svg>
+      </div>
+      <div class="swatch-footer">
+        <span class="bg-label">Navy (#003366)</span>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="downloaded-label" id="dl-v1-navy">Downloaded</span>
+          <button class="btn btn-download" onclick="download('v1-navy','GaDOC-v01-navy.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="swatch-col">
+      <div class="swatch on-transparent">
+        <svg id="v1-trans" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 566 110" width="566" height="110">
+          <text x="0" y="82" font-family="'Open Sans',Arial,sans-serif" font-weight="700" font-size="60" letter-spacing="-1" fill="#003366">GEORGIA</text>
+          <rect x="322" y="8" width="4" height="90" rx="2" fill="#C8102E"/>
+          <text x="336" y="44" font-family="'Open Sans',Arial,sans-serif" font-weight="300" font-size="17" letter-spacing="2" fill="#003366">DEPARTMENT OF</text>
+          <text x="336" y="72" font-family="'Open Sans',Arial,sans-serif" font-weight="700" font-size="24" letter-spacing="1" fill="#C8102E">CORRECTIONS</text>
+          <rect x="336" y="82" width="210" height="3" rx="1.5" fill="#F0C040"/>
+        </svg>
+      </div>
+      <div class="swatch-footer">
+        <span class="bg-label">Transparent</span>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="downloaded-label" id="dl-v1-trans">Downloaded</span>
+          <button class="btn btn-download" onclick="download('v1-trans','GaDOC-v01-transparent.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="section-rule">
+
+<!-- Variant 02 -->
+<div class="variant-group">
+  <div class="variant-header">
+    <span class="variant-label">Variant 02 — GDC badge with lock mark</span>
+  </div>
+  <p class="variant-note">84×84px navy badge with geometric lock icon and gold GDC initials. Full wordmark to the right. Min width 200px. Suitable for avatar crops at 32px and above.</p>
+
+  <div class="swatches-row">
+    <div class="swatch-col">
+      <div class="swatch on-white">
+        <svg id="v2-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 100" width="580" height="100">
+          <!-- Badge -->
+          <rect x="0" y="4" width="84" height="84" rx="6" fill="#003366"/>
+          <rect x="0" y="72" width="84" height="16" rx="0" fill="#C8102E"/>
+          <rect x="0" y="78" width="84" height="10" rx="6" fill="#C8102E"/>
+          <!-- Lock body -->
+          <rect x="29" y="46" width="26" height="20" rx="3" fill="#FFFFFF"/>
+          <!-- Lock shackle -->
+          <path d="M34 46 L34 38 Q42 31 50 38 L50 46" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Keyhole -->
+          <circle cx="42" cy="53" r="3.5" fill="#003366"/>
+          <rect x="40.5" y="53" width="3" height="5" rx="1" fill="#003366"/>
+          <!-- GDC initials -->
+          <text x="8" y="40" font-family="'Open Sans',Arial,sans-serif" font-weight="700" font-size="20" letter-spacing="0.5" fill="#F0C040">GDC</text>
+          <!-- Separator -->
+          <rect x="104" y="14" width="2" height="68" rx="1" fill="#ddd"/>
+          <!-- Right wordmark -->
+          <text x="120" y="42" font-family="'Open Sans',Arial,sans-serif" font-weight="700" font-size="24" letter-spacing="0" fill="#003366">GEORGIA</text>
+          <text x="120" y="64" font-family="'Open Sans',Arial,sans-serif" font-weight="300" font-size="13" letter-spacing="2.5" fill="#555">DEPT. OF CORRECTIONS</text>
+          <rect x="120" y="72" width="370" height="2.5" rx="1.25" fill="#C8102E"/>
+        </svg>
+      </div>
+      <div class="swatch-footer">
+        <span class="bg-label">White</span>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="downloaded-label" id="dl-v2-white">Downloaded</span>
+          <button class="btn btn-download" onclick="download('v2-white','GaDOC-v02-white.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="swatch-col">
+      <div class="swatch on-navy">
+        <svg id="v2-navy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 100" width="580" height="100">
+          <rect x="0" y="4" width="84" height="84" rx="6" fill="rgba(255,255,255,0.12)"/>
+          <rect x="0" y="4" width="84" height="84" rx="6" fill="none" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+          <rect x="0" y="72" width="84" height="16" rx="0" fill="#C8102E"/>
+          <rect x="0" y="78" width="84" height="10" rx="6" fill="#C8102E"/>
+          <rect x="29" y="46" width="26" height="20" rx="3" fill="#FFFFFF"/>
+          <path d="M34 46 L34 38 Q42 31 50 38 L50 46" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="42" cy="53" r="3.5" fill="#003366"/>
+          <rect x="40.5" y="53" width="3" height="5" rx="1" fill="#003366"/>
+          <text x="8" y="40" font-family="'Open Sans',Arial,sans-serif" font-weight="700" font-size="20" letter-spacing="0.5" fill="#F0C040">GDC</text>
+          <rect x="104" y="14" width="2" height="68" rx="1" fill="rgba(255,255,255,0.2)"/>
+          <text x="120" y="42" font-family="'Open Sans',Arial,sans-serif" font-weight="700" font-size="24" letter-spacing="0" fill="#FFFFFF">GEORGIA</text>
+          <text x="120" y="64" font-family="'Open Sans',Arial,sans-serif" font-weight="300" font-size="13" letter-spacing="2.5" fill="#aac4de">DEPT. OF CORRECTIONS</text>
+          <rect x="120" y="72" width="370" height="2.5" rx="1.25" fill="#C8102E"/>
+        </svg>
+      </div>
+      <div class="swatch-footer">
+        <span class="bg-label">Navy (#003366)</span>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="downloaded-label" id="dl-v2-navy">Downloaded</span>
+          <button class="btn btn-download" onclick="download('v2-navy','GaDOC-v02-navy.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="swatch-col">
+      <div class="swatch on-transparent">
+        <svg id="v2-trans" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 100" width="580" height="100">
+          <rect x="0" y="4" width="84" height="84" rx="6" fill="#003366"/>
+          <rect x="0" y="72" width="84" height="16" rx="0" fill="#C8102E"/>
+          <rect x="0" y="78" width="84" height="10" rx="6" fill="#C8102E"/>
+          <rect x="29" y="46" width="26" height="20" rx="3" fill="#FFFFFF"/>
+          <path d="M34 46 L34 38 Q42 31 50 38 L50 46" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="42" cy="53" r="3.5" fill="#003366"/>
+          <rect x="40.5" y="53" width="3" height="5" rx="1" fill="#003366"/>
+          <text x="8" y="40" font-family="'Open Sans',Arial,sans-serif" font-weight="700" font-size="20" letter-spacing="0.5" fill="#F0C040">GDC</text>
+          <rect x="104" y="14" width="2" height="68" rx="1" fill="#ddd"/>
+          <text x="120" y="42" font-family="'Open Sans',Arial,sans-serif" font-weight="700" font-size="24" letter-spacing="0" fill="#003366">GEORGIA</text>
+          <text x="120" y="64" font-family="'Open Sans',Arial,sans-serif" font-weight="300" font-size="13" letter-spacing="2.5" fill="#555">DEPT. OF CORRECTIONS</text>
+          <rect x="120" y="72" width="370" height="2.5" rx="1.25" fill="#C8102E"/>
+        </svg>
+      </div>
+      <div class="swatch-footer">
+        <span class="bg-label">Transparent</span>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="downloaded-label" id="dl-v2-trans">Downloaded</span>
+          <button class="btn btn-download" onclick="download('v2-trans','GaDOC-v02-transparent.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="section-rule">
+
+<!-- Variant 03 — single column, no x-collision risk -->
+<div class="variant-group">
+  <div class="variant-header">
+    <span class="variant-label">Variant 03 — All-caps stacked wordmark</span>
+  </div>
+  <p class="variant-note">Single-column layout. No icon. Gold rule separates state and department lines. For formal documents and site headers. Min width 260px.</p>
+
+  <div class="swatches-row">
+    <div class="swatch-col">
+      <div class="swatch on-white">
+        <svg id="v3-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 100" width="460" height="100">
+          <text x="0" y="54" font-family="'Open Sans',Arial,sans-serif" font-weight="900" font-size="60" letter-spacing="-1" fill="#003366">GEORGIA</text>
+          <rect x="0" y="62" width="430" height="4" rx="2" fill="#F0C040"/>
+          <text x="1" y="86" font-family="'Open Sans',Arial,sans-serif" font-weight="300" font-size="16" letter-spacing="4" fill="#C8102E">DEPARTMENT OF CORRECTIONS</text>
+        </svg>
+      </div>
+      <div class="swatch-footer">
+        <span class="bg-label">White</span>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="downloaded-label" id="dl-v3-white">Downloaded</span>
+          <button class="btn btn-download" onclick="download('v3-white','GaDOC-v03-white.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="swatch-col">
+      <div class="swatch on-navy">
+        <svg id="v3-navy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 100" width="460" height="100">
+          <text x="0" y="54" font-family="'Open Sans',Arial,sans-serif" font-weight="900" font-size="60" letter-spacing="-1" fill="#FFFFFF">GEORGIA</text>
+          <rect x="0" y="62" width="430" height="4" rx="2" fill="#F0C040"/>
+          <text x="1" y="86" font-family="'Open Sans',Arial,sans-serif" font-weight="300" font-size="16" letter-spacing="4" fill="#aac4de">DEPARTMENT OF CORRECTIONS</text>
+        </svg>
+      </div>
+      <div class="swatch-footer">
+        <span class="bg-label">Navy (#003366)</span>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="downloaded-label" id="dl-v3-navy">Downloaded</span>
+          <button class="btn btn-download" onclick="download('v3-navy','GaDOC-v03-navy.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="swatch-col">
+      <div class="swatch on-transparent">
+        <svg id="v3-trans" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 100" width="460" height="100">
+          <text x="0" y="54" font-family="'Open Sans',Arial,sans-serif" font-weight="900" font-size="60" letter-spacing="-1" fill="#003366">GEORGIA</text>
+          <rect x="0" y="62" width="430" height="4" rx="2" fill="#F0C040"/>
+          <text x="1" y="86" font-family="'Open Sans',Arial,sans-serif" font-weight="300" font-size="16" letter-spacing="4" fill="#C8102E">DEPARTMENT OF CORRECTIONS</text>
+        </svg>
+      </div>
+      <div class="swatch-footer">
+        <span class="bg-label">Transparent</span>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="downloaded-label" id="dl-v3-trans">Downloaded</span>
+          <button class="btn btn-download" onclick="download('v3-trans','GaDOC-v03-transparent.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="section-rule">
+
+<!-- Variant 04 — compact nav, proportionally scaled from V01 -->
+<!--
+  V04 scale: 40px canvas height, all V01 sizes × 0.40
+  State name: 60×0.40=24px → use 26px for legibility; left col ≈ 124px
+  RULE_X = 136, RIGHT_COL_X = 150
+  ViewBox: 0 0 380 40
+-->
+<div class="variant-group">
+  <div class="variant-header">
+    <span class="variant-label">Variant 04 — Compact nav lockup</span>
+  </div>
+  <p class="variant-note">Sized for site headers at 40px height. Proportional scale of V01.</p>
+
+  <div class="swatches-row">
+    <div class="swatch-col">
+      <div class="swatch on-white" style="padding: 16px 24px;">
+        <svg id="v4-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 40" width="390" height="40">
+          <text x="0" y="32" font-family="'Open Sans',Arial,sans-serif" font-weight="700" font-size="26" letter-spacing="-0.5" fill="#003366">GEORGIA</text>
+          <rect x="136" y="4" width="3" height="32" rx="1.5" fill="#C8102E"/>
+          <text x="146" y="18" font-family="'Open Sans',Arial,sans-serif" font-weight="300" font-size="9" letter-spacing="1.5" fill="#003366">DEPARTMENT OF</text>
+          <text x="146" y="31" font-family="'Open Sans',Arial,sans-serif" font-weight="700" font-size="12" letter-spacing="0.5" fill="#C8102E">CORRECTIONS</text>
+        </svg>
+      </div>
+      <div class="swatch-footer">
+        <span class="bg-label">White</span>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="downloaded-label" id="dl-v4-white">Downloaded</span>
+          <button class="btn btn-download" onclick="download('v4-white','GaDOC-v04-nav-white.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="swatch-col">
+      <div class="swatch on-navy" style="padding: 16px 24px;">
+        <svg id="v4-navy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 40" width="390" height="40">
+          <text x="0" y="32" font-family="'Open Sans',Arial,sans-serif" font-weight="700" font-size="26" letter-spacing="-0.5" fill="#FFFFFF">GEORGIA</text>
+          <rect x="136" y="4" width="3" height="32" rx="1.5" fill="#C8102E"/>
+          <text x="146" y="18" font-family="'Open Sans',Arial,sans-serif" font-weight="300" font-size="9" letter-spacing="1.5" fill="#aac4de">DEPARTMENT OF</text>
+          <text x="146" y="31" font-family="'Open Sans',Arial,sans-serif" font-weight="700" font-size="12" letter-spacing="0.5" fill="#C8102E">CORRECTIONS</text>
+        </svg>
+      </div>
+      <div class="swatch-footer">
+        <span class="bg-label">Navy (#003366)</span>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="downloaded-label" id="dl-v4-navy">Downloaded</span>
+          <button class="btn btn-download" onclick="download('v4-navy','GaDOC-v04-nav-navy.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="section-rule">
+
+<!-- Variant 05 — department only, single column -->
+<div class="variant-group">
+  <div class="variant-header">
+    <span class="variant-label">Variant 05 — Department name only</span>
+  </div>
+  <p class="variant-note">State name omitted. Left navy rule anchors brand color. For use where state context is provided by surrounding UI. Min width 200px.</p>
+
+  <div class="swatches-row">
+    <div class="swatch-col">
+      <div class="swatch on-white">
+        <svg id="v5-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 92" width="400" height="92">
+          <rect x="0" y="0" width="5" height="92" rx="2.5" fill="#003366"/>
+          <text x="20" y="40" font-family="'Open Sans',Arial,sans-serif" font-weight="700" font-size="32" letter-spacing="0" fill="#003366">Corrections</text>
+          <text x="20" y="60" font-family="'Open Sans',Arial,sans-serif" font-weight="300" font-size="13" letter-spacing="3" fill="#555">DEPARTMENT</text>
+          <rect x="20" y="68" width="330" height="3" rx="1.5" fill="#C8102E"/>
+          <rect x="20" y="73" width="110" height="2" rx="1" fill="#F0C040"/>
+        </svg>
+      </div>
+      <div class="swatch-footer">
+        <span class="bg-label">White</span>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="downloaded-label" id="dl-v5-white">Downloaded</span>
+          <button class="btn btn-download" onclick="download('v5-white','GaDOC-v05-dept-white.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="swatch-col">
+      <div class="swatch on-navy">
+        <svg id="v5-navy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 92" width="400" height="92">
+          <rect x="0" y="0" width="5" height="92" rx="2.5" fill="#C8102E"/>
+          <text x="20" y="40" font-family="'Open Sans',Arial,sans-serif" font-weight="700" font-size="32" letter-spacing="0" fill="#FFFFFF">Corrections</text>
+          <text x="20" y="60" font-family="'Open Sans',Arial,sans-serif" font-weight="300" font-size="13" letter-spacing="3" fill="#aac4de">DEPARTMENT</text>
+          <rect x="20" y="68" width="330" height="3" rx="1.5" fill="#C8102E" opacity="0.7"/>
+          <rect x="20" y="73" width="110" height="2" rx="1" fill="#F0C040"/>
+        </svg>
+      </div>
+      <div class="swatch-footer">
+        <span class="bg-label">Navy (#003366)</span>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="downloaded-label" id="dl-v5-navy">Downloaded</span>
+          <button class="btn btn-download" onclick="download('v5-navy','GaDOC-v05-dept-navy.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="swatch-col">
+      <div class="swatch on-transparent">
+        <svg id="v5-trans" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 92" width="400" height="92">
+          <rect x="0" y="0" width="5" height="92" rx="2.5" fill="#003366"/>
+          <text x="20" y="40" font-family="'Open Sans',Arial,sans-serif" font-weight="700" font-size="32" letter-spacing="0" fill="#003366">Corrections</text>
+          <text x="20" y="60" font-family="'Open Sans',Arial,sans-serif" font-weight="300" font-size="13" letter-spacing="3" fill="#555">DEPARTMENT</text>
+          <rect x="20" y="68" width="330" height="3" rx="1.5" fill="#C8102E"/>
+          <rect x="20" y="73" width="110" height="2" rx="1" fill="#F0C040"/>
+        </svg>
+      </div>
+      <div class="swatch-footer">
+        <span class="bg-label">Transparent</span>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="downloaded-label" id="dl-v5-trans">Downloaded</span>
+          <button class="btn btn-download" onclick="download('v5-trans','GaDOC-v05-dept-transparent.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="export-row">
+  <button class="btn" onclick="dlAll()">Export all SVGs</button>
+  <span class="export-note">Files named GaDOC-[variant]-[background].svg</span>
+</div>
+
+<script>
+function dl(id, name) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  const blob = new Blob([el.outerHTML], { type: 'image/svg+xml' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = name;
+  a.click();
+}
+
+function download(svgId, filename) {
+  dl(svgId, filename);
+  const label = document.getElementById('dl-' + svgId);
+  if (label) label.style.display = 'inline';
+}
+
+function dlAll() {
+  [
+    ['v1-white', 'GaDOC-v01-white.svg'],
+    ['v1-navy',  'GaDOC-v01-navy.svg'],
+    ['v1-trans', 'GaDOC-v01-transparent.svg'],
+    ['v2-white', 'GaDOC-v02-white.svg'],
+    ['v2-navy',  'GaDOC-v02-navy.svg'],
+    ['v2-trans', 'GaDOC-v02-transparent.svg'],
+    ['v3-white', 'GaDOC-v03-white.svg'],
+    ['v3-navy',  'GaDOC-v03-navy.svg'],
+    ['v3-trans', 'GaDOC-v03-transparent.svg'],
+    ['v4-white', 'GaDOC-v04-nav-white.svg'],
+    ['v4-navy',  'GaDOC-v04-nav-navy.svg'],
+    ['v5-white', 'GaDOC-v05-dept-white.svg'],
+    ['v5-navy',  'GaDOC-v05-dept-navy.svg'],
+    ['v5-trans', 'GaDOC-v05-dept-transparent.svg']
+  ].forEach(([id, name]) => dl(id, name));
+}
+</script>
+</body>
+</html>

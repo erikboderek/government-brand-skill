@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "Iowa",
+    "abbreviation": "IA"
+  },
+  "state": {
+    "name": "Iowa",
+    "abbreviation": "IA"
+  },
+  "color": {
+    "primary": "#003087",
+    "secondary": "#C8102E",
+    "accent": "#FFFFFF",
+    "background": "#FFFFFF",
+    "surface": "#F0F4F8",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#CCCCCC"
+  },
+  "typography": {
+    "font-heading": "Source Sans Pro, Arial, sans-serif",
+    "font-body": "Source Sans Pro, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://iowa.gov",
+    "source": "inferred",
+    "notes": "Iowa DX Platform (Drupal-based). Dark navy from state flag (French tricolor inspiration). Red from state flag. Source Sans Pro observed on Iowa state properties. DX platform updated to Drupal 11 in June 2025."
+  }
+}

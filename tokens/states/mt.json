@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "Montana",
+    "abbreviation": "MT"
+  },
+  "state": {
+    "name": "Montana",
+    "abbreviation": "MT"
+  },
+  "color": {
+    "primary": "#003087",
+    "secondary": "#004B87",
+    "accent": "#F0C040",
+    "background": "#FFFFFF",
+    "surface": "#F0F4F8",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#CCCCCC"
+  },
+  "typography": {
+    "font-heading": "Source Sans Pro, Arial, sans-serif",
+    "font-body": "Source Sans Pro, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://mt.gov",
+    "source": "inferred",
+    "notes": "Montana.gov navy blue primary, gold accent from state seal. No public design system. Source Sans Pro on Montana digital properties."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "Arizona",
+    "abbreviation": "AZ"
+  },
+  "state": {
+    "name": "Arizona",
+    "abbreviation": "AZ"
+  },
+  "color": {
+    "primary": "#003087",
+    "secondary": "#B22222",
+    "accent": "#FFB300",
+    "background": "#FFFFFF",
+    "surface": "#F5F5F5",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#DDDDDD"
+  },
+  "typography": {
+    "font-heading": "Source Sans Pro, Arial, sans-serif",
+    "font-body": "Source Sans Pro, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://az.gov",
+    "source": "inferred",
+    "notes": "Arizona.gov uses dark navy primary, copper-red secondary (state mineral: copper), gold accent. No public design system. Source Sans Pro in use."
+  }
+}

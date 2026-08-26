@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "Tennessee",
+    "abbreviation": "TN"
+  },
+  "state": {
+    "name": "Tennessee",
+    "abbreviation": "TN"
+  },
+  "color": {
+    "primary": "#003087",
+    "secondary": "#0062A3",
+    "accent": "#F0C040",
+    "background": "#FFFFFF",
+    "surface": "#F0F4F8",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#CCCCCC"
+  },
+  "typography": {
+    "font-heading": "Open Sans, Arial, sans-serif",
+    "font-body": "Open Sans, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://tn.gov",
+    "source": "inferred",
+    "notes": "Tennessee.gov navy blue primary, gold accent. State flag is red/white/blue with three white stars. TN.gov digital brand uses navy. Open Sans on TN properties."
+  }
+}

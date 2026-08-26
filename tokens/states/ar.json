@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "Arkansas",
+    "abbreviation": "AR"
+  },
+  "state": {
+    "name": "Arkansas",
+    "abbreviation": "AR"
+  },
+  "color": {
+    "primary": "#003087",
+    "secondary": "#C8102E",
+    "accent": "#FFFFFF",
+    "background": "#FFFFFF",
+    "surface": "#F5F5F5",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#CCCCCC"
+  },
+  "typography": {
+    "font-heading": "Open Sans, Arial, sans-serif",
+    "font-body": "Open Sans, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://arkansas.gov",
+    "source": "inferred",
+    "notes": "Arkansas.gov reflects state flag colors: navy blue primary, red accent. Open Sans on digital properties."
+  }
+}

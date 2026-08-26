@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "Alabama",
+    "abbreviation": "AL"
+  },
+  "state": {
+    "name": "Alabama",
+    "abbreviation": "AL"
+  },
+  "color": {
+    "primary": "#003087",
+    "secondary": "#C8102E",
+    "accent": "#FFFFFF",
+    "background": "#FFFFFF",
+    "surface": "#F5F5F5",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#CCCCCC"
+  },
+  "typography": {
+    "font-heading": "Source Sans Pro, Arial, sans-serif",
+    "font-body": "Source Sans Pro, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://alabama.gov",
+    "source": "inferred",
+    "notes": "Alabama.gov header navy blue #003087, flag red #C8102E accent. No public design system repo. Source Sans Pro is the de facto standard on Alabama state digital properties."
+  }
+}

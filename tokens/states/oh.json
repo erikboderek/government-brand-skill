@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "Ohio",
+    "abbreviation": "OH"
+  },
+  "state": {
+    "name": "Ohio",
+    "abbreviation": "OH"
+  },
+  "color": {
+    "primary": "#BB0000",
+    "secondary": "#002B5C",
+    "accent": "#FFFFFF",
+    "background": "#FFFFFF",
+    "surface": "#F5F5F5",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#CCCCCC"
+  },
+  "typography": {
+    "font-heading": "Source Sans Pro, Helvetica Neue, Arial, sans-serif",
+    "font-body": "Source Sans Pro, Helvetica Neue, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://ohio.gov",
+    "source": "official-brand-guide",
+    "notes": "Ohio Brand Guide v1.9. Ohio Red #BB0000 primary, Navy Blue #002B5C secondary. Font: Source Sans Pro. InnovateOhio Platform (IOP) UX toolkit based on Ohio.gov style + Bootstrap 3.4.1. These are the two documented primary brand colors per the official guide."
+  }
+}

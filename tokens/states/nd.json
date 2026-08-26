@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "North Dakota",
+    "abbreviation": "ND"
+  },
+  "state": {
+    "name": "North Dakota",
+    "abbreviation": "ND"
+  },
+  "color": {
+    "primary": "#003087",
+    "secondary": "#003F78",
+    "accent": "#F0C040",
+    "background": "#FFFFFF",
+    "surface": "#F0F4F8",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#CCCCCC"
+  },
+  "typography": {
+    "font-heading": "Open Sans, Arial, sans-serif",
+    "font-body": "Open Sans, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://nd.gov",
+    "source": "inferred",
+    "notes": "North Dakota.gov navy blue and gold. State flag is dark navy with bald eagle. Gold accent from state seal. Open Sans on ND properties."
+  }
+}

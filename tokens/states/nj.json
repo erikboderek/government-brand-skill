@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "New Jersey",
+    "abbreviation": "NJ"
+  },
+  "state": {
+    "name": "New Jersey",
+    "abbreviation": "NJ"
+  },
+  "color": {
+    "primary": "#0076D6",
+    "secondary": "#005EA2",
+    "accent": "#C8A000",
+    "background": "#FFFFFF",
+    "surface": "#EFF6FB",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#D0D7E2"
+  },
+  "typography": {
+    "font-heading": "Public Sans, Helvetica, Arial, sans-serif",
+    "font-body": "Public Sans, Helvetica, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://github.com/newjersey/njwds",
+    "source": "official-design-system",
+    "notes": "Grove: Garden State Design System (newjersey/njwds). USWDS extension. Primary blue-50v #0076D6, dark blue-60v #005EA2 for links. Tokens from packages/njwds/src/sass/_uswds-theme.scss. Font: Public Sans. Accent gold from NJ state seal."
+  }
+}

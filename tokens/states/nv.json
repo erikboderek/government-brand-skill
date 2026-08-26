@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "Nevada",
+    "abbreviation": "NV"
+  },
+  "state": {
+    "name": "Nevada",
+    "abbreviation": "NV"
+  },
+  "color": {
+    "primary": "#003087",
+    "secondary": "#006B54",
+    "accent": "#C0C0C0",
+    "background": "#FFFFFF",
+    "surface": "#F0F4F8",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#CCCCCC"
+  },
+  "typography": {
+    "font-heading": "Open Sans, Arial, sans-serif",
+    "font-body": "Open Sans, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://nv.gov",
+    "source": "inferred",
+    "notes": "Nevada.gov uses navy blue and sage green. State flag is cobalt blue with silver star. Silver as accent reflects the Silver State identity. Open Sans observed."
+  }
+}

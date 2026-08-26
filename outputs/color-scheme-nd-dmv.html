@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>North Dakota Department of Motor Vehicles — Color Palette</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    color-scheme: light;
+    --primary: #003087;
+    --secondary: #003F78;
+    --accent: #F0C040;
+    --background: #FFFFFF;
+    --surface: #F0F4F8;
+    --text-primary: #1A1A1A;
+    --text-on-primary: #FFFFFF;
+    --border: #CCCCCC;
+    --font-heading: 'Open Sans', sans-serif;
+    --font-body: 'Open Sans', sans-serif;
+    --status-active: #27AE60;
+    --status-expired: #C0392B;
+    --status-pending: #D4860A;
+    --status-inactive: #6B7280;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: var(--font-body);
+    background: #fafafa;
+    color: var(--text-primary);
+    line-height: 1.6;
+  }
+
+  .page-wrap {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 48px 24px;
+  }
+
+  /* Header */
+  .page-header {
+    margin-bottom: 48px;
+    border-bottom: 3px solid var(--accent);
+    padding-bottom: 24px;
+  }
+
+  .page-header h1 {
+    font-family: var(--font-heading);
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 8px;
+  }
+
+  .page-header .meta {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .brand-link {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 14px;
+  }
+  .brand-link:hover { text-decoration: underline; }
+
+  .source-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 3px 12px;
+    font-size: 12px;
+    color: #555;
+    font-weight: 500;
+  }
+
+  .source-badge .dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #ccc;
+    border: 1px solid #aaa;
+    display: inline-block;
+  }
+
+  /* Section labels */
+  .section-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #888;
+    margin-bottom: 16px;
+    margin-top: 40px;
+  }
+
+  /* Color swatches */
+  .swatch-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 16px;
+    margin-bottom: 8px;
+  }
+
+  .swatch-card {
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+
+  .swatch-block {
+    height: 80px;
+  }
+
+  .swatch-info {
+    padding: 10px 12px;
+  }
+
+  .swatch-name {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 2px;
+  }
+
+  .swatch-hex {
+    font-size: 12px;
+    font-family: 'Courier New', monospace;
+    color: #666;
+  }
+
+  /* Status swatches */
+  .status-swatch-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 16px;
+  }
+
+  /* Typography */
+  .type-samples {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 28px 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .type-row {
+    display: flex;
+    align-items: baseline;
+    gap: 20px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #f0f0f0;
+  }
+  .type-row:last-child { border-bottom: none; padding-bottom: 0; }
+
+  .type-meta {
+    width: 160px;
+    flex-shrink: 0;
+    font-size: 11px;
+    color: #999;
+    font-weight: 500;
+  }
+
+  .type-sample-text { color: var(--text-primary); }
+
+  /* Nav bar */
+  .demo-nav {
+    background: var(--primary);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,48,135,0.2);
+  }
+
+  .nav-inner {
+    display: flex;
+    align-items: center;
+    padding: 0 24px;
+    height: 56px;
+    gap: 4px;
+  }
+
+  .nav-logo {
+    color: #fff;
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: 0.02em;
+    margin-right: 24px;
+    flex-shrink: 0;
+  }
+
+  .nav-item {
+    color: rgba(255,255,255,0.8);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 0 14px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    border-bottom: 3px solid transparent;
+    transition: all 0.15s;
+    cursor: default;
+  }
+
+  .nav-item.active {
+    color: #fff;
+    border-bottom-color: var(--accent);
+  }
+
+  .nav-item:hover { color: #fff; }
+
+  /* Buttons */
+  .button-row {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 24px;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+  }
+
+  .btn {
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 9px 22px;
+    border-radius: 5px;
+    cursor: pointer;
+    border: 2px solid transparent;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.15s;
+    line-height: 1;
+  }
+
+  .btn-primary {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  .btn-primary:hover { background: var(--secondary); border-color: var(--secondary); }
+
+  .btn-secondary {
+    background: var(--accent);
+    color: var(--primary);
+    border-color: var(--accent);
+  }
+  .btn-secondary:hover { background: #e0b030; border-color: #e0b030; }
+
+  .btn-ghost {
+    background: transparent;
+    color: var(--primary);
+    border-color: var(--primary);
+  }
+  .btn-ghost:hover { background: var(--surface); }
+
+  .btn-danger {
+    background: var(--status-expired);
+    color: #fff;
+    border-color: var(--status-expired);
+  }
+
+  /* Status cards */
+  .status-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 14px;
+  }
+
+  .status-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 18px 20px;
+    border-left: 4px solid;
+  }
+
+  .status-card.active { border-left-color: var(--status-active); }
+  .status-card.expired { border-left-color: var(--status-expired); }
+  .status-card.pending { border-left-color: var(--status-pending); }
+  .status-card.inactive { border-left-color: var(--status-inactive); }
+
+  .card-eyebrow {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  .card-eyebrow.active { color: var(--status-active); }
+  .card-eyebrow.expired { color: var(--status-expired); }
+  .card-eyebrow.pending { color: var(--status-pending); }
+  .card-eyebrow.inactive { color: var(--status-inactive); }
+
+  .card-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 4px;
+  }
+
+  .card-sub {
+    font-size: 13px;
+    color: #666;
+  }
+
+  .status-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin-right: 5px;
+    vertical-align: middle;
+  }
+  .dot-active { background: var(--status-active); }
+  .dot-expired { background: var(--status-expired); }
+  .dot-pending { background: var(--status-pending); }
+  .dot-inactive { background: var(--status-inactive); }
+
+  /* Table */
+  .demo-table-wrap {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .demo-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+
+  .demo-table thead {
+    background: var(--primary);
+    color: #fff;
+  }
+
+  .demo-table th {
+    padding: 12px 16px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 13px;
+    letter-spacing: 0.03em;
+  }
+
+  .demo-table tbody tr {
+    border-bottom: 1px solid #f0f0f0;
+  }
+
+  .demo-table tbody tr:last-child { border-bottom: none; }
+  .demo-table tbody tr:hover { background: var(--surface); }
+
+  .demo-table td {
+    padding: 12px 16px;
+    color: var(--text-primary);
+  }
+
+  .status-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 12px;
+  }
+
+  .chip-active { background: #e8f8ef; color: #1a7a42; }
+  .chip-expired { background: #fdecea; color: #962a21; }
+  .chip-pending { background: #fef3e0; color: #9a6008; }
+  .chip-inactive { background: #f1f2f3; color: #4a5060; }
+
+  /* Forms */
+  .form-demo {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 28px 32px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  @media (max-width: 600px) {
+    .form-demo { grid-template-columns: 1fr; }
+  }
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .form-group.full { grid-column: 1 / -1; }
+
+  .form-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-primary);
+  }
+
+  .form-input {
+    font-family: var(--font-body);
+    font-size: 14px;
+    padding: 9px 13px;
+    border: 2px solid var(--border);
+    border-radius: 5px;
+    color: var(--text-primary);
+    background: #fff;
+    transition: border-color 0.15s, box-shadow 0.15s;
+    outline: none;
+  }
+
+  .form-input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(0,48,135,0.15);
+  }
+
+  .form-input.filled {
+    border-color: var(--primary);
+  }
+
+  .form-select {
+    font-family: var(--font-body);
+    font-size: 14px;
+    padding: 9px 13px;
+    border: 2px solid var(--border);
+    border-radius: 5px;
+    color: var(--text-primary);
+    background: #fff;
+    outline: none;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23666' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    padding-right: 36px;
+    cursor: pointer;
+  }
+
+  .form-select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(0,48,135,0.15);
+  }
+
+  .form-hint {
+    font-size: 12px;
+    color: #777;
+  }
+
+  .form-actions {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 12px;
+    padding-top: 8px;
+    border-top: 1px solid #f0f0f0;
+  }
+
+  /* Dividers */
+  hr.section-rule {
+    border: none;
+    border-top: 1px solid #e8e8e8;
+    margin: 48px 0 0;
+  }
+</style>
+</head>
+<body>
+<div class="page-wrap">
+
+  <!-- Header -->
+  <div class="page-header">
+    <h1>North Dakota Department of Motor Vehicles — Color Palette</h1>
+    <div class="meta">
+      <a href="https://nd.gov" target="_blank" rel="noopener" class="brand-link">North Dakota Brand Standards ↗</a>
+      <span class="source-badge"><span class="dot"></span> inferred</span>
+    </div>
+  </div>
+
+  <!-- Base Tokens -->
+  <div class="section-label">Base Color Tokens</div>
+  <div class="swatch-grid">
+    <div class="swatch-card">
+      <div class="swatch-block" style="background:#003087;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">primary</div>
+        <div class="swatch-hex">#003087</div>
+      </div>
+    </div>
+    <div class="swatch-card">
+      <div class="swatch-block" style="background:#003F78;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">secondary</div>
+        <div class="swatch-hex">#003F78</div>
+      </div>
+    </div>
+    <div class="swatch-card">
+      <div class="swatch-block" style="background:#F0C040;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">accent</div>
+        <div class="swatch-hex">#F0C040</div>
+      </div>
+    </div>
+    <div class="swatch-card">
+      <div class="swatch-block" style="background:#FFFFFF; outline: 1px solid #e0e0e0;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">background</div>
+        <div class="swatch-hex">#FFFFFF</div>
+      </div>
+    </div>
+    <div class="swatch-card">
+      <div class="swatch-block" style="background:#F0F4F8;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">surface</div>
+        <div class="swatch-hex">#F0F4F8</div>
+      </div>
+    </div>
+    <div class="swatch-card">
+      <div class="swatch-block" style="background:#1A1A1A;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">text-primary</div>
+        <div class="swatch-hex">#1A1A1A</div>
+      </div>
+    </div>
+    <div class="swatch-card">
+      <div class="swatch-block" style="background:#FFFFFF; position: relative; display:flex; align-items:center; justify-content:center;">
+        <span style="font-size:13px; font-weight:600; color:#003087; background:#003087; color:#fff; padding:2px 10px; border-radius:3px; font-family:'Open Sans',sans-serif;">Aa</span>
+      </div>
+      <div class="swatch-info">
+        <div class="swatch-name">text-on-primary</div>
+        <div class="swatch-hex">#FFFFFF</div>
+      </div>
+    </div>
+    <div class="swatch-card">
+      <div class="swatch-block" style="background:#CCCCCC;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">border</div>
+        <div class="swatch-hex">#CCCCCC</div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="section-rule">
+
+  <!-- DMV Semantic Tokens -->
+  <div class="section-label">DMV Semantic Status Tokens</div>
+  <div class="status-swatch-grid">
+    <div class="swatch-card">
+      <div class="swatch-block" style="background:#27AE60;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">status-active</div>
+        <div class="swatch-hex">#27AE60</div>
+      </div>
+    </div>
+    <div class="swatch-card">
+      <div class="swatch-block" style="background:#C0392B;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">status-expired</div>
+        <div class="swatch-hex">#C0392B</div>
+      </div>
+    </div>
+    <div class="swatch-card">
+      <div class="swatch-block" style="background:#D4860A;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">status-pending</div>
+        <div class="swatch-hex">#D4860A</div>
+      </div>
+    </div>
+    <div class="swatch-card">
+      <div class="swatch-block" style="background:#6B7280;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">status-inactive</div>
+        <div class="swatch-hex">#6B7280</div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="section-rule">
+
+  <!-- Typography -->
+  <div class="section-label">Typography — Open Sans</div>
+  <div class="type-samples">
+    <div class="type-row">
+      <div class="type-meta">300 · Light · 32px</div>
+      <div class="type-sample-text" style="font-size:32px; font-weight:300; font-family:'Open Sans',sans-serif;">Vehicle Registration</div>
+    </div>
+    <div class="type-row">
+      <div class="type-meta">400 · Regular · 24px</div>
+      <div class="type-sample-text" style="font-size:24px; font-weight:400; font-family:'Open Sans',sans-serif;">Renew Your Driver License</div>
+    </div>
+    <div class="type-row">
+      <div class="type-meta">500 · Medium · 18px</div>
+      <div class="type-sample-text" style="font-size:18px; font-weight:500; font-family:'Open Sans',sans-serif;">License Plate Services</div>
+    </div>
+    <div class="type-row">
+      <div class="type-meta">600 · SemiBold · 16px</div>
+      <div class="type-sample-text" style="font-size:16px; font-weight:600; font-family:'Open Sans',sans-serif;">Registration Expires: March 15, 2026</div>
+    </div>
+    <div class="type-row">
+      <div class="type-meta">700 · Bold · 14px</div>
+      <div class="type-sample-text" style="font-size:14px; font-weight:700; font-family:'Open Sans',sans-serif; letter-spacing:0.04em; text-transform:uppercase;">Section Heading</div>
+    </div>
+    <div class="type-row">
+      <div class="type-meta">400 · Regular · 14px</div>
+      <div class="type-sample-text" style="font-size:14px; font-weight:400; font-family:'Open Sans',sans-serif; max-width: 520px;">Your vehicle registration renewal is due within 30 days. Please ensure your insurance information is current before proceeding with the online renewal process.</div>
+    </div>
+  </div>
+
+  <hr class="section-rule">
+
+  <!-- Nav Bar -->
+  <div class="section-label">Navigation Bar</div>
+  <div class="demo-nav">
+    <div class="nav-inner">
+      <div class="nav-logo">ND DMV</div>
+      <a class="nav-item active" href="#">Registration</a>
+      <a class="nav-item" href="#">Licensing</a>
+      <a class="nav-item" href="#">Titles</a>
+      <a class="nav-item" href="#">Services</a>
+      <a class="nav-item" href="#">Contact</a>
+    </div>
+  </div>
+
+  <hr class="section-rule">
+
+  <!-- Buttons -->
+  <div class="section-label">Buttons</div>
+  <div class="button-row">
+    <button class="btn btn-primary">Renew Registration</button>
+    <button class="btn btn-secondary">Schedule Appointment</button>
+    <button class="btn btn-ghost">View Details</button>
+    <button class="btn btn-danger">Cancel Registration</button>
+    <button class="btn btn-primary" disabled style="opacity:0.5; cursor:not-allowed;">Processing…</button>
+  </div>
+
+  <hr class="section-rule">
+
+  <!-- Status Cards -->
+  <div class="section-label">Registration Status Cards</div>
+  <div class="status-cards">
+    <div class="status-card active">
+      <div class="card-eyebrow active">Active</div>
+      <div class="card-title">2022 Ford F-150</div>
+      <div class="card-sub">Plate: NDX 4821 · Expires 04/2026</div>
+    </div>
+    <div class="status-card expired">
+      <div class="card-eyebrow expired">Expired</div>
+      <div class="card-title">2018 Toyota Camry</div>
+      <div class="card-sub">Plate: NDA 2234 · Expired 01/2025</div>
+    </div>
+    <div class="status-card pending">
+      <div class="card-eyebrow pending">Pending</div>
+      <div class="card-title">2024 Honda CR-V</div>
+      <div class="card-sub">Title Transfer · Awaiting Review</div>
+    </div>
+    <div class="status-card inactive">
+      <div class="card-eyebrow inactive">Inactive</div>
+      <div class="card-title">2015 Chevrolet Equinox</div>
+      <div class="card-sub">Plate: NDB 8807 · Surrendered</div>
+    </div>
+  </div>
+
+  <hr class="section-rule">
+
+  <!-- Data Table -->
+  <div class="section-label">Vehicle Data Table</div>
+  <div class="demo-table-wrap">
+    <table class="demo-table">
+      <thead>
+        <tr>
+          <th>Vehicle</th>
+          <th>Plate Number</th>
+          <th>Expiration</th>
+          <th>Type</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>2022 Ford F-150</td>
+          <td>NDX 4821</td>
+          <td>04/2026</td>
+          <td>Passenger</td>
+          <td><span class="status-chip chip-active"><span class="status-dot dot-active"></span>Active</span></td>
+        </tr>
+        <tr>
+          <td>2018 Toyota Camry</td>
+          <td>NDA 2234</td>
+          <td>01/2025</td>
+          <td>Passenger</td>
+          <td><span class="status-chip chip-expired"><span class="status-dot dot-expired"></span>Expired</span></td>
+        </tr>
+        <tr>
+          <td>2024 Honda CR-V</td>
+          <td>NDB 9901</td>
+          <td>Pending</td>
+          <td>SUV</td>
+          <td><span class="status-chip chip-pending"><span class="status-dot dot-pending"></span>Pending</span></td>
+        </tr>
+        <tr>
+          <td>2015 Chevy Equinox</td>
+          <td>NDB 8807</td>
+          <td>06/2023</td>
+          <td>SUV</td>
+          <td><span class="status-chip chip-inactive"><span class="status-dot dot-inactive"></span>Inactive</span></td>
+        </tr>
+        <tr>
+          <td>2021 Ram 1500</td>
+          <td>NDC 3345</td>
+          <td>11/2026</td>
+          <td>Truck</td>
+          <td><span class="status-chip chip-active"><span class="status-dot dot-active"></span>Active</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <hr class="section-rule">
+
+  <!-- Form -->
+  <div class="section-label">Form Inputs</div>
+  <div class="form-demo">
+    <div class="form-group">
+      <label class="form-label" for="f-plate">License Plate Number</label>
+      <input class="form-input filled" id="f-plate" type="text" value="NDX 4821" readonly>
+    </div>
+    <div class="form-group">
+      <label class="form-label" for="f-vin">VIN (Last 6 digits)</label>
+      <input class="form-input" id="f-vin" type="text" placeholder="e.g. 7AB123">
+    </div>
+    <div class="form-group">
+      <label class="form-label" for="f-type">Vehicle Type</label>
+      <select class="form-select" id="f-type">
+        <option>Passenger</option>
+        <option>Truck</option>
+        <option>SUV</option>
+        <option>Motorcycle</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label class="form-label" for="f-county">County</label>
+      <select class="form-select" id="f-county">
+        <option>Burleigh</option>
+        <option>Cass</option>
+        <option>Grand Forks</option>
+        <option>Ward</option>
+      </select>
+    </div>
+    <div class="form-group full">
+      <label class="form-label" for="f-addr">Mailing Address</label>
+      <input class="form-input" id="f-addr" type="text" placeholder="Street address">
+      <div class="form-hint">Must match address on file with the DMV.</div>
+    </div>
+    <div class="form-actions">
+      <button class="btn btn-primary">Submit Renewal</button>
+      <button class="btn btn-ghost">Cancel</button>
+    </div>
+  </div>
+
+  <div style="height: 56px;"></div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "Michigan",
+    "abbreviation": "MI"
+  },
+  "state": {
+    "name": "Michigan",
+    "abbreviation": "MI"
+  },
+  "color": {
+    "primary": "#00274C",
+    "secondary": "#0057A8",
+    "accent": "#FFCB05",
+    "background": "#FFFFFF",
+    "surface": "#F0F4F8",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#CCCCCC"
+  },
+  "typography": {
+    "font-heading": "Open Sans, Arial, sans-serif",
+    "font-body": "Open Sans, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://michigan.gov/som/digitalstandards",
+    "source": "official-brand-guide",
+    "notes": "Michigan SOM Digital Standards (updated May 2025). Dark navy #00274C primary. Maize gold #FFCB05 official Michigan accent. WCAG 2.1 Level AA required. Open Sans on michigan.gov."
+  }
+}

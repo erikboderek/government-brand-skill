@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "District of Columbia",
+    "abbreviation": "DC"
+  },
+  "state": {
+    "name": "District of Columbia",
+    "abbreviation": "DC"
+  },
+  "color": {
+    "primary": "#DC143C",
+    "secondary": "#000000",
+    "accent": "#FFFFFF",
+    "background": "#FFFFFF",
+    "surface": "#F5F5F5",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#CCCCCC"
+  },
+  "typography": {
+    "font-heading": "Public Sans, Arial, sans-serif",
+    "font-body": "Public Sans, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://dc.gov",
+    "source": "inferred",
+    "notes": "District of Columbia. Primary red #DC143C from the DC flag (3 red stars, 2 red bars on white). DC.gov uses red as dominant brand color. USWDS-based properties use Public Sans."
+  }
+}

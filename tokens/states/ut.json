@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "Utah",
+    "abbreviation": "UT"
+  },
+  "state": {
+    "name": "Utah",
+    "abbreviation": "UT"
+  },
+  "color": {
+    "primary": "#093692",
+    "secondary": "#008072",
+    "accent": "#FFB81D",
+    "background": "#FFFFFF",
+    "surface": "#F4F6FA",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#C1CFE7"
+  },
+  "typography": {
+    "font-heading": "UT Industry, Georgia, serif",
+    "font-body": "Source Sans 3, Source Sans Pro, Helvetica Neue, Helvetica, sans-serif",
+    "font-mono": "Source Code Pro, monospace"
+  },
+  "theme": {
+    "design-system-url": "https://github.com/utahdts/utah-design-system",
+    "source": "official-design-system",
+    "notes": "Utah Design System (utahdts/utah-design-system). Primary --utah-brand-primary-color-blue-medium #093692. Secondary teal #008072. Accent gold #FFB81D. Heading: UT Industry (custom state font, CDN-hosted). Body: Source Sans 3. Mono: Source Code Pro. Token files in @utahdts/utah-design-system."
+  }
+}

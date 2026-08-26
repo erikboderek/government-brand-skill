@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "Oregon",
+    "abbreviation": "OR"
+  },
+  "state": {
+    "name": "Oregon",
+    "abbreviation": "OR"
+  },
+  "color": {
+    "primary": "#003865",
+    "secondary": "#0063C6",
+    "accent": "#C8A84B",
+    "background": "#FFFFFF",
+    "surface": "#F0F4F8",
+    "text-primary": "#323A45",
+    "text-on-primary": "#FFFFFF",
+    "border": "#CCCCCC"
+  },
+  "typography": {
+    "font-heading": "Source Sans Pro, Arial, sans-serif",
+    "font-body": "Source Sans Pro, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://oregon.gov",
+    "source": "official-brand-guide",
+    "notes": "Oregon DAS Design System. Brand blue #003865. Action blue #0063C6 for links/CTAs. Gold #C8A84B from state seal. Source Sans Pro primary typeface on oregon.gov."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "New Mexico",
+    "abbreviation": "NM"
+  },
+  "state": {
+    "name": "New Mexico",
+    "abbreviation": "NM"
+  },
+  "color": {
+    "primary": "#C8102E",
+    "secondary": "#FFD700",
+    "accent": "#003087",
+    "background": "#FFFFFF",
+    "surface": "#F9F5EE",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#CCCCCC"
+  },
+  "typography": {
+    "font-heading": "Open Sans, Arial, sans-serif",
+    "font-body": "Open Sans, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://www.newmexico.gov",
+    "source": "inferred",
+    "notes": "New Mexico has a distinctive brand: red #C8102E and yellow #FFD700 from the Zia sun symbol on the state flag. These are the dominant colors on NM.gov. Open Sans observed."
+  }
+}

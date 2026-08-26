@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "Minnesota",
+    "abbreviation": "MN"
+  },
+  "state": {
+    "name": "Minnesota",
+    "abbreviation": "MN"
+  },
+  "color": {
+    "primary": "#003865",
+    "secondary": "#006DB3",
+    "accent": "#CCA43A",
+    "background": "#FFFFFF",
+    "surface": "#EEF4FA",
+    "text-primary": "#333333",
+    "text-on-primary": "#FFFFFF",
+    "border": "#CCCCCC"
+  },
+  "typography": {
+    "font-heading": "Roboto, Arial, sans-serif",
+    "font-body": "Roboto, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://mn.gov/mmb-stat/branding/minnesota-state-brand-style-guide.pdf",
+    "source": "official-brand-guide",
+    "notes": "Minnesota Brand Standards Guide. State blue #003865 and gold #CCA43A are the official Minnesota state brand colors. Action blue #006DB3 for digital interactions. Roboto is the primary digital typeface per MNIT."
+  }
+}

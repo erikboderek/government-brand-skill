@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Illinois DMV — Color Palette</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      color-scheme: light;
+      --primary: #00558A;
+      --secondary: #003F78;
+      --accent: #C8102E;
+      --background: #FFFFFF;
+      --surface: #F0F4F8;
+      --text-primary: #1A1A1A;
+      --text-on-primary: #FFFFFF;
+      --border: #CCCCCC;
+      --status-active: #27AE60;
+      --status-expired: #C0392B;
+      --status-pending: #D4860A;
+      --status-inactive: #6B7280;
+      --font: 'Lato', sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font);
+      background: #fafafa;
+      color: var(--text-primary);
+      line-height: 1.6;
+      padding: 0 0 64px;
+    }
+
+    /* ── Page Header ── */
+    .page-header {
+      background: var(--secondary);
+      color: var(--text-on-primary);
+      padding: 40px 48px 36px;
+      border-bottom: 4px solid var(--accent);
+    }
+
+    .page-header h1 {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+      margin-bottom: 8px;
+    }
+
+    .page-header p {
+      font-size: 14px;
+      font-weight: 400;
+      opacity: 0.85;
+    }
+
+    .page-header a {
+      color: #7EC8E3;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .page-header a:hover {
+      text-decoration: underline;
+    }
+
+    /* ── Layout ── */
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    .section {
+      margin-top: 48px;
+    }
+
+    .section-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: #6B7280;
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    /* ── Swatches ── */
+    .swatch-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      gap: 16px;
+    }
+
+    .swatch-card {
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.10), 0 1px 2px rgba(0,0,0,0.06);
+      background: #fff;
+      border: 1px solid var(--border);
+    }
+
+    .swatch-color {
+      height: 80px;
+      display: flex;
+      align-items: flex-end;
+      padding: 8px 12px;
+    }
+
+    .swatch-hex-inline {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      opacity: 0.85;
+      font-family: 'Courier New', monospace;
+    }
+
+    .swatch-info {
+      padding: 10px 12px 12px;
+    }
+
+    .swatch-token {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 3px;
+      text-transform: lowercase;
+      letter-spacing: 0.2px;
+    }
+
+    .swatch-usage {
+      font-size: 11px;
+      font-weight: 400;
+      color: #555;
+      line-height: 1.4;
+    }
+
+    /* ── Typography ── */
+    .type-samples {
+      background: var(--background);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 32px 36px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    }
+
+    .type-row {
+      padding: 18px 0;
+      border-bottom: 1px solid #f0f0f0;
+    }
+
+    .type-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .type-row:first-child {
+      padding-top: 0;
+    }
+
+    .type-meta {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+
+    .type-heading {
+      font-family: var(--font);
+      font-weight: 700;
+      font-size: 32px;
+      color: var(--text-primary);
+      line-height: 1.2;
+    }
+
+    .type-subheading {
+      font-family: var(--font);
+      font-weight: 600;
+      font-size: 20px;
+      color: var(--text-primary);
+      line-height: 1.3;
+    }
+
+    .type-body {
+      font-family: var(--font);
+      font-weight: 400;
+      font-size: 15px;
+      color: var(--text-primary);
+      line-height: 1.65;
+    }
+
+    .type-label {
+      font-family: var(--font);
+      font-weight: 500;
+      font-size: 13px;
+      color: var(--text-primary);
+      letter-spacing: 0.1px;
+    }
+
+    /* ── Nav Bar ── */
+    .preview-nav {
+      background: var(--primary);
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: stretch;
+      padding: 0 24px;
+    }
+
+    .nav-brand {
+      color: #fff;
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: 0.2px;
+      padding: 16px 20px 16px 0;
+      margin-right: 8px;
+      border-right: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: stretch;
+      list-style: none;
+      gap: 2px;
+    }
+
+    .nav-links li a {
+      display: flex;
+      align-items: center;
+      padding: 16px 16px;
+      color: rgba(255,255,255,0.85);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      transition: color 0.15s;
+      position: relative;
+    }
+
+    .nav-links li a:hover {
+      color: #fff;
+    }
+
+    .nav-links li.active a {
+      color: #fff;
+      font-weight: 700;
+    }
+
+    .nav-links li.active a::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--accent);
+      border-radius: 2px 2px 0 0;
+    }
+
+    /* ── Buttons ── */
+    .button-row {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      align-items: center;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 28px 32px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    }
+
+    .btn {
+      font-family: var(--font);
+      font-weight: 600;
+      font-size: 14px;
+      letter-spacing: 0.2px;
+      padding: 10px 22px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: opacity 0.15s, box-shadow 0.15s;
+      border: 2px solid transparent;
+      line-height: 1;
+    }
+
+    .btn:hover {
+      opacity: 0.88;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    .btn-secondary {
+      background: var(--secondary);
+      color: #fff;
+      border-color: var(--secondary);
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--primary);
+      border-color: var(--primary);
+    }
+
+    .btn-ghost:hover {
+      background: rgba(0,85,138,0.06);
+    }
+
+    /* ── Status Cards ── */
+    .status-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    .status-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 18px 20px;
+      border-left: 4px solid transparent;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.07);
+    }
+
+    .status-card.active   { border-left-color: var(--status-active); }
+    .status-card.expired  { border-left-color: var(--status-expired); }
+    .status-card.pending  { border-left-color: var(--status-pending); }
+    .status-card.inactive { border-left-color: var(--status-inactive); }
+
+    .status-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      padding: 3px 9px;
+      border-radius: 12px;
+      margin-bottom: 10px;
+      color: #fff;
+    }
+
+    .badge-active   { background: var(--status-active); }
+    .badge-expired  { background: var(--status-expired); }
+    .badge-pending  { background: var(--status-pending); }
+    .badge-inactive { background: var(--status-inactive); }
+
+    .status-card-title {
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+    }
+
+    .status-card-detail {
+      font-size: 13px;
+      color: #555;
+    }
+
+    /* ── Table ── */
+    .data-table-wrap {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    }
+
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+
+    .data-table th {
+      background: var(--surface);
+      font-weight: 700;
+      font-size: 11px;
+      letter-spacing: 0.7px;
+      text-transform: uppercase;
+      color: #444;
+      padding: 12px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .data-table td {
+      padding: 12px 16px;
+      border-bottom: 1px solid #f2f2f2;
+      color: var(--text-primary);
+      font-weight: 400;
+    }
+
+    .data-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .data-table tr:hover td {
+      background: #f8fbff;
+    }
+
+    .status-dot {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-weight: 500;
+    }
+
+    .status-dot::before {
+      content: '';
+      display: inline-block;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+    }
+
+    .dot-active::before   { background: var(--status-active); }
+    .dot-expired::before  { background: var(--status-expired); }
+    .dot-pending::before  { background: var(--status-pending); }
+    .dot-inactive::before { background: var(--status-inactive); }
+
+    /* ── Form ── */
+    .form-preview {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 28px 32px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+      max-width: 560px;
+    }
+
+    .form-row {
+      margin-bottom: 20px;
+    }
+
+    .form-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .form-input {
+      font-family: var(--font);
+      font-size: 14px;
+      font-weight: 400;
+      color: var(--text-primary);
+      width: 100%;
+      padding: 9px 13px;
+      border: 1.5px solid var(--border);
+      border-radius: 5px;
+      background: #fff;
+      outline: none;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+
+    .form-input:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(0,85,138,0.18);
+    }
+
+    .form-input-focused {
+      border-color: var(--primary) !important;
+      box-shadow: 0 0 0 3px rgba(0,85,138,0.18) !important;
+    }
+
+    .form-select {
+      font-family: var(--font);
+      font-size: 14px;
+      font-weight: 400;
+      color: var(--text-primary);
+      width: 100%;
+      padding: 9px 13px;
+      border: 1.5px solid var(--border);
+      border-radius: 5px;
+      background: #fff;
+      outline: none;
+      appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23555' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 12px center;
+      cursor: pointer;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+
+    .form-select:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(0,85,138,0.18);
+    }
+
+    /* ── Source Badge ── */
+    .source-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    .source-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: #6B7280;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+    }
+
+    .source-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #FFF3E0;
+      color: #B45309;
+      border: 1px solid #F6C97A;
+      border-radius: 20px;
+      padding: 4px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Page Header -->
+  <div class="page-header">
+    <div class="container">
+      <h1>Illinois Department of Motor Vehicles — Color Palette</h1>
+      <p>Design system reference &nbsp;·&nbsp;
+        <a href="https://illinois.gov" target="_blank" rel="noopener noreferrer">Illinois Digital Framework ↗</a>
+      </p>
+    </div>
+  </div>
+
+  <div class="container">
+
+    <!-- ── Section 1: Brand Tokens ── -->
+    <div class="section">
+      <div class="section-label">1 — Core Brand Tokens</div>
+      <div class="swatch-grid">
+
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#00558A;">
+            <span class="swatch-hex-inline" style="color:#fff;">#00558A</span>
+          </div>
+          <div class="swatch-info">
+            <div class="swatch-token">primary</div>
+            <div class="swatch-usage">Navigation, buttons, links</div>
+          </div>
+        </div>
+
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#003F78;">
+            <span class="swatch-hex-inline" style="color:#fff;">#003F78</span>
+          </div>
+          <div class="swatch-info">
+            <div class="swatch-token">secondary</div>
+            <div class="swatch-usage">Dark backgrounds, headers</div>
+          </div>
+        </div>
+
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#C8102E;">
+            <span class="swatch-hex-inline" style="color:#fff;">#C8102E</span>
+          </div>
+          <div class="swatch-info">
+            <div class="swatch-token">accent</div>
+            <div class="swatch-usage">Alerts, active underlines, Illinois flag red</div>
+          </div>
+        </div>
+
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#FFFFFF; border-bottom: 1px solid #e5e5e5;">
+            <span class="swatch-hex-inline" style="color:#888;">#FFFFFF</span>
+          </div>
+          <div class="swatch-info">
+            <div class="swatch-token">background</div>
+            <div class="swatch-usage">Page and card backgrounds</div>
+          </div>
+        </div>
+
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#F0F4F8;">
+            <span class="swatch-hex-inline" style="color:#555;">#F0F4F8</span>
+          </div>
+          <div class="swatch-info">
+            <div class="swatch-token">surface</div>
+            <div class="swatch-usage">Table headers, form backgrounds</div>
+          </div>
+        </div>
+
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#1A1A1A;">
+            <span class="swatch-hex-inline" style="color:#fff;">#1A1A1A</span>
+          </div>
+          <div class="swatch-info">
+            <div class="swatch-token">text-primary</div>
+            <div class="swatch-usage">Body text, headings</div>
+          </div>
+        </div>
+
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#00558A; border: 2px dashed #aaa;">
+            <span class="swatch-hex-inline" style="color:#fff;">#FFFFFF</span>
+          </div>
+          <div class="swatch-info">
+            <div class="swatch-token">text-on-primary</div>
+            <div class="swatch-usage">Text on primary/dark backgrounds</div>
+          </div>
+        </div>
+
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#CCCCCC;">
+            <span class="swatch-hex-inline" style="color:#444;">#CCCCCC</span>
+          </div>
+          <div class="swatch-info">
+            <div class="swatch-token">border</div>
+            <div class="swatch-usage">Dividers, input borders, card edges</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ── Section 2: Semantic Extension Colors ── -->
+    <div class="section">
+      <div class="section-label">2 — DMV Semantic Status Colors</div>
+      <div class="swatch-grid">
+
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#27AE60;">
+            <span class="swatch-hex-inline" style="color:#fff;">#27AE60</span>
+          </div>
+          <div class="swatch-info">
+            <div class="swatch-token">status-active</div>
+            <div class="swatch-usage">Active registrations</div>
+          </div>
+        </div>
+
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#C0392B;">
+            <span class="swatch-hex-inline" style="color:#fff;">#C0392B</span>
+          </div>
+          <div class="swatch-info">
+            <div class="swatch-token">status-expired</div>
+            <div class="swatch-usage">Expired documents</div>
+          </div>
+        </div>
+
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#D4860A;">
+            <span class="swatch-hex-inline" style="color:#fff;">#D4860A</span>
+          </div>
+          <div class="swatch-info">
+            <div class="swatch-token">status-pending</div>
+            <div class="swatch-usage">Pending review</div>
+          </div>
+        </div>
+
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#6B7280;">
+            <span class="swatch-hex-inline" style="color:#fff;">#6B7280</span>
+          </div>
+          <div class="swatch-info">
+            <div class="swatch-token">status-inactive</div>
+            <div class="swatch-usage">Inactive / cancelled</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ── Section 3: Typography ── -->
+    <div class="section">
+      <div class="section-label">3 — Typography — Lato</div>
+      <div class="type-samples">
+
+        <div class="type-row">
+          <div class="type-meta">Heading — weight 700 · 32px</div>
+          <div class="type-heading">Illinois DMV Online Services Portal</div>
+        </div>
+
+        <div class="type-row">
+          <div class="type-meta">Subheading — weight 600 · 20px</div>
+          <div class="type-subheading">Vehicle Registration &amp; Renewal</div>
+        </div>
+
+        <div class="type-row">
+          <div class="type-meta">Body — weight 400 · 15px</div>
+          <div class="type-body">Illinois residents can renew their vehicle registration online, by mail, or in person at any Secretary of State facility. Make sure your vehicle has passed a current emissions test before renewing your sticker.</div>
+        </div>
+
+        <div class="type-row">
+          <div class="type-meta">Label — weight 500 · 13px</div>
+          <div class="type-label">License Plate Number &nbsp;·&nbsp; Registration Class &nbsp;·&nbsp; Expiration Date &nbsp;·&nbsp; Vehicle Identification Number (VIN)</div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ── Section 4: UI Components ── -->
+    <div class="section">
+      <div class="section-label">4a — Navigation Bar</div>
+      <nav class="preview-nav" aria-label="Illinois DMV navigation preview">
+        <div class="nav-inner">
+          <div class="nav-brand">IL Secretary of State</div>
+          <ul class="nav-links">
+            <li class="active"><a href="#">Vehicle Services</a></li>
+            <li><a href="#">Driver Services</a></li>
+            <li><a href="#">Dealer Services</a></li>
+            <li><a href="#">Business Services</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+
+    <div class="section">
+      <div class="section-label">4b — Buttons</div>
+      <div class="button-row">
+        <button class="btn btn-primary">Renew Registration</button>
+        <button class="btn btn-secondary">Schedule Appointment</button>
+        <button class="btn btn-ghost">View Requirements</button>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-label">4c — Registration Status Cards</div>
+      <div class="status-cards">
+
+        <div class="status-card active">
+          <span class="status-badge badge-active">Active</span>
+          <div class="status-card-title">2023 Honda Civic</div>
+          <div class="status-card-detail">Plate: IL·ABC·1234<br/>Expires: Dec 31, 2026</div>
+        </div>
+
+        <div class="status-card expired">
+          <span class="status-badge badge-expired">Expired</span>
+          <div class="status-card-title">2018 Ford F-150</div>
+          <div class="status-card-detail">Plate: IL·XYZ·5678<br/>Expired: Jan 15, 2025</div>
+        </div>
+
+        <div class="status-card pending">
+          <span class="status-badge badge-pending">Pending</span>
+          <div class="status-card-title">2022 Toyota Camry</div>
+          <div class="status-card-detail">Plate: IL·DEF·9012<br/>Under review since Aug 10</div>
+        </div>
+
+        <div class="status-card inactive">
+          <span class="status-badge badge-inactive">Inactive</span>
+          <div class="status-card-title">2015 Chevrolet Malibu</div>
+          <div class="status-card-detail">Plate: IL·GHI·3456<br/>Cancelled by owner</div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-label">4d — Vehicle Data Table</div>
+      <div class="data-table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Plate Number</th>
+              <th>Vehicle</th>
+              <th>VIN</th>
+              <th>Owner</th>
+              <th>Expires</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>ABC 1234</td>
+              <td>2023 Honda Civic EX</td>
+              <td style="font-family:monospace;font-size:12px;">1HGCV1F36NA012345</td>
+              <td>Martinez, Sofia</td>
+              <td>Dec 31, 2026</td>
+              <td><span class="status-dot dot-active">Active</span></td>
+            </tr>
+            <tr>
+              <td>XYZ 5678</td>
+              <td>2018 Ford F-150 XLT</td>
+              <td style="font-family:monospace;font-size:12px;">1FTEW1EF8JFA56789</td>
+              <td>Johnson, Marcus</td>
+              <td>Jan 15, 2025</td>
+              <td><span class="status-dot dot-expired">Expired</span></td>
+            </tr>
+            <tr>
+              <td>DEF 9012</td>
+              <td>2022 Toyota Camry LE</td>
+              <td style="font-family:monospace;font-size:12px;">4T1G11AK2NU890123</td>
+              <td>Patel, Priya</td>
+              <td>Aug 10, 2026</td>
+              <td><span class="status-dot dot-pending">Pending</span></td>
+            </tr>
+            <tr>
+              <td>GHI 3456</td>
+              <td>2015 Chevrolet Malibu</td>
+              <td style="font-family:monospace;font-size:12px;">1G1ZD5ST1FF345678</td>
+              <td>Williams, Dana</td>
+              <td>—</td>
+              <td><span class="status-dot dot-inactive">Inactive</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-label">4e — Form Inputs (focus ring in primary #00558A)</div>
+      <div class="form-preview">
+
+        <div class="form-row">
+          <label class="form-label" for="inp-plate">License Plate Number</label>
+          <input class="form-input" id="inp-plate" type="text" placeholder="e.g. ABC 1234" />
+        </div>
+
+        <div class="form-row">
+          <label class="form-label" for="inp-vin">Vehicle Identification Number (VIN)</label>
+          <input class="form-input form-input-focused" id="inp-vin" type="text" value="1HGCV1F36NA012345" />
+        </div>
+
+        <div class="form-row">
+          <label class="form-label" for="sel-class">Registration Class</label>
+          <select class="form-select" id="sel-class">
+            <option>Passenger Vehicle</option>
+            <option>Commercial Truck</option>
+            <option>Motorcycle</option>
+            <option>Trailer</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label class="form-label" for="inp-email">Email Address</label>
+          <input class="form-input" id="inp-email" type="email" placeholder="your@email.com" />
+        </div>
+
+        <div class="form-row" style="margin-top:24px;">
+          <button class="btn btn-primary" style="width:100%;justify-content:center;text-align:center;padding:12px;">Submit Registration Renewal</button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ── Section 5: Source Badge ── -->
+    <div class="source-row">
+      <span class="source-label">Source</span>
+      <span class="source-badge">🟠 gov-website</span>
+    </div>
+
+  </div>
+
+  <script>
+    // Simulate focus ring on pre-focused input for demo
+    document.addEventListener('DOMContentLoaded', function () {
+      var inputs = document.querySelectorAll('.form-input:not(.form-input-focused), .form-select');
+      inputs.forEach(function (el) {
+        el.addEventListener('focus', function () {
+          el.style.borderColor = '#00558A';
+          el.style.boxShadow = '0 0 0 3px rgba(0,85,138,0.18)';
+        });
+        el.addEventListener('blur', function () {
+          el.style.borderColor = '';
+          el.style.boxShadow = '';
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>

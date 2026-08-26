@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minnesota Office of Tourism — Logo Variants</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: #F0EFED;
+    padding: 40px 32px;
+    color: #1a1a1a;
+  }
+  h1 { font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; color: #888; margin-bottom: 6px; }
+  .meta { font-size: 12px; color: #aaa; margin-bottom: 36px; display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+  .token-pill { display: inline-flex; align-items: center; gap: 6px; background: #e8e7e5; border-radius: 20px; padding: 3px 10px 3px 6px; font-size: 11px; color: #666; font-weight: 600; }
+  .dot { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+  .variant-group { margin-bottom: 52px; }
+  .variant-label { font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 700; color: #999; margin-bottom: 6px; }
+  .variant-note { font-size: 12px; color: #aaa; margin-bottom: 16px; line-height: 1.5; max-width: 680px; }
+  .swatch { display: inline-block; border-radius: 4px; padding: 28px 36px; margin-bottom: 6px; }
+  .swatch svg { display: block; }
+  .on-white   { background: #FFFFFF; border: 1px solid #E5E5E5; }
+  .on-blue    { background: #003865; }
+  .on-gold    { background: #CCA43A; }
+  .on-sky     { background: #EEF4FA; border: 1px solid #cde; }
+  .on-checker { background: repeating-conic-gradient(#ccc 0% 25%, #e8e7e5 0% 50%) 0 0 / 18px 18px; border: 1px solid #ccc; }
+  .row { display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-start; }
+  .col { display: flex; flex-direction: column; gap: 8px; }
+  .bg-label { font-size: 10px; color: #bbb; text-align: center; letter-spacing: 0.06em; }
+  .download-row { margin-top: 48px; padding-top: 24px; border-top: 1px solid #ddd; display: flex; gap: 10px; align-items: center; }
+  .dl-btn { font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 8px 16px; border-radius: 6px; cursor: pointer; border: 1px solid #ccc; background: #fff; color: #333; font-family: inherit; transition: all 0.15s; }
+  .dl-btn:hover { background: #1a1a1a; color: #fff; border-color: #1a1a1a; }
+  .dl-btn.approve { background: #003865; color: #CCA43A; border-color: #003865; }
+  .dl-btn.approve:hover { background: #002244; border-color: #002244; }
+  .toast { position: fixed; bottom: 24px; right: 24px; background: #1a3a1a; border: 1px solid #2d6a2d; color: #90ee90; border-radius: 8px; padding: 10px 18px; font-size: 12px; display: none; z-index: 999; }
+</style>
+</head>
+<body>
+
+<h1>Minnesota Office of Tourism — Logo Variants</h1>
+<div class="meta">
+  Lockup Study · 4 Variants
+  <span class="token-pill"><span class="dot" style="background:#003865;"></span> Primary #003865</span>
+  <span class="token-pill"><span class="dot" style="background:#CCA43A;"></span> Accent #CCA43A</span>
+  <span class="token-pill"><span class="dot" style="background:#006DB3;"></span> Action #006DB3</span>
+  <span class="token-pill" style="letter-spacing:0;">Roboto</span>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════
+     VARIANT 01 — Land of 10,000 Lakes · Star motif
+     North Star (state symbol) meets lake-blue palette
+ ═══════════════════════════════════════════════════════ -->
+<div class="variant-group">
+  <div class="variant-label">01 — North Star Motif · EXPLORE MINNESOTA · Deep Blue + Gold</div>
+  <div class="variant-note">The North Star (L'Étoile du Nord — Minnesota's state motto) as a stylized 4-point star icon. "EXPLORE MINNESOTA" in bold, "OFFICE OF TOURISM" tracked out in light weight. Tourism-forward, aspirational.</div>
+  <div class="row">
+    <div class="col">
+      <div class="swatch on-white">
+        <svg id="v1-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 110" width="512" height="88">
+          <!-- 4-point North Star -->
+          <polygon points="44,6 50,38 82,44 50,50 44,82 38,50 6,44 38,38" fill="#CCA43A"/>
+          <polygon points="44,20 48,38 62,44 48,50 44,68 40,50 26,44 40,38" fill="#003865"/>
+          <circle cx="44" cy="44" r="6" fill="#CCA43A"/>
+          <!-- Wordmark -->
+          <text x="100" y="38" font-family="'Roboto',Arial,sans-serif" font-weight="300" font-size="16" letter-spacing="5" fill="#006DB3">EXPLORE</text>
+          <text x="98" y="72" font-family="'Roboto',Arial,sans-serif" font-weight="900" font-size="42" letter-spacing="-0.5" fill="#003865">MINNESOTA</text>
+          <text x="100" y="90" font-family="'Roboto',Arial,sans-serif" font-weight="300" font-size="12" letter-spacing="4" fill="#888">OFFICE OF TOURISM</text>
+          <rect x="100" y="94" width="460" height="2" rx="1" fill="#CCA43A"/>
+        </svg>
+      </div>
+      <div class="bg-label">white</div>
+    </div>
+    <div class="col">
+      <div class="swatch on-blue">
+        <svg id="v1-blue" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 110" width="512" height="88">
+          <polygon points="44,6 50,38 82,44 50,50 44,82 38,50 6,44 38,38" fill="#CCA43A"/>
+          <polygon points="44,20 48,38 62,44 48,50 44,68 40,50 26,44 40,38" fill="#003865"/>
+          <circle cx="44" cy="44" r="6" fill="#CCA43A"/>
+          <text x="100" y="38" font-family="'Roboto',Arial,sans-serif" font-weight="300" font-size="16" letter-spacing="5" fill="#7ab8e0">EXPLORE</text>
+          <text x="98" y="72" font-family="'Roboto',Arial,sans-serif" font-weight="900" font-size="42" letter-spacing="-0.5" fill="#FFFFFF">MINNESOTA</text>
+          <text x="100" y="90" font-family="'Roboto',Arial,sans-serif" font-weight="300" font-size="12" letter-spacing="4" fill="#aac8de">OFFICE OF TOURISM</text>
+          <rect x="100" y="94" width="460" height="2" rx="1" fill="#CCA43A"/>
+        </svg>
+      </div>
+      <div class="bg-label">MN blue bg</div>
+    </div>
+    <div class="col">
+      <div class="swatch on-checker">
+        <svg id="v1-trans" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 110" width="512" height="88">
+          <polygon points="44,6 50,38 82,44 50,50 44,82 38,50 6,44 38,38" fill="#CCA43A"/>
+          <polygon points="44,20 48,38 62,44 48,50 44,68 40,50 26,44 40,38" fill="#003865"/>
+          <circle cx="44" cy="44" r="6" fill="#CCA43A"/>
+          <text x="100" y="38" font-family="'Roboto',Arial,sans-serif" font-weight="300" font-size="16" letter-spacing="5" fill="#006DB3">EXPLORE</text>
+          <text x="98" y="72" font-family="'Roboto',Arial,sans-serif" font-weight="900" font-size="42" letter-spacing="-0.5" fill="#003865">MINNESOTA</text>
+          <text x="100" y="90" font-family="'Roboto',Arial,sans-serif" font-weight="300" font-size="12" letter-spacing="4" fill="#888">OFFICE OF TOURISM</text>
+          <rect x="100" y="94" width="460" height="2" rx="1" fill="#CCA43A"/>
+        </svg>
+      </div>
+      <div class="bg-label">transparent</div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════
+     VARIANT 02 — Wave / lake silhouette · Nature-forward
+     10,000 lakes as a design motif
+ ═══════════════════════════════════════════════════════ -->
+<div class="variant-group">
+  <div class="variant-label">02 — Lake Wave Silhouette · "MN" Monogram · Warm Blue + Gold</div>
+  <div class="variant-note">Gentle wave beneath an "MN" monogram nods to Minnesota's lake identity without being literal. The gold wave makes it feel warm and aspirational rather than cold and institutional.</div>
+  <div class="row">
+    <div class="col">
+      <div class="swatch on-white">
+        <svg id="v2-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 100" width="480" height="80">
+          <!-- MN in blue -->
+          <text x="0" y="74" font-family="'Roboto',Arial,sans-serif" font-weight="900" font-size="88" letter-spacing="-4" fill="#003865">MN</text>
+          <!-- Gold wave below MN -->
+          <path d="M2,84 Q18,76 34,84 Q50,92 66,84 Q82,76 98,84 Q114,92 130,84 Q146,76 154,84" fill="none" stroke="#CCA43A" stroke-width="4" stroke-linecap="round"/>
+          <!-- Divider -->
+          <rect x="162" y="14" width="2.5" height="70" rx="1.25" fill="#ddd"/>
+          <!-- Wordmark -->
+          <text x="178" y="42" font-family="'Roboto',Arial,sans-serif" font-weight="900" font-size="26" letter-spacing="0.5" fill="#003865">MINNESOTA</text>
+          <text x="178" y="62" font-family="'Roboto',Arial,sans-serif" font-weight="300" font-size="14" letter-spacing="3.5" fill="#006DB3">OFFICE OF</text>
+          <text x="178" y="80" font-family="'Roboto',Arial,sans-serif" font-weight="700" font-size="18" letter-spacing="2" fill="#CCA43A">TOURISM</text>
+        </svg>
+      </div>
+      <div class="bg-label">white</div>
+    </div>
+    <div class="col">
+      <div class="swatch on-blue">
+        <svg id="v2-blue" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 100" width="480" height="80">
+          <text x="0" y="74" font-family="'Roboto',Arial,sans-serif" font-weight="900" font-size="88" letter-spacing="-4" fill="#FFFFFF">MN</text>
+          <path d="M2,84 Q18,76 34,84 Q50,92 66,84 Q82,76 98,84 Q114,92 130,84 Q146,76 154,84" fill="none" stroke="#CCA43A" stroke-width="4" stroke-linecap="round"/>
+          <rect x="162" y="14" width="2.5" height="70" rx="1.25" fill="rgba(255,255,255,0.2)"/>
+          <text x="178" y="42" font-family="'Roboto',Arial,sans-serif" font-weight="900" font-size="26" letter-spacing="0.5" fill="#FFFFFF">MINNESOTA</text>
+          <text x="178" y="62" font-family="'Roboto',Arial,sans-serif" font-weight="300" font-size="14" letter-spacing="3.5" fill="#aac8de">OFFICE OF</text>
+          <text x="178" y="80" font-family="'Roboto',Arial,sans-serif" font-weight="700" font-size="18" letter-spacing="2" fill="#CCA43A">TOURISM</text>
+        </svg>
+      </div>
+      <div class="bg-label">MN blue bg</div>
+    </div>
+    <div class="col">
+      <div class="swatch on-sky">
+        <svg id="v2-sky" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 100" width="480" height="80">
+          <text x="0" y="74" font-family="'Roboto',Arial,sans-serif" font-weight="900" font-size="88" letter-spacing="-4" fill="#003865">MN</text>
+          <path d="M2,84 Q18,76 34,84 Q50,92 66,84 Q82,76 98,84 Q114,92 130,84 Q146,76 154,84" fill="none" stroke="#CCA43A" stroke-width="4" stroke-linecap="round"/>
+          <rect x="162" y="14" width="2.5" height="70" rx="1.25" fill="#c0d4e8"/>
+          <text x="178" y="42" font-family="'Roboto',Arial,sans-serif" font-weight="900" font-size="26" letter-spacing="0.5" fill="#003865">MINNESOTA</text>
+          <text x="178" y="62" font-family="'Roboto',Arial,sans-serif" font-weight="300" font-size="14" letter-spacing="3.5" fill="#006DB3">OFFICE OF</text>
+          <text x="178" y="80" font-family="'Roboto',Arial,sans-serif" font-weight="700" font-size="18" letter-spacing="2" fill="#CCA43A">TOURISM</text>
+        </svg>
+      </div>
+      <div class="bg-label">sky tint bg</div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════
+     VARIANT 03 — All-type, horizontal lockup · Bold + Refined
+     No icon needed — typography does the storytelling
+ ═══════════════════════════════════════════════════════ -->
+<div class="variant-group">
+  <div class="variant-label">03 — Typography-Only Horizontal · Gold Rule · Clean Authority</div>
+  <div class="variant-note">Pure type. "Minnesota" in bold Roboto at scale, a gold rule doing the heavy visual lifting, then "Office of Tourism" tracked generously below in light weight. Understated, confident, modern government.</div>
+  <div class="row">
+    <div class="col">
+      <div class="swatch on-white">
+        <svg id="v3-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 96" width="448" height="76">
+          <text x="0" y="52" font-family="'Roboto',Arial,sans-serif" font-weight="900" font-size="56" letter-spacing="-0.5" fill="#003865">Minnesota</text>
+          <rect x="0" y="60" width="480" height="5" rx="2.5" fill="#CCA43A"/>
+          <text x="2" y="82" font-family="'Roboto',Arial,sans-serif" font-weight="300" font-size="15" letter-spacing="6" fill="#555">OFFICE OF TOURISM</text>
+        </svg>
+      </div>
+      <div class="bg-label">white</div>
+    </div>
+    <div class="col">
+      <div class="swatch on-blue">
+        <svg id="v3-blue" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 96" width="448" height="76">
+          <text x="0" y="52" font-family="'Roboto',Arial,sans-serif" font-weight="900" font-size="56" letter-spacing="-0.5" fill="#FFFFFF">Minnesota</text>
+          <rect x="0" y="60" width="480" height="5" rx="2.5" fill="#CCA43A"/>
+          <text x="2" y="82" font-family="'Roboto',Arial,sans-serif" font-weight="300" font-size="15" letter-spacing="6" fill="#aac8de">OFFICE OF TOURISM</text>
+        </svg>
+      </div>
+      <div class="bg-label">MN blue bg</div>
+    </div>
+    <div class="col">
+      <div class="swatch on-gold">
+        <svg id="v3-gold" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 96" width="448" height="76">
+          <text x="0" y="52" font-family="'Roboto',Arial,sans-serif" font-weight="900" font-size="56" letter-spacing="-0.5" fill="#003865">Minnesota</text>
+          <rect x="0" y="60" width="480" height="5" rx="2.5" fill="#003865"/>
+          <text x="2" y="82" font-family="'Roboto',Arial,sans-serif" font-weight="300" font-size="15" letter-spacing="6" fill="#002244">OFFICE OF TOURISM</text>
+        </svg>
+      </div>
+      <div class="bg-label">gold bg</div>
+    </div>
+  </div>
+</div>
+
+<!-- BONUS: nav bar -->
+<div class="variant-group">
+  <div class="variant-label">BONUS — Compact Nav Bar Size</div>
+  <div class="variant-note">North Star + "Explore Minnesota" at header height. Gold star survives at small scale, anchors the state brand immediately.</div>
+  <div class="row">
+    <div class="col">
+      <div class="swatch on-white" style="padding:12px 24px;">
+        <svg id="v4-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 40" width="480" height="40">
+          <polygon points="18,3 21,16 34,18 21,21 18,34 15,21 2,18 15,16" fill="#CCA43A"/>
+          <circle cx="18" cy="18" r="3" fill="#003865"/>
+          <text x="44" y="15" font-family="'Roboto',Arial,sans-serif" font-weight="300" font-size="9" letter-spacing="3" fill="#006DB3">EXPLORE</text>
+          <text x="42" y="32" font-family="'Roboto',Arial,sans-serif" font-weight="900" font-size="20" letter-spacing="-0.3" fill="#003865">MINNESOTA</text>
+          <rect x="188" y="6" width="2" height="28" rx="1" fill="#ddd"/>
+          <text x="198" y="26" font-family="'Roboto',Arial,sans-serif" font-weight="300" font-size="11" letter-spacing="2.5" fill="#888">OFFICE OF TOURISM</text>
+        </svg>
+      </div>
+      <div class="bg-label">nav · white</div>
+    </div>
+    <div class="col">
+      <div class="swatch on-blue" style="padding:12px 24px;">
+        <svg id="v4-blue" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 40" width="480" height="40">
+          <polygon points="18,3 21,16 34,18 21,21 18,34 15,21 2,18 15,16" fill="#CCA43A"/>
+          <circle cx="18" cy="18" r="3" fill="#003865"/>
+          <text x="44" y="15" font-family="'Roboto',Arial,sans-serif" font-weight="300" font-size="9" letter-spacing="3" fill="#7ab8e0">EXPLORE</text>
+          <text x="42" y="32" font-family="'Roboto',Arial,sans-serif" font-weight="900" font-size="20" letter-spacing="-0.3" fill="#FFFFFF">MINNESOTA</text>
+          <rect x="188" y="6" width="2" height="28" rx="1" fill="rgba(255,255,255,0.2)"/>
+          <text x="198" y="26" font-family="'Roboto',Arial,sans-serif" font-weight="300" font-size="11" letter-spacing="2.5" fill="#aac8de">OFFICE OF TOURISM</text>
+        </svg>
+      </div>
+      <div class="bg-label">nav · MN blue</div>
+    </div>
+  </div>
+</div>
+
+<div class="download-row">
+  <button class="dl-btn" onclick="dlAll()">⬇ Export All SVGs</button>
+  <button class="dl-btn approve" onclick="approve()">✓ Approve &amp; Add to Static Resources</button>
+  <span style="font-size:11px;color:#aaa;margin-left:8px;">Approved file saves as <code>MinnesotaTourismLogo.svg</code></span>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+function dl(id,name){const el=document.getElementById(id);if(!el)return;const b=new Blob([el.outerHTML],{type:'image/svg+xml'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click();}
+function dlAll(){[['v1-white','mn-tourism-v01-white.svg'],['v1-blue','mn-tourism-v01-blue.svg'],['v1-trans','mn-tourism-v01-transparent.svg'],['v2-white','mn-tourism-v02-white.svg'],['v2-blue','mn-tourism-v02-blue.svg'],['v2-sky','mn-tourism-v02-sky.svg'],['v3-white','mn-tourism-v03-white.svg'],['v3-blue','mn-tourism-v03-blue.svg'],['v3-gold','mn-tourism-v03-gold.svg'],['v4-white','mn-tourism-v04-nav-white.svg'],['v4-blue','mn-tourism-v04-nav-blue.svg']].forEach(([id,n])=>dl(id,n));toast('✓ All SVG variants downloaded');}
+function approve(){dl('v1-white','MinnesotaTourismLogo.svg');toast('✓ MinnesotaTourismLogo.svg saved — upload to Salesforce Static Resources');}
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',3500);}
+</script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "Massachusetts",
+    "abbreviation": "MA"
+  },
+  "state": {
+    "name": "Massachusetts",
+    "abbreviation": "MA"
+  },
+  "color": {
+    "primary": "#14558F",
+    "secondary": "#2D6A46",
+    "accent": "#F6C51B",
+    "background": "#FFFFFF",
+    "surface": "#F0F6FA",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#D0DCE8"
+  },
+  "typography": {
+    "font-heading": "Noto Sans, Helvetica, Arial, sans-serif",
+    "font-body": "Noto Sans, Helvetica, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://github.com/massgov/mayflower",
+    "source": "official-design-system",
+    "notes": "Mayflower Design System (massgov/mayflower). Primary Bay Blue #14558F. Secondary Berkshires Green #2D6A46. Accent Duckling Yellow #F6C51B. Font: Noto Sans (all roles). Tokens in packages/tokens/css/primitives.css."
+  }
+}

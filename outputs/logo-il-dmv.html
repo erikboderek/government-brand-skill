@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Illinois DMV — Logo Variant Specification</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    color-scheme: light;
+    --primary: #00558A;
+    --secondary: #003F78;
+    --accent: #C8102E;
+    --space-1: 8px;
+    --space-2: 16px;
+    --space-3: 24px;
+    --space-4: 32px;
+    --space-6: 48px;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Lato', sans-serif;
+    background: #fafafa;
+    color: #1a1a1a;
+    padding: var(--space-4);
+    max-width: 1040px;
+    margin: 0 auto;
+  }
+  h1 {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #1a1a1a;
+    margin-bottom: var(--space-2);
+  }
+  .header-link {
+    color: #00558A;
+    text-decoration: none;
+    font-weight: 400;
+    text-transform: none;
+    letter-spacing: 0;
+    font-size: 16px;
+  }
+  .header-link:hover { text-decoration: underline; }
+  .pills-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-1);
+    margin-bottom: var(--space-6);
+    margin-top: var(--space-2);
+  }
+  .pill {
+    font-size: 11px;
+    font-weight: 500;
+    padding: 3px 10px;
+    border-radius: 20px;
+    background: #eef2f6;
+    color: #333;
+    border: 1px solid #d0dae4;
+    font-family: 'Lato', sans-serif;
+    text-decoration: none;
+  }
+  a.pill { color: #00558A; }
+  a.pill:hover { background: #dde8f0; }
+  .variant-section {
+    background: #fff;
+    border-radius: 8px;
+    border: 1px solid #e4e9ee;
+    padding: var(--space-4);
+    margin-bottom: var(--space-4);
+  }
+  .variant-section h2 {
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    color: #1a1a1a;
+    margin-bottom: 4px;
+  }
+  .variant-note {
+    font-size: 11px;
+    color: #888;
+    margin-bottom: var(--space-3);
+    font-weight: 400;
+  }
+  .swatches-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    align-items: flex-start;
+  }
+  .swatch {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-1);
+  }
+  .swatch-label {
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #999;
+  }
+  .swatch-canvas {
+    border-radius: 6px;
+    padding: var(--space-2) var(--space-3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(0,0,0,0.08);
+  }
+  .swatch-canvas.bg-white   { background: #ffffff; }
+  .swatch-canvas.bg-navy    { background: #00558A; border-color: rgba(255,255,255,0.15); }
+  .swatch-canvas.bg-dark    { background: #003F78; border-color: rgba(255,255,255,0.15); }
+  .swatch-canvas.bg-transparent { background: repeating-conic-gradient(#e0e0e0 0% 25%, #f5f5f5 0% 50%) 0 0/16px 16px; }
+  .swatch-canvas svg { display: block; max-width: 100%; }
+  .btn-download {
+    font-family: 'Lato', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    color: #00558A;
+    background: none;
+    border: 1px solid #00558A;
+    border-radius: 4px;
+    padding: 3px 10px;
+    cursor: pointer;
+    letter-spacing: 0.02em;
+    transition: background 0.15s, color 0.15s;
+  }
+  .btn-download:hover { background: #00558A; color: #fff; }
+  .btn-download.downloaded { color: #2d8a4e; border-color: #2d8a4e; }
+  .section-rule {
+    border: none;
+    border-top: 1px solid #e4e9ee;
+    margin: var(--space-4) 0;
+  }
+  .v06-sub-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-4);
+    align-items: flex-start;
+  }
+  .v06-sub-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+  .v06-sub-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: #555;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .export-section {
+    margin-top: var(--space-6);
+    padding: var(--space-4);
+    background: #fff;
+    border: 1px solid #e4e9ee;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    align-items: flex-start;
+  }
+  .btn-export-all {
+    font-family: 'Lato', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: #fff;
+    background: #00558A;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 20px;
+    cursor: pointer;
+    letter-spacing: 0.03em;
+    transition: background 0.15s;
+  }
+  .btn-export-all:hover { background: #003F78; }
+  .export-note {
+    font-size: 11px;
+    color: #888;
+  }
+</style>
+</head>
+<body>
+
+<h1>Lockup study &middot; 6 variants &middot; <a class="header-link" href="https://illinois.gov" target="_blank" rel="noopener">Illinois Digital Framework &#x2197;</a></h1>
+
+<div class="pills-row">
+  <span class="pill">#00558A primary</span>
+  <span class="pill">#003F78 secondary</span>
+  <span class="pill">#C8102E accent</span>
+  <a class="pill" href="https://fonts.google.com/specimen/Lato" target="_blank" rel="noopener">Lato &#x2197;</a>
+</div>
+
+<!-- V01 Two-column wordmark SVG block begins here -->
+<div class="variant-section">
+  <h2>V01 &#8212; Two-column wordmark</h2>
+  <p class="variant-note">Full-width lockup split by a red rule; ILLINOIS anchors left, department name stacks right. Primary use: official documents, web headers.</p>
+  <div class="swatches-row">
+
+    <div class="swatch">
+      <span class="swatch-label">White</span>
+      <div class="swatch-canvas bg-white">
+        <svg id="svg-V01-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 80" width="620" height="80">
+          <text x="0" y="62" font-family="Lato, sans-serif" font-size="60" font-weight="700" fill="#00558A">ILLINOIS</text>
+          <line x1="356" y1="8" x2="356" y2="72" stroke="#C8102E" stroke-width="3"/>
+          <text x="370" y="38" font-family="Lato, sans-serif" font-size="17" font-weight="300" fill="#00558A">DEPARTMENT OF</text>
+          <text x="370" y="66" font-family="Lato, sans-serif" font-size="24" font-weight="700" fill="#C8102E">MOTOR VEHICLES</text>
+          <rect x="370" y="72" width="180" height="3" fill="#003F78"/>
+        </svg>
+      </div>
+      <button class="btn-download" onclick="download(this,'svg-V01-white','IlDMV-V01-white.svg')">Download</button>
+    </div>
+
+    <div class="swatch">
+      <span class="swatch-label">Navy</span>
+      <div class="swatch-canvas bg-navy">
+        <svg id="svg-V01-navy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 80" width="620" height="80">
+          <text x="0" y="62" font-family="Lato, sans-serif" font-size="60" font-weight="700" fill="#FFFFFF">ILLINOIS</text>
+          <line x1="356" y1="8" x2="356" y2="72" stroke="#C8102E" stroke-width="3"/>
+          <text x="370" y="38" font-family="Lato, sans-serif" font-size="17" font-weight="300" fill="#FFFFFF">DEPARTMENT OF</text>
+          <text x="370" y="66" font-family="Lato, sans-serif" font-size="24" font-weight="700" fill="#C8102E">MOTOR VEHICLES</text>
+          <rect x="370" y="72" width="180" height="3" fill="#FFFFFF"/>
+        </svg>
+      </div>
+      <button class="btn-download" onclick="download(this,'svg-V01-navy','IlDMV-V01-navy.svg')">Download</button>
+    </div>
+
+    <div class="swatch">
+      <span class="swatch-label">Transparent</span>
+      <div class="swatch-canvas bg-transparent">
+        <svg id="svg-V01-transparent" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 80" width="620" height="80">
+          <text x="0" y="62" font-family="Lato, sans-serif" font-size="60" font-weight="700" fill="#00558A">ILLINOIS</text>
+          <line x1="356" y1="8" x2="356" y2="72" stroke="#C8102E" stroke-width="3"/>
+          <text x="370" y="38" font-family="Lato, sans-serif" font-size="17" font-weight="300" fill="#00558A">DEPARTMENT OF</text>
+          <text x="370" y="66" font-family="Lato, sans-serif" font-size="24" font-weight="700" fill="#C8102E">MOTOR VEHICLES</text>
+          <rect x="370" y="72" width="180" height="3" fill="#003F78"/>
+        </svg>
+      </div>
+      <button class="btn-download" onclick="download(this,'svg-V01-transparent','IlDMV-V01-transparent.svg')">Download</button>
+    </div>
+
+  </div>
+</div>
+
+<hr class="section-rule">
+
+<div class="variant-section">
+  <h2>V02 &#8212; Icon + wordmark</h2>
+  <p class="variant-note">Road chevron icon and IL badge left; ILLINOIS + MOTOR VEHICLES text block right. Use where a pictorial element adds recognition.</p>
+  <div class="swatches-row">
+
+    <div class="swatch">
+      <span class="swatch-label">White</span>
+      <div class="swatch-canvas bg-white">
+        <svg id="svg-V02-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 80" width="520" height="80">
+          <rect x="0" y="8" width="64" height="64" rx="6" fill="#003F78"/>
+          <text x="32" y="53" font-family="Lato, sans-serif" font-size="32" font-weight="900" fill="#FFFFFF" text-anchor="middle">IL</text>
+          <polyline points="72,28 88,40 72,52" fill="none" stroke="#C8102E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          <polyline points="86,28 102,40 86,52" fill="none" stroke="#C8102E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="116" y="36" font-family="Lato, sans-serif" font-size="34" font-weight="700" fill="#00558A">ILLINOIS</text>
+          <text x="118" y="62" font-family="Lato, sans-serif" font-size="18" font-weight="400" fill="#003F78">MOTOR VEHICLES</text>
+        </svg>
+      </div>
+      <button class="btn-download" onclick="download(this,'svg-V02-white','IlDMV-V02-white.svg')">Download</button>
+    </div>
+
+    <div class="swatch">
+      <span class="swatch-label">Navy</span>
+      <div class="swatch-canvas bg-navy">
+        <svg id="svg-V02-navy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 80" width="520" height="80">
+          <rect x="0" y="8" width="64" height="64" rx="6" fill="#C8102E"/>
+          <text x="32" y="53" font-family="Lato, sans-serif" font-size="32" font-weight="900" fill="#FFFFFF" text-anchor="middle">IL</text>
+          <polyline points="72,28 88,40 72,52" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          <polyline points="86,28 102,40 86,52" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="116" y="36" font-family="Lato, sans-serif" font-size="34" font-weight="700" fill="#FFFFFF">ILLINOIS</text>
+          <text x="118" y="62" font-family="Lato, sans-serif" font-size="18" font-weight="400" fill="#FFFFFF">MOTOR VEHICLES</text>
+        </svg>
+      </div>
+      <button class="btn-download" onclick="download(this,'svg-V02-navy','IlDMV-V02-navy.svg')">Download</button>
+    </div>
+
+  </div>
+</div>
+
+<hr class="section-rule">
+
+<div class="variant-section">
+  <h2>V03 &#8212; Stacked all-caps</h2>
+  <p class="variant-note">Centered stacked treatment with weight-900 ILLINOIS, bold red rule, and spaced-out department name. Best for formal print and signage.</p>
+  <div class="swatches-row">
+
+    <div class="swatch">
+      <span class="swatch-label">White</span>
+      <div class="swatch-canvas bg-white">
+        <svg id="svg-V03-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 100" width="480" height="100">
+          <text x="240" y="58" font-family="Lato, sans-serif" font-size="64" font-weight="900" fill="#00558A" text-anchor="middle">ILLINOIS</text>
+          <rect x="0" y="64" width="480" height="4" fill="#C8102E"/>
+          <text x="240" y="90" font-family="Lato, sans-serif" font-size="16" font-weight="300" letter-spacing="0.2em" fill="#003F78" text-anchor="middle">DEPARTMENT OF MOTOR VEHICLES</text>
+        </svg>
+      </div>
+      <button class="btn-download" onclick="download(this,'svg-V03-white','IlDMV-V03-white.svg')">Download</button>
+    </div>
+
+    <div class="swatch">
+      <span class="swatch-label">Navy</span>
+      <div class="swatch-canvas bg-navy">
+        <svg id="svg-V03-navy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 100" width="480" height="100">
+          <text x="240" y="58" font-family="Lato, sans-serif" font-size="64" font-weight="900" fill="#FFFFFF" text-anchor="middle">ILLINOIS</text>
+          <rect x="0" y="64" width="480" height="4" fill="#C8102E"/>
+          <text x="240" y="90" font-family="Lato, sans-serif" font-size="16" font-weight="300" letter-spacing="0.2em" fill="#FFFFFF" text-anchor="middle">DEPARTMENT OF MOTOR VEHICLES</text>
+        </svg>
+      </div>
+      <button class="btn-download" onclick="download(this,'svg-V03-navy','IlDMV-V03-navy.svg')">Download</button>
+    </div>
+
+    <div class="swatch">
+      <span class="swatch-label">Transparent</span>
+      <div class="swatch-canvas bg-transparent">
+        <svg id="svg-V03-transparent" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 100" width="480" height="100">
+          <text x="240" y="58" font-family="Lato, sans-serif" font-size="64" font-weight="900" fill="#00558A" text-anchor="middle">ILLINOIS</text>
+          <rect x="0" y="64" width="480" height="4" fill="#C8102E"/>
+          <text x="240" y="90" font-family="Lato, sans-serif" font-size="16" font-weight="300" letter-spacing="0.2em" fill="#003F78" text-anchor="middle">DEPARTMENT OF MOTOR VEHICLES</text>
+        </svg>
+      </div>
+      <button class="btn-download" onclick="download(this,'svg-V03-transparent','IlDMV-V03-transparent.svg')">Download</button>
+    </div>
+
+  </div>
+</div>
+
+<hr class="section-rule">
+
+<!-- V04 Compact nav lockup SVG block begins here -->
+<div class="variant-section">
+  <h2>V04 &#8212; Compact nav lockup</h2>
+  <p class="variant-note">40px-height version of V01 for sticky navigation bars and mobile headers. Proportions mirror the full lockup at reduced scale.</p>
+  <div class="swatches-row">
+
+    <div class="swatch">
+      <span class="swatch-label">White</span>
+      <div class="swatch-canvas bg-white">
+        <svg id="svg-V04-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 40" width="620" height="40">
+          <text x="0" y="32" font-family="Lato, sans-serif" font-size="32" font-weight="700" fill="#00558A">ILLINOIS</text>
+          <line x1="190" y1="4" x2="190" y2="36" stroke="#C8102E" stroke-width="2"/>
+          <text x="202" y="18" font-family="Lato, sans-serif" font-size="10" font-weight="300" fill="#00558A">DEPARTMENT OF</text>
+          <text x="202" y="34" font-family="Lato, sans-serif" font-size="14" font-weight="700" fill="#C8102E">MOTOR VEHICLES</text>
+        </svg>
+      </div>
+      <button class="btn-download" onclick="download(this,'svg-V04-white','IlDMV-V04-white.svg')">Download</button>
+    </div>
+
+    <div class="swatch">
+      <span class="swatch-label">Navy</span>
+      <div class="swatch-canvas bg-navy">
+        <svg id="svg-V04-navy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 40" width="620" height="40">
+          <text x="0" y="32" font-family="Lato, sans-serif" font-size="32" font-weight="700" fill="#FFFFFF">ILLINOIS</text>
+          <line x1="190" y1="4" x2="190" y2="36" stroke="#C8102E" stroke-width="2"/>
+          <text x="202" y="18" font-family="Lato, sans-serif" font-size="10" font-weight="300" fill="#FFFFFF">DEPARTMENT OF</text>
+          <text x="202" y="34" font-family="Lato, sans-serif" font-size="14" font-weight="700" fill="#C8102E">MOTOR VEHICLES</text>
+        </svg>
+      </div>
+      <button class="btn-download" onclick="download(this,'svg-V04-navy','IlDMV-V04-navy.svg')">Download</button>
+    </div>
+
+  </div>
+</div>
+
+<hr class="section-rule">
+
+<div class="variant-section">
+  <h2>V05 &#8212; Department-only lockup</h2>
+  <p class="variant-note">Left-rule with mixed-weight department name. Use when "Illinois" is implied by context and department identity leads.</p>
+  <div class="swatches-row">
+
+    <div class="swatch">
+      <span class="swatch-label">White</span>
+      <div class="swatch-canvas bg-white">
+        <svg id="svg-V05-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 90" width="400" height="90">
+          <rect x="0" y="0" width="5" height="90" fill="#00558A"/>
+          <text x="20" y="40" font-family="Lato, sans-serif" font-size="32" font-weight="700" fill="#00558A">Motor Vehicles</text>
+          <text x="20" y="62" font-family="Lato, sans-serif" font-size="14" font-weight="300" letter-spacing="0.15em" fill="#003F78">DEPARTMENT</text>
+          <rect x="20" y="70" width="120" height="2" fill="#C8102E"/>
+          <rect x="20" y="75" width="80" height="2" fill="#003F78"/>
+        </svg>
+      </div>
+      <button class="btn-download" onclick="download(this,'svg-V05-white','IlDMV-V05-white.svg')">Download</button>
+    </div>
+
+    <div class="swatch">
+      <span class="swatch-label">Navy</span>
+      <div class="swatch-canvas bg-navy">
+        <svg id="svg-V05-navy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 90" width="400" height="90">
+          <rect x="0" y="0" width="5" height="90" fill="#C8102E"/>
+          <text x="20" y="40" font-family="Lato, sans-serif" font-size="32" font-weight="700" fill="#FFFFFF">Motor Vehicles</text>
+          <text x="20" y="62" font-family="Lato, sans-serif" font-size="14" font-weight="300" letter-spacing="0.15em" fill="#FFFFFF">DEPARTMENT</text>
+          <rect x="20" y="70" width="120" height="2" fill="#C8102E"/>
+          <rect x="20" y="75" width="80" height="2" fill="#FFFFFF"/>
+        </svg>
+      </div>
+      <button class="btn-download" onclick="download(this,'svg-V05-navy','IlDMV-V05-navy.svg')">Download</button>
+    </div>
+
+    <div class="swatch">
+      <span class="swatch-label">Transparent</span>
+      <div class="swatch-canvas bg-transparent">
+        <svg id="svg-V05-transparent" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 90" width="400" height="90">
+          <rect x="0" y="0" width="5" height="90" fill="#00558A"/>
+          <text x="20" y="40" font-family="Lato, sans-serif" font-size="32" font-weight="700" fill="#00558A">Motor Vehicles</text>
+          <text x="20" y="62" font-family="Lato, sans-serif" font-size="14" font-weight="300" letter-spacing="0.15em" fill="#003F78">DEPARTMENT</text>
+          <rect x="20" y="70" width="120" height="2" fill="#C8102E"/>
+          <rect x="20" y="75" width="80" height="2" fill="#003F78"/>
+        </svg>
+      </div>
+      <button class="btn-download" onclick="download(this,'svg-V05-transparent','IlDMV-V05-transparent.svg')">Download</button>
+    </div>
+
+  </div>
+</div>
+
+<hr class="section-rule">
+
+<div class="variant-section">
+  <h2>V06 &#8212; Monogram sub-variants</h2>
+  <p class="variant-note">Three compact IL-monogram treatments: oversized initials, badge-block, and circle seal. Use for favicons, app icons, and embossed contexts.</p>
+
+  <div class="v06-sub-row">
+
+    <div class="v06-sub-group">
+      <span class="v06-sub-label">V06a &#8212; Oversized initials</span>
+      <div class="swatches-row">
+        <div class="swatch">
+          <span class="swatch-label">White</span>
+          <div class="swatch-canvas bg-white">
+            <svg id="svg-V06a-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" width="300" height="100">
+              <text x="0" y="80" font-family="Lato, sans-serif" font-size="72" font-weight="900" fill="#00558A">IL</text>
+              <text x="0" y="98" font-family="Lato, sans-serif" font-size="14" font-weight="500" letter-spacing="0.12em" fill="#C8102E">MOTOR VEHICLES</text>
+            </svg>
+          </div>
+          <button class="btn-download" onclick="download(this,'svg-V06a-white','IlDMV-V06a-white.svg')">Download</button>
+        </div>
+        <div class="swatch">
+          <span class="swatch-label">#00558A</span>
+          <div class="swatch-canvas bg-navy">
+            <svg id="svg-V06a-navy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" width="300" height="100">
+              <text x="0" y="80" font-family="Lato, sans-serif" font-size="72" font-weight="900" fill="#FFFFFF">IL</text>
+              <text x="0" y="98" font-family="Lato, sans-serif" font-size="14" font-weight="500" letter-spacing="0.12em" fill="#C8102E">MOTOR VEHICLES</text>
+            </svg>
+          </div>
+          <button class="btn-download" onclick="download(this,'svg-V06a-navy','IlDMV-V06a-navy.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="v06-sub-group">
+      <span class="v06-sub-label">V06b &#8212; Badge block</span>
+      <div class="swatches-row">
+        <div class="swatch">
+          <span class="swatch-label">White</span>
+          <div class="swatch-canvas bg-white">
+            <svg id="svg-V06b-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 64" width="320" height="64">
+              <rect x="0" y="0" width="100" height="64" rx="6" fill="#00558A"/>
+              <text x="50" y="47" font-family="Lato, sans-serif" font-size="42" font-weight="900" fill="#C8102E" text-anchor="middle">IL</text>
+              <text x="115" y="35" font-family="Lato, sans-serif" font-size="14" font-weight="600" fill="#003F78">MOTOR VEHICLES</text>
+            </svg>
+          </div>
+          <button class="btn-download" onclick="download(this,'svg-V06b-white','IlDMV-V06b-white.svg')">Download</button>
+        </div>
+        <div class="swatch">
+          <span class="swatch-label">#00558A</span>
+          <div class="swatch-canvas bg-navy">
+            <svg id="svg-V06b-navy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 64" width="320" height="64">
+              <rect x="0" y="0" width="100" height="64" rx="6" fill="#003F78"/>
+              <text x="50" y="47" font-family="Lato, sans-serif" font-size="42" font-weight="900" fill="#C8102E" text-anchor="middle">IL</text>
+              <text x="115" y="35" font-family="Lato, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">MOTOR VEHICLES</text>
+            </svg>
+          </div>
+          <button class="btn-download" onclick="download(this,'svg-V06b-navy','IlDMV-V06b-navy.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="v06-sub-group">
+      <span class="v06-sub-label">V06c &#8212; Circle seal</span>
+      <div class="swatches-row">
+        <div class="swatch">
+          <span class="swatch-label">White</span>
+          <div class="swatch-canvas bg-white">
+            <svg id="svg-V06c-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+              <circle cx="60" cy="55" r="44" fill="none" stroke="#00558A" stroke-width="3"/>
+              <text x="60" y="66" font-family="Lato, sans-serif" font-size="26" font-weight="900" fill="#00558A" text-anchor="middle">IL</text>
+              <circle cx="60" cy="99" r="5" fill="#C8102E"/>
+            </svg>
+          </div>
+          <button class="btn-download" onclick="download(this,'svg-V06c-white','IlDMV-V06c-white.svg')">Download</button>
+        </div>
+        <div class="swatch">
+          <span class="swatch-label">#00558A</span>
+          <div class="swatch-canvas bg-navy">
+            <svg id="svg-V06c-navy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+              <circle cx="60" cy="55" r="44" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+              <text x="60" y="66" font-family="Lato, sans-serif" font-size="26" font-weight="900" fill="#FFFFFF" text-anchor="middle">IL</text>
+              <circle cx="60" cy="99" r="5" fill="#C8102E"/>
+            </svg>
+          </div>
+          <button class="btn-download" onclick="download(this,'svg-V06c-navy','IlDMV-V06c-navy.svg')">Download</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="export-section">
+  <button class="btn-export-all" onclick="dlAll()">Export all SVGs</button>
+  <p class="export-note">Files named IlDMV-[variant]-[background].svg</p>
+</div>
+
+<script>
+  function dl(svgEl, filename) {
+    var serializer = new XMLSerializer();
+    var source = serializer.serializeToString(svgEl);
+    if (!source.match(/^<svg[^>]+xmlns="http:\/\/www\.w3\.org\/2000\/svg"/)) {
+      source = source.replace(/^<svg/, '<svg xmlns="http://www.w3.org/2000/svg"');
+    }
+    source = '<?xml version="1.0" standalone="no"?>\r\n' + source;
+    var url = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(source);
+    var link = document.createElement('a');
+    link.setAttribute('href', url);
+    link.setAttribute('download', filename);
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+  }
+
+  function download(btn, svgId, filename) {
+    var svgEl = document.getElementById(svgId);
+    if (!svgEl) return;
+    dl(svgEl, filename);
+    btn.textContent = 'Downloaded ✓';
+    btn.classList.add('downloaded');
+  }
+
+  function dlAll() {
+    var pairs = [
+      ['svg-V01-white',        'IlDMV-V01-white.svg'],
+      ['svg-V01-navy',         'IlDMV-V01-navy.svg'],
+      ['svg-V01-transparent',  'IlDMV-V01-transparent.svg'],
+      ['svg-V02-white',        'IlDMV-V02-white.svg'],
+      ['svg-V02-navy',         'IlDMV-V02-navy.svg'],
+      ['svg-V03-white',        'IlDMV-V03-white.svg'],
+      ['svg-V03-navy',         'IlDMV-V03-navy.svg'],
+      ['svg-V03-transparent',  'IlDMV-V03-transparent.svg'],
+      ['svg-V04-white',        'IlDMV-V04-white.svg'],
+      ['svg-V04-navy',         'IlDMV-V04-navy.svg'],
+      ['svg-V05-white',        'IlDMV-V05-white.svg'],
+      ['svg-V05-navy',         'IlDMV-V05-navy.svg'],
+      ['svg-V05-transparent',  'IlDMV-V05-transparent.svg'],
+      ['svg-V06a-white',       'IlDMV-V06a-white.svg'],
+      ['svg-V06a-navy',        'IlDMV-V06a-navy.svg'],
+      ['svg-V06b-white',       'IlDMV-V06b-white.svg'],
+      ['svg-V06b-navy',        'IlDMV-V06b-navy.svg'],
+      ['svg-V06c-white',       'IlDMV-V06c-white.svg'],
+      ['svg-V06c-navy',        'IlDMV-V06c-navy.svg']
+    ];
+    var delay = 0;
+    pairs.forEach(function(pair) {
+      setTimeout(function() {
+        var svgEl = document.getElementById(pair[0]);
+        if (svgEl) dl(svgEl, pair[1]);
+      }, delay);
+      delay += 120;
+    });
+  }
+</script>
+</body>
+</html>

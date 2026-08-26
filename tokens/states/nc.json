@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "North Carolina",
+    "abbreviation": "NC"
+  },
+  "state": {
+    "name": "North Carolina",
+    "abbreviation": "NC"
+  },
+  "color": {
+    "primary": "#003366",
+    "secondary": "#4B9CD3",
+    "accent": "#CC0000",
+    "background": "#FFFFFF",
+    "surface": "#EEF4FA",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#CCCCCC"
+  },
+  "typography": {
+    "font-heading": "Open Sans, Arial, sans-serif",
+    "font-body": "Open Sans, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://www.nc.gov",
+    "source": "gov-website",
+    "notes": "North Carolina NCDIT Digital Commons (Drupal-based, since 2016). Navy #003366 primary, Carolina blue #4B9CD3 secondary. NC.gov is USWDS-influenced. Open Sans across NC digital properties."
+  }
+}

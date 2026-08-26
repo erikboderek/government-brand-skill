@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "Delaware",
+    "abbreviation": "DE"
+  },
+  "state": {
+    "name": "Delaware",
+    "abbreviation": "DE"
+  },
+  "color": {
+    "primary": "#0072CE",
+    "secondary": "#003087",
+    "accent": "#FFB81C",
+    "background": "#FFFFFF",
+    "surface": "#F5F8FB",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#CCCCCC"
+  },
+  "typography": {
+    "font-heading": "Public Sans, Arial, sans-serif",
+    "font-body": "Public Sans, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://lighthouse.delaware.gov",
+    "source": "official-design-system",
+    "notes": "Delaware Lighthouse Design System (launched Jan 2025). USWDS-derived, uses Public Sans. Primary blue #0072CE from DOIT brand. Accent gold from Delaware state seal. Storybook at lighthouse.delaware.gov."
+  }
+}

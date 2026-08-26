@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "Mississippi",
+    "abbreviation": "MS"
+  },
+  "state": {
+    "name": "Mississippi",
+    "abbreviation": "MS"
+  },
+  "color": {
+    "primary": "#003087",
+    "secondary": "#C8102E",
+    "accent": "#FFFFFF",
+    "background": "#FFFFFF",
+    "surface": "#F5F5F5",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#CCCCCC"
+  },
+  "typography": {
+    "font-heading": "Open Sans, Arial, sans-serif",
+    "font-body": "Open Sans, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://www.ms.gov",
+    "source": "inferred",
+    "notes": "Mississippi.gov navy blue and red from state flag. No public design system. Open Sans observed on MS state digital properties."
+  }
+}

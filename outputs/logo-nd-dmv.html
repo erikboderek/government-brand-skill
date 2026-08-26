@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>North Dakota DMV — Logo Variants</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    color-scheme: light;
+    --primary: #003087;
+    --secondary: #003F78;
+    --accent: #F0C040;
+    --border: #CCCCCC;
+    --surface: #F0F4F8;
+    --text-primary: #1A1A1A;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Open Sans', sans-serif;
+    background: #fafafa;
+    color: var(--text-primary);
+    line-height: 1.5;
+  }
+
+  .page-wrap {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 48px 24px 64px;
+  }
+
+  /* Header */
+  .page-header {
+    margin-bottom: 40px;
+    border-bottom: 3px solid var(--accent);
+    padding-bottom: 20px;
+  }
+
+  .page-header .lockup-study {
+    font-size: 13px;
+    color: #888;
+    font-weight: 500;
+    margin-bottom: 6px;
+    letter-spacing: 0.04em;
+  }
+
+  .page-header h1 {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 12px;
+  }
+
+  .header-meta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .brand-link {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 13px;
+  }
+  .brand-link:hover { text-decoration: underline; }
+
+  .token-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 3px 11px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-primary);
+  }
+
+  .token-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+  }
+
+  /* Section label */
+  .section-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #888;
+    margin-bottom: 16px;
+    margin-top: 8px;
+  }
+
+  /* Variant block */
+  .variant-block {
+    margin-bottom: 0;
+  }
+
+  .variant-header {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  .variant-id {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--primary);
+    background: rgba(0,48,135,0.08);
+    padding: 2px 9px;
+    border-radius: 4px;
+    letter-spacing: 0.06em;
+  }
+
+  .variant-desc {
+    font-size: 13px;
+    color: #666;
+    font-weight: 400;
+  }
+
+  /* Swatch row */
+  .swatch-row {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 0;
+  }
+
+  .swatch-item {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+
+  .swatch-box {
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 32px;
+    min-width: 200px;
+    min-height: 100px;
+  }
+
+  .swatch-box.on-white { background: #ffffff; }
+  .swatch-box.on-navy { background: #003087; border-color: #003087; }
+  .swatch-box.on-transparent {
+    background: repeating-conic-gradient(#e8e8e8 0% 25%, #fff 0% 50%) 0 0 / 16px 16px;
+    border: 1px dashed #ccc;
+  }
+
+  .dl-btn {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 14px;
+    background: transparent;
+    color: var(--primary);
+    border: 1.5px solid var(--primary);
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.15s;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .dl-btn:hover { background: rgba(0,48,135,0.08); }
+  .dl-btn.downloaded {
+    background: #e8f0fc;
+    color: var(--primary);
+    border-color: var(--primary);
+    cursor: default;
+  }
+
+  .swatch-label {
+    font-size: 11px;
+    font-weight: 600;
+    color: #777;
+    letter-spacing: 0.05em;
+    text-align: center;
+    width: 100%;
+  }
+
+  /* Rules */
+  hr.section-rule {
+    border: none;
+    border-top: 1px solid #e0e0e0;
+    margin: 40px 0;
+  }
+
+  /* Export all */
+  .export-bar {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px 24px;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+  }
+
+  .export-bar .export-note {
+    font-size: 13px;
+    color: #666;
+    flex: 1;
+  }
+
+  .export-all-btn {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 9px 22px;
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+
+  .export-all-btn:hover { background: var(--secondary); }
+</style>
+</head>
+<body>
+<div class="page-wrap">
+
+  <!-- Header -->
+  <div class="page-header">
+    <div class="lockup-study">Lockup study · 6 variants</div>
+    <h1>North Dakota Department of Motor Vehicles — Logo Variants</h1>
+    <div class="header-meta">
+      <a href="https://nd.gov" target="_blank" rel="noopener" class="brand-link">North Dakota Brand Standards ↗</a>
+      <span class="token-pill"><span class="token-dot" style="background:#003087;"></span>#003087 primary</span>
+      <span class="token-pill"><span class="token-dot" style="background:#003F78;"></span>#003F78 secondary</span>
+      <span class="token-pill"><span class="token-dot" style="background:#F0C040; border:1px solid #ddd;"></span>#F0C040 accent</span>
+      <span class="token-pill">
+        <a href="https://fonts.google.com/specimen/Open+Sans" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">Open Sans ↗</a>
+      </span>
+    </div>
+  </div>
+
+  <!-- V01 -->
+  <div class="variant-block" id="v01">
+    <div class="variant-header">
+      <span class="variant-id">V01</span>
+      <span class="variant-desc">Horizontal lockup — state name | gold rule | dept text + gold accent line</span>
+    </div>
+    <div class="swatch-row">
+      <!-- White bg -->
+      <div class="swatch-item">
+        <!--
+          V01 layout math:
+          "NORTH DAKOTA" = 12 chars × ~37px/char at 55px ≈ 444px
+          LEFT_COL_WIDTH = 444
+          RULE_X = 456 (444 + 12 gap)
+          RIGHT_COL_X = 470 (456 + 14)
+          viewBox width = 690
+        -->
+        <div class="swatch-box on-white">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 80" width="345" height="40" role="img" aria-label="North Dakota DMV logo on white">
+            <text x="0" y="52" font-family="'Open Sans', sans-serif" font-weight="700" font-size="55" fill="#003087" letter-spacing="1">NORTH DAKOTA</text>
+            <rect x="456" y="4" width="4" height="72" fill="#F0C040"/>
+            <text x="470" y="29" font-family="'Open Sans', sans-serif" font-weight="300" font-size="17" fill="#003087" letter-spacing="0.5">DEPARTMENT OF</text>
+            <text x="470" y="56" font-family="'Open Sans', sans-serif" font-weight="700" font-size="24" fill="#003087">MOTOR VEHICLES</text>
+            <rect x="470" y="63" width="208" height="3" fill="#F0C040"/>
+          </svg>
+        </div>
+        <div class="swatch-label">White</div>
+        <button class="dl-btn" onclick="dl('v01','white',this)">&#8659; Download</button>
+      </div>
+      <!-- Navy bg -->
+      <div class="swatch-item">
+        <div class="swatch-box on-navy">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 80" width="345" height="40" role="img" aria-label="North Dakota DMV logo on navy">
+            <text x="0" y="52" font-family="'Open Sans', sans-serif" font-weight="700" font-size="55" fill="#FFFFFF" letter-spacing="1">NORTH DAKOTA</text>
+            <rect x="456" y="4" width="4" height="72" fill="#F0C040"/>
+            <text x="470" y="29" font-family="'Open Sans', sans-serif" font-weight="300" font-size="17" fill="#FFFFFF" letter-spacing="0.5">DEPARTMENT OF</text>
+            <text x="470" y="56" font-family="'Open Sans', sans-serif" font-weight="700" font-size="24" fill="#FFFFFF">MOTOR VEHICLES</text>
+            <rect x="470" y="63" width="208" height="3" fill="#F0C040"/>
+          </svg>
+        </div>
+        <div class="swatch-label">Navy</div>
+        <button class="dl-btn" onclick="dl('v01','navy',this)">&#8659; Download</button>
+      </div>
+      <!-- Transparent bg -->
+      <div class="swatch-item">
+        <div class="swatch-box on-transparent">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 80" width="345" height="40" role="img" aria-label="North Dakota DMV logo transparent">
+            <text x="0" y="52" font-family="'Open Sans', sans-serif" font-weight="700" font-size="55" fill="#003087" letter-spacing="1">NORTH DAKOTA</text>
+            <rect x="456" y="4" width="4" height="72" fill="#F0C040"/>
+            <text x="470" y="29" font-family="'Open Sans', sans-serif" font-weight="300" font-size="17" fill="#003087" letter-spacing="0.5">DEPARTMENT OF</text>
+            <text x="470" y="56" font-family="'Open Sans', sans-serif" font-weight="700" font-size="24" fill="#003087">MOTOR VEHICLES</text>
+            <rect x="470" y="63" width="208" height="3" fill="#F0C040"/>
+          </svg>
+        </div>
+        <div class="swatch-label">Transparent</div>
+        <button class="dl-btn" onclick="dl('v01','transparent',this)">&#8659; Download</button>
+      </div>
+    </div>
+  </div>
+
+  <hr class="section-rule">
+
+  <!-- V02 -->
+  <div class="variant-block" id="v02">
+    <div class="variant-header">
+      <span class="variant-id">V02</span>
+      <span class="variant-desc">Bison icon badge + wordmark right</span>
+    </div>
+    <div class="swatch-row">
+      <!-- White -->
+      <div class="swatch-item">
+        <div class="swatch-box on-white">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 80" width="320" height="53" role="img" aria-label="North Dakota DMV badge logo on white">
+            <!-- Navy square badge -->
+            <rect x="0" y="0" width="80" height="80" rx="6" fill="#003087"/>
+            <!-- Bison/buffalo head silhouette (simplified geometric polygon) -->
+            <g transform="translate(8,6)">
+              <!-- Bison head geometric shape -->
+              <polygon points="32,8 44,8 50,15 50,22 44,20 40,28 36,28 32,20 26,22 26,15" fill="#F0C040"/>
+              <!-- Neck/body mass -->
+              <polygon points="28,28 44,28 48,42 40,50 32,50 24,42" fill="#F0C040"/>
+              <!-- Hump -->
+              <ellipse cx="36" cy="30" rx="12" ry="6" fill="#F0C040"/>
+              <!-- Horn left -->
+              <polygon points="26,14 22,8 28,10" fill="#F0C040"/>
+              <!-- Horn right -->
+              <polygon points="46,14 50,8 44,10" fill="#F0C040"/>
+              <!-- Eye left -->
+              <circle cx="30" cy="18" r="2" fill="#003087"/>
+              <!-- Eye right -->
+              <circle cx="42" cy="18" r="2" fill="#003087"/>
+              <!-- Snout -->
+              <ellipse cx="36" cy="26" rx="5" ry="3" fill="#003087" opacity="0.4"/>
+            </g>
+            <!-- "ND" text in badge -->
+            <text x="40" y="72" font-family="'Open Sans', sans-serif" font-weight="700" font-size="13" fill="#F0C040" text-anchor="middle" letter-spacing="1">ND</text>
+            <!-- Wordmark -->
+            <text x="96" y="30" font-family="'Open Sans', sans-serif" font-weight="700" font-size="22" fill="#003087">NORTH DAKOTA</text>
+            <text x="96" y="52" font-family="'Open Sans', sans-serif" font-weight="300" font-size="14" fill="#003087" letter-spacing="1">DEPARTMENT OF</text>
+            <text x="96" y="70" font-family="'Open Sans', sans-serif" font-weight="700" font-size="16" fill="#003087">MOTOR VEHICLES</text>
+          </svg>
+        </div>
+        <div class="swatch-label">White</div>
+        <button class="dl-btn" onclick="dl('v02','white',this)">&#8659; Download</button>
+      </div>
+      <!-- Navy -->
+      <div class="swatch-item">
+        <div class="swatch-box on-navy">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 80" width="320" height="53" role="img" aria-label="North Dakota DMV badge logo on navy">
+            <rect x="0" y="0" width="80" height="80" rx="6" fill="#F0C040"/>
+            <g transform="translate(8,6)">
+              <polygon points="32,8 44,8 50,15 50,22 44,20 40,28 36,28 32,20 26,22 26,15" fill="#003087"/>
+              <polygon points="28,28 44,28 48,42 40,50 32,50 24,42" fill="#003087"/>
+              <ellipse cx="36" cy="30" rx="12" ry="6" fill="#003087"/>
+              <polygon points="26,14 22,8 28,10" fill="#003087"/>
+              <polygon points="46,14 50,8 44,10" fill="#003087"/>
+              <circle cx="30" cy="18" r="2" fill="#F0C040"/>
+              <circle cx="42" cy="18" r="2" fill="#F0C040"/>
+            </g>
+            <text x="40" y="72" font-family="'Open Sans', sans-serif" font-weight="700" font-size="13" fill="#003087" text-anchor="middle" letter-spacing="1">ND</text>
+            <text x="96" y="30" font-family="'Open Sans', sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">NORTH DAKOTA</text>
+            <text x="96" y="52" font-family="'Open Sans', sans-serif" font-weight="300" font-size="14" fill="rgba(255,255,255,0.85)" letter-spacing="1">DEPARTMENT OF</text>
+            <text x="96" y="70" font-family="'Open Sans', sans-serif" font-weight="700" font-size="16" fill="#FFFFFF">MOTOR VEHICLES</text>
+          </svg>
+        </div>
+        <div class="swatch-label">Navy</div>
+        <button class="dl-btn" onclick="dl('v02','navy',this)">&#8659; Download</button>
+      </div>
+    </div>
+  </div>
+
+  <hr class="section-rule">
+
+  <!-- V03 -->
+  <div class="variant-block" id="v03">
+    <div class="variant-header">
+      <span class="variant-id">V03</span>
+      <span class="variant-desc">Stacked all-caps — state name / gold rule / dept name (light tracked)</span>
+    </div>
+    <div class="swatch-row">
+      <!-- White -->
+      <div class="swatch-item">
+        <div class="swatch-box on-white">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 110" width="346" height="73" role="img" aria-label="V03 stacked logo on white">
+            <text x="260" y="52" font-family="'Open Sans', sans-serif" font-weight="900" font-size="56" fill="#003087" text-anchor="middle" letter-spacing="2">NORTH DAKOTA</text>
+            <rect x="0" y="62" width="520" height="4" fill="#F0C040"/>
+            <text x="260" y="97" font-family="'Open Sans', sans-serif" font-weight="300" font-size="20" fill="#003087" text-anchor="middle" letter-spacing="8">DEPARTMENT OF MOTOR VEHICLES</text>
+          </svg>
+        </div>
+        <div class="swatch-label">White</div>
+        <button class="dl-btn" onclick="dl('v03','white',this)">&#8659; Download</button>
+      </div>
+      <!-- Navy -->
+      <div class="swatch-item">
+        <div class="swatch-box on-navy">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 110" width="346" height="73" role="img" aria-label="V03 stacked logo on navy">
+            <text x="260" y="52" font-family="'Open Sans', sans-serif" font-weight="900" font-size="56" fill="#FFFFFF" text-anchor="middle" letter-spacing="2">NORTH DAKOTA</text>
+            <rect x="0" y="62" width="520" height="4" fill="#F0C040"/>
+            <text x="260" y="97" font-family="'Open Sans', sans-serif" font-weight="300" font-size="20" fill="#FFFFFF" text-anchor="middle" letter-spacing="8">DEPARTMENT OF MOTOR VEHICLES</text>
+          </svg>
+        </div>
+        <div class="swatch-label">Navy</div>
+        <button class="dl-btn" onclick="dl('v03','navy',this)">&#8659; Download</button>
+      </div>
+      <!-- Transparent -->
+      <div class="swatch-item">
+        <div class="swatch-box on-transparent">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 110" width="346" height="73" role="img" aria-label="V03 stacked logo transparent">
+            <text x="260" y="52" font-family="'Open Sans', sans-serif" font-weight="900" font-size="56" fill="#003087" text-anchor="middle" letter-spacing="2">NORTH DAKOTA</text>
+            <rect x="0" y="62" width="520" height="4" fill="#F0C040"/>
+            <text x="260" y="97" font-family="'Open Sans', sans-serif" font-weight="300" font-size="20" fill="#003087" text-anchor="middle" letter-spacing="8">DEPARTMENT OF MOTOR VEHICLES</text>
+          </svg>
+        </div>
+        <div class="swatch-label">Transparent</div>
+        <button class="dl-btn" onclick="dl('v03','transparent',this)">&#8659; Download</button>
+      </div>
+    </div>
+  </div>
+
+  <hr class="section-rule">
+
+  <!-- V04 -->
+  <div class="variant-block" id="v04">
+    <div class="variant-header">
+      <span class="variant-id">V04</span>
+      <span class="variant-desc">Compact nav 40px — scaled down horizontal lockup for nav bars</span>
+    </div>
+    <div class="swatch-row">
+      <!-- White -->
+      <div class="swatch-item">
+        <div class="swatch-box on-white" style="min-height:64px;">
+          <!--
+            V04 layout math (compact, 30px state name):
+            "NORTH DAKOTA" at 30px ≈ 12×20 = 240px
+            LEFT_COL_WIDTH = 240
+            RULE_X = 252
+            RIGHT_COL_X = 262
+            viewBox width = 480, height = 44
+          -->
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 44" width="320" height="29" role="img" aria-label="V04 compact nav logo on white">
+            <text x="0" y="30" font-family="'Open Sans', sans-serif" font-weight="700" font-size="30" fill="#003087" letter-spacing="0.5">NORTH DAKOTA</text>
+            <rect x="252" y="2" width="3" height="40" fill="#F0C040"/>
+            <text x="262" y="17" font-family="'Open Sans', sans-serif" font-weight="300" font-size="11" fill="#003087" letter-spacing="0.3">DEPARTMENT OF</text>
+            <text x="262" y="33" font-family="'Open Sans', sans-serif" font-weight="700" font-size="14" fill="#003087">MOTOR VEHICLES</text>
+          </svg>
+        </div>
+        <div class="swatch-label">White</div>
+        <button class="dl-btn" onclick="dl('v04','white',this)">&#8659; Download</button>
+      </div>
+      <!-- Navy -->
+      <div class="swatch-item">
+        <div class="swatch-box on-navy" style="min-height:64px;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 44" width="320" height="29" role="img" aria-label="V04 compact nav logo on navy">
+            <text x="0" y="30" font-family="'Open Sans', sans-serif" font-weight="700" font-size="30" fill="#FFFFFF" letter-spacing="0.5">NORTH DAKOTA</text>
+            <rect x="252" y="2" width="3" height="40" fill="#F0C040"/>
+            <text x="262" y="17" font-family="'Open Sans', sans-serif" font-weight="300" font-size="11" fill="#FFFFFF" letter-spacing="0.3">DEPARTMENT OF</text>
+            <text x="262" y="33" font-family="'Open Sans', sans-serif" font-weight="700" font-size="14" fill="#FFFFFF">MOTOR VEHICLES</text>
+          </svg>
+        </div>
+        <div class="swatch-label">Navy</div>
+        <button class="dl-btn" onclick="dl('v04','navy',this)">&#8659; Download</button>
+      </div>
+    </div>
+  </div>
+
+  <hr class="section-rule">
+
+  <!-- V05 -->
+  <div class="variant-block" id="v05">
+    <div class="variant-header">
+      <span class="variant-id">V05</span>
+      <span class="variant-desc">Dept only — navy left rule, Motor Vehicles bold, DEPARTMENT tracked light, gold underline</span>
+    </div>
+    <div class="swatch-row">
+      <!-- White -->
+      <div class="swatch-item">
+        <div class="swatch-box on-white">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" width="270" height="60" role="img" aria-label="V05 dept-only logo on white">
+            <rect x="0" y="0" width="5" height="80" fill="#003087"/>
+            <text x="18" y="38" font-family="'Open Sans', sans-serif" font-weight="700" font-size="32" fill="#003087">Motor Vehicles</text>
+            <text x="18" y="58" font-family="'Open Sans', sans-serif" font-weight="300" font-size="14" fill="#003087" letter-spacing="6">DEPARTMENT</text>
+            <rect x="18" y="66" width="270" height="3" fill="#F0C040"/>
+          </svg>
+        </div>
+        <div class="swatch-label">White</div>
+        <button class="dl-btn" onclick="dl('v05','white',this)">&#8659; Download</button>
+      </div>
+      <!-- Navy -->
+      <div class="swatch-item">
+        <div class="swatch-box on-navy">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" width="270" height="60" role="img" aria-label="V05 dept-only logo on navy">
+            <rect x="0" y="0" width="5" height="80" fill="#F0C040"/>
+            <text x="18" y="38" font-family="'Open Sans', sans-serif" font-weight="700" font-size="32" fill="#FFFFFF">Motor Vehicles</text>
+            <text x="18" y="58" font-family="'Open Sans', sans-serif" font-weight="300" font-size="14" fill="rgba(255,255,255,0.85)" letter-spacing="6">DEPARTMENT</text>
+            <rect x="18" y="66" width="270" height="3" fill="#F0C040"/>
+          </svg>
+        </div>
+        <div class="swatch-label">Navy</div>
+        <button class="dl-btn" onclick="dl('v05','navy',this)">&#8659; Download</button>
+      </div>
+      <!-- Transparent -->
+      <div class="swatch-item">
+        <div class="swatch-box on-transparent">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" width="270" height="60" role="img" aria-label="V05 dept-only logo transparent">
+            <rect x="0" y="0" width="5" height="80" fill="#003087"/>
+            <text x="18" y="38" font-family="'Open Sans', sans-serif" font-weight="700" font-size="32" fill="#003087">Motor Vehicles</text>
+            <text x="18" y="58" font-family="'Open Sans', sans-serif" font-weight="300" font-size="14" fill="#003087" letter-spacing="6">DEPARTMENT</text>
+            <rect x="18" y="66" width="270" height="3" fill="#F0C040"/>
+          </svg>
+        </div>
+        <div class="swatch-label">Transparent</div>
+        <button class="dl-btn" onclick="dl('v05','transparent',this)">&#8659; Download</button>
+      </div>
+    </div>
+  </div>
+
+  <hr class="section-rule">
+
+  <!-- V06 -->
+  <div class="variant-block" id="v06">
+    <div class="variant-header">
+      <span class="variant-id">V06</span>
+      <span class="variant-desc">Monogram sub-variants — V06a stacked text, V06b badge wordmark, V06c circle mark</span>
+    </div>
+
+    <!-- V06a -->
+    <div class="section-label" style="margin-top: 8px;">V06a — Stacked monogram</div>
+    <div class="swatch-row">
+      <div class="swatch-item">
+        <div class="swatch-box on-white" style="min-width:160px; min-height:120px;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 130" width="150" height="108" role="img" aria-label="V06a on white">
+            <text x="90" y="78" font-family="'Open Sans', sans-serif" font-weight="900" font-size="72" fill="#003087" text-anchor="middle">ND</text>
+            <text x="90" y="103" font-family="'Open Sans', sans-serif" font-weight="500" font-size="14" fill="#003087" text-anchor="middle" letter-spacing="3">MOTOR VEHICLES</text>
+          </svg>
+        </div>
+        <div class="swatch-label">White</div>
+        <button class="dl-btn" onclick="dl('v06a','white',this)">&#8659; Download</button>
+      </div>
+      <div class="swatch-item">
+        <div class="swatch-box on-navy" style="min-width:160px; min-height:120px;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 130" width="150" height="108" role="img" aria-label="V06a on navy">
+            <text x="90" y="78" font-family="'Open Sans', sans-serif" font-weight="900" font-size="72" fill="#FFFFFF" text-anchor="middle">ND</text>
+            <text x="90" y="103" font-family="'Open Sans', sans-serif" font-weight="500" font-size="14" fill="#FFFFFF" text-anchor="middle" letter-spacing="3">MOTOR VEHICLES</text>
+          </svg>
+        </div>
+        <div class="swatch-label">Navy</div>
+        <button class="dl-btn" onclick="dl('v06a','navy',this)">&#8659; Download</button>
+      </div>
+      <div class="swatch-item">
+        <div class="swatch-box on-transparent" style="min-width:160px; min-height:120px;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 130" width="150" height="108" role="img" aria-label="V06a transparent">
+            <text x="90" y="78" font-family="'Open Sans', sans-serif" font-weight="900" font-size="72" fill="#003087" text-anchor="middle">ND</text>
+            <text x="90" y="103" font-family="'Open Sans', sans-serif" font-weight="500" font-size="14" fill="#003087" text-anchor="middle" letter-spacing="3">MOTOR VEHICLES</text>
+          </svg>
+        </div>
+        <div class="swatch-label">Transparent</div>
+        <button class="dl-btn" onclick="dl('v06a','transparent',this)">&#8659; Download</button>
+      </div>
+    </div>
+
+    <!-- V06b -->
+    <div class="section-label" style="margin-top: 24px;">V06b — Badge + wordmark</div>
+    <div class="swatch-row">
+      <div class="swatch-item">
+        <div class="swatch-box on-white">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 64" width="283" height="53" role="img" aria-label="V06b on white">
+            <rect x="0" y="0" width="100" height="64" rx="6" fill="#003087"/>
+            <text x="50" y="46" font-family="'Open Sans', sans-serif" font-weight="900" font-size="42" fill="#F0C040" text-anchor="middle">ND</text>
+            <text x="118" y="28" font-family="'Open Sans', sans-serif" font-weight="700" font-size="22" fill="#003087">NORTH DAKOTA</text>
+            <text x="118" y="52" font-family="'Open Sans', sans-serif" font-weight="600" font-size="14" fill="#003087" letter-spacing="2">MOTOR VEHICLES</text>
+          </svg>
+        </div>
+        <div class="swatch-label">White</div>
+        <button class="dl-btn" onclick="dl('v06b','white',this)">&#8659; Download</button>
+      </div>
+      <div class="swatch-item">
+        <div class="swatch-box on-navy">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 64" width="283" height="53" role="img" aria-label="V06b on navy">
+            <rect x="0" y="0" width="100" height="64" rx="6" fill="#F0C040"/>
+            <text x="50" y="46" font-family="'Open Sans', sans-serif" font-weight="900" font-size="42" fill="#003087" text-anchor="middle">ND</text>
+            <text x="118" y="28" font-family="'Open Sans', sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">NORTH DAKOTA</text>
+            <text x="118" y="52" font-family="'Open Sans', sans-serif" font-weight="600" font-size="14" fill="#FFFFFF" letter-spacing="2">MOTOR VEHICLES</text>
+          </svg>
+        </div>
+        <div class="swatch-label">Navy</div>
+        <button class="dl-btn" onclick="dl('v06b','navy',this)">&#8659; Download</button>
+      </div>
+    </div>
+
+    <!-- V06c -->
+    <div class="section-label" style="margin-top: 24px;">V06c — Circle mark</div>
+    <div class="swatch-row">
+      <div class="swatch-item">
+        <div class="swatch-box on-white" style="min-width:140px; min-height:120px;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="V06c on white">
+            <circle cx="50" cy="50" r="44" fill="none" stroke="#003087" stroke-width="3"/>
+            <text x="50" y="60" font-family="'Open Sans', sans-serif" font-weight="900" font-size="26" fill="#003087" text-anchor="middle">ND</text>
+            <circle cx="50" cy="88" r="4" fill="#F0C040"/>
+          </svg>
+        </div>
+        <div class="swatch-label">White</div>
+        <button class="dl-btn" onclick="dl('v06c','white',this)">&#8659; Download</button>
+      </div>
+      <div class="swatch-item">
+        <div class="swatch-box on-navy" style="min-width:140px; min-height:120px;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="V06c on navy">
+            <circle cx="50" cy="50" r="44" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+            <text x="50" y="60" font-family="'Open Sans', sans-serif" font-weight="900" font-size="26" fill="#FFFFFF" text-anchor="middle">ND</text>
+            <circle cx="50" cy="88" r="4" fill="#F0C040"/>
+          </svg>
+        </div>
+        <div class="swatch-label">Navy</div>
+        <button class="dl-btn" onclick="dl('v06c','navy',this)">&#8659; Download</button>
+      </div>
+      <div class="swatch-item">
+        <div class="swatch-box on-transparent" style="min-width:140px; min-height:120px;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="V06c transparent">
+            <circle cx="50" cy="50" r="44" fill="none" stroke="#003087" stroke-width="3"/>
+            <text x="50" y="60" font-family="'Open Sans', sans-serif" font-weight="900" font-size="26" fill="#003087" text-anchor="middle">ND</text>
+            <circle cx="50" cy="88" r="4" fill="#F0C040"/>
+          </svg>
+        </div>
+        <div class="swatch-label">Transparent</div>
+        <button class="dl-btn" onclick="dl('v06c','transparent',this)">&#8659; Download</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Export All -->
+  <div class="export-bar">
+    <div class="export-note">Files named <strong>NdDMV-[variant]-[background].svg</strong> — e.g. NdDMV-v01-white.svg</div>
+    <button class="export-all-btn" onclick="dlAll()">Export all SVGs</button>
+  </div>
+
+</div>
+
+<script>
+// SVG source definitions per variant/background
+const svgDefs = {
+  'v01-white': `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 80" width="690" height="80"><text x="0" y="52" font-family="Open Sans, sans-serif" font-weight="700" font-size="55" fill="#003087" letter-spacing="1">NORTH DAKOTA</text><rect x="456" y="4" width="4" height="72" fill="#F0C040"/><text x="470" y="29" font-family="Open Sans, sans-serif" font-weight="300" font-size="17" fill="#003087" letter-spacing="0.5">DEPARTMENT OF</text><text x="470" y="56" font-family="Open Sans, sans-serif" font-weight="700" font-size="24" fill="#003087">MOTOR VEHICLES</text><rect x="470" y="63" width="208" height="3" fill="#F0C040"/></svg>`,
+  'v01-navy': `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 80" width="690" height="80"><rect width="690" height="80" fill="#003087"/><text x="0" y="52" font-family="Open Sans, sans-serif" font-weight="700" font-size="55" fill="#FFFFFF" letter-spacing="1">NORTH DAKOTA</text><rect x="456" y="4" width="4" height="72" fill="#F0C040"/><text x="470" y="29" font-family="Open Sans, sans-serif" font-weight="300" font-size="17" fill="#FFFFFF" letter-spacing="0.5">DEPARTMENT OF</text><text x="470" y="56" font-family="Open Sans, sans-serif" font-weight="700" font-size="24" fill="#FFFFFF">MOTOR VEHICLES</text><rect x="470" y="63" width="208" height="3" fill="#F0C040"/></svg>`,
+  'v01-transparent': `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 80" width="690" height="80"><text x="0" y="52" font-family="Open Sans, sans-serif" font-weight="700" font-size="55" fill="#003087" letter-spacing="1">NORTH DAKOTA</text><rect x="456" y="4" width="4" height="72" fill="#F0C040"/><text x="470" y="29" font-family="Open Sans, sans-serif" font-weight="300" font-size="17" fill="#003087" letter-spacing="0.5">DEPARTMENT OF</text><text x="470" y="56" font-family="Open Sans, sans-serif" font-weight="700" font-size="24" fill="#003087">MOTOR VEHICLES</text><rect x="470" y="63" width="208" height="3" fill="#F0C040"/></svg>`,
+  'v02-white': `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 80" width="480" height="80"><rect x="0" y="0" width="80" height="80" rx="6" fill="#003087"/><polygon points="40,14 52,14 58,21 58,28 52,26 48,34 44,34 40,26 34,28 34,21" fill="#F0C040" transform="translate(8,6)"/><polygon points="36,34 52,34 56,48 48,56 40,56 32,48" fill="#F0C040" transform="translate(8,6)"/><ellipse cx="44" cy="30" rx="12" ry="6" fill="#F0C040" transform="translate(8,6)"/><text x="40" y="72" font-family="Open Sans, sans-serif" font-weight="700" font-size="13" fill="#F0C040" text-anchor="middle" letter-spacing="1">ND</text><text x="96" y="30" font-family="Open Sans, sans-serif" font-weight="700" font-size="22" fill="#003087">NORTH DAKOTA</text><text x="96" y="52" font-family="Open Sans, sans-serif" font-weight="300" font-size="14" fill="#003087" letter-spacing="1">DEPARTMENT OF</text><text x="96" y="70" font-family="Open Sans, sans-serif" font-weight="700" font-size="16" fill="#003087">MOTOR VEHICLES</text></svg>`,
+  'v02-navy': `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 80" width="480" height="80"><rect width="480" height="80" fill="#003087"/><rect x="0" y="0" width="80" height="80" rx="6" fill="#F0C040"/><polygon points="40,14 52,14 58,21 58,28 52,26 48,34 44,34 40,26 34,28 34,21" fill="#003087" transform="translate(8,6)"/><polygon points="36,34 52,34 56,48 48,56 40,56 32,48" fill="#003087" transform="translate(8,6)"/><text x="40" y="72" font-family="Open Sans, sans-serif" font-weight="700" font-size="13" fill="#003087" text-anchor="middle" letter-spacing="1">ND</text><text x="96" y="30" font-family="Open Sans, sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">NORTH DAKOTA</text><text x="96" y="52" font-family="Open Sans, sans-serif" font-weight="300" font-size="14" fill="rgba(255,255,255,0.85)" letter-spacing="1">DEPARTMENT OF</text><text x="96" y="70" font-family="Open Sans, sans-serif" font-weight="700" font-size="16" fill="#FFFFFF">MOTOR VEHICLES</text></svg>`,
+  'v03-white': `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 110" width="520" height="110"><text x="260" y="52" font-family="Open Sans, sans-serif" font-weight="900" font-size="56" fill="#003087" text-anchor="middle" letter-spacing="2">NORTH DAKOTA</text><rect x="0" y="62" width="520" height="4" fill="#F0C040"/><text x="260" y="97" font-family="Open Sans, sans-serif" font-weight="300" font-size="20" fill="#003087" text-anchor="middle" letter-spacing="8">DEPARTMENT OF MOTOR VEHICLES</text></svg>`,
+  'v03-navy': `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 110" width="520" height="110"><rect width="520" height="110" fill="#003087"/><text x="260" y="52" font-family="Open Sans, sans-serif" font-weight="900" font-size="56" fill="#FFFFFF" text-anchor="middle" letter-spacing="2">NORTH DAKOTA</text><rect x="0" y="62" width="520" height="4" fill="#F0C040"/><text x="260" y="97" font-family="Open Sans, sans-serif" font-weight="300" font-size="20" fill="#FFFFFF" text-anchor="middle" letter-spacing="8">DEPARTMENT OF MOTOR VEHICLES</text></svg>`,
+  'v03-transparent': `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 110" width="520" height="110"><text x="260" y="52" font-family="Open Sans, sans-serif" font-weight="900" font-size="56" fill="#003087" text-anchor="middle" letter-spacing="2">NORTH DAKOTA</text><rect x="0" y="62" width="520" height="4" fill="#F0C040"/><text x="260" y="97" font-family="Open Sans, sans-serif" font-weight="300" font-size="20" fill="#003087" text-anchor="middle" letter-spacing="8">DEPARTMENT OF MOTOR VEHICLES</text></svg>`,
+  'v04-white': `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 44" width="480" height="44"><text x="0" y="30" font-family="Open Sans, sans-serif" font-weight="700" font-size="30" fill="#003087" letter-spacing="0.5">NORTH DAKOTA</text><rect x="252" y="2" width="3" height="40" fill="#F0C040"/><text x="262" y="17" font-family="Open Sans, sans-serif" font-weight="300" font-size="11" fill="#003087" letter-spacing="0.3">DEPARTMENT OF</text><text x="262" y="33" font-family="Open Sans, sans-serif" font-weight="700" font-size="14" fill="#003087">MOTOR VEHICLES</text></svg>`,
+  'v04-navy': `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 44" width="480" height="44"><rect width="480" height="44" fill="#003087"/><text x="0" y="30" font-family="Open Sans, sans-serif" font-weight="700" font-size="30" fill="#FFFFFF" letter-spacing="0.5">NORTH DAKOTA</text><rect x="252" y="2" width="3" height="40" fill="#F0C040"/><text x="262" y="17" font-family="Open Sans, sans-serif" font-weight="300" font-size="11" fill="#FFFFFF" letter-spacing="0.3">DEPARTMENT OF</text><text x="262" y="33" font-family="Open Sans, sans-serif" font-weight="700" font-size="14" fill="#FFFFFF">MOTOR VEHICLES</text></svg>`,
+  'v05-white': `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" width="360" height="80"><rect x="0" y="0" width="5" height="80" fill="#003087"/><text x="18" y="38" font-family="Open Sans, sans-serif" font-weight="700" font-size="32" fill="#003087">Motor Vehicles</text><text x="18" y="58" font-family="Open Sans, sans-serif" font-weight="300" font-size="14" fill="#003087" letter-spacing="6">DEPARTMENT</text><rect x="18" y="66" width="270" height="3" fill="#F0C040"/></svg>`,
+  'v05-navy': `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" width="360" height="80"><rect width="360" height="80" fill="#003087"/><rect x="0" y="0" width="5" height="80" fill="#F0C040"/><text x="18" y="38" font-family="Open Sans, sans-serif" font-weight="700" font-size="32" fill="#FFFFFF">Motor Vehicles</text><text x="18" y="58" font-family="Open Sans, sans-serif" font-weight="300" font-size="14" fill="rgba(255,255,255,0.85)" letter-spacing="6">DEPARTMENT</text><rect x="18" y="66" width="270" height="3" fill="#F0C040"/></svg>`,
+  'v05-transparent': `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" width="360" height="80"><rect x="0" y="0" width="5" height="80" fill="#003087"/><text x="18" y="38" font-family="Open Sans, sans-serif" font-weight="700" font-size="32" fill="#003087">Motor Vehicles</text><text x="18" y="58" font-family="Open Sans, sans-serif" font-weight="300" font-size="14" fill="#003087" letter-spacing="6">DEPARTMENT</text><rect x="18" y="66" width="270" height="3" fill="#F0C040"/></svg>`,
+  'v06a-white': `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 130" width="180" height="130"><text x="90" y="78" font-family="Open Sans, sans-serif" font-weight="900" font-size="72" fill="#003087" text-anchor="middle">ND</text><text x="90" y="103" font-family="Open Sans, sans-serif" font-weight="500" font-size="14" fill="#003087" text-anchor="middle" letter-spacing="3">MOTOR VEHICLES</text></svg>`,
+  'v06a-navy': `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 130" width="180" height="130"><rect width="180" height="130" fill="#003087"/><text x="90" y="78" font-family="Open Sans, sans-serif" font-weight="900" font-size="72" fill="#FFFFFF" text-anchor="middle">ND</text><text x="90" y="103" font-family="Open Sans, sans-serif" font-weight="500" font-size="14" fill="#FFFFFF" text-anchor="middle" letter-spacing="3">MOTOR VEHICLES</text></svg>`,
+  'v06a-transparent': `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 130" width="180" height="130"><text x="90" y="78" font-family="Open Sans, sans-serif" font-weight="900" font-size="72" fill="#003087" text-anchor="middle">ND</text><text x="90" y="103" font-family="Open Sans, sans-serif" font-weight="500" font-size="14" fill="#003087" text-anchor="middle" letter-spacing="3">MOTOR VEHICLES</text></svg>`,
+  'v06b-white': `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 64" width="340" height="64"><rect x="0" y="0" width="100" height="64" rx="6" fill="#003087"/><text x="50" y="46" font-family="Open Sans, sans-serif" font-weight="900" font-size="42" fill="#F0C040" text-anchor="middle">ND</text><text x="118" y="28" font-family="Open Sans, sans-serif" font-weight="700" font-size="22" fill="#003087">NORTH DAKOTA</text><text x="118" y="52" font-family="Open Sans, sans-serif" font-weight="600" font-size="14" fill="#003087" letter-spacing="2">MOTOR VEHICLES</text></svg>`,
+  'v06b-navy': `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 64" width="340" height="64"><rect width="340" height="64" fill="#003087"/><rect x="0" y="0" width="100" height="64" rx="6" fill="#F0C040"/><text x="50" y="46" font-family="Open Sans, sans-serif" font-weight="900" font-size="42" fill="#003087" text-anchor="middle">ND</text><text x="118" y="28" font-family="Open Sans, sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">NORTH DAKOTA</text><text x="118" y="52" font-family="Open Sans, sans-serif" font-weight="600" font-size="14" fill="#FFFFFF" letter-spacing="2">MOTOR VEHICLES</text></svg>`,
+  'v06c-white': `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"><circle cx="50" cy="50" r="44" fill="none" stroke="#003087" stroke-width="3"/><text x="50" y="60" font-family="Open Sans, sans-serif" font-weight="900" font-size="26" fill="#003087" text-anchor="middle">ND</text><circle cx="50" cy="88" r="4" fill="#F0C040"/></svg>`,
+  'v06c-navy': `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"><rect width="100" height="100" fill="#003087"/><circle cx="50" cy="50" r="44" fill="none" stroke="#FFFFFF" stroke-width="3"/><text x="50" y="60" font-family="Open Sans, sans-serif" font-weight="900" font-size="26" fill="#FFFFFF" text-anchor="middle">ND</text><circle cx="50" cy="88" r="4" fill="#F0C040"/></svg>`,
+  'v06c-transparent': `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"><circle cx="50" cy="50" r="44" fill="none" stroke="#003087" stroke-width="3"/><text x="50" y="60" font-family="Open Sans, sans-serif" font-weight="900" font-size="26" fill="#003087" text-anchor="middle">ND</text><circle cx="50" cy="88" r="4" fill="#F0C040"/></svg>`,
+};
+
+function dl(variant, bg, btn) {
+  const key = variant + '-' + bg;
+  const svg = svgDefs[key];
+  if (!svg) return;
+  const blob = new Blob([svg], { type: 'image/svg+xml' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'NdDMV-' + variant + '-' + bg + '.svg';
+  a.click();
+  URL.revokeObjectURL(url);
+  btn.textContent = 'Downloaded';
+  btn.classList.add('downloaded');
+  btn.disabled = true;
+}
+
+function dlAll() {
+  const keys = Object.keys(svgDefs);
+  keys.forEach((key, i) => {
+    setTimeout(() => {
+      const svg = svgDefs[key];
+      const blob = new Blob([svg], { type: 'image/svg+xml' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'NdDMV-' + key + '.svg';
+      a.click();
+      URL.revokeObjectURL(url);
+    }, i * 120);
+  });
+}
+</script>
+</body>
+</html>

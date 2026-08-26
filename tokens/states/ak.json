@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "Alaska",
+    "abbreviation": "AK"
+  },
+  "state": {
+    "name": "Alaska",
+    "abbreviation": "AK"
+  },
+  "color": {
+    "primary": "#003087",
+    "secondary": "#FFD700",
+    "accent": "#0076D6",
+    "background": "#FFFFFF",
+    "surface": "#F0F4F8",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#CCCCCC"
+  },
+  "typography": {
+    "font-heading": "Open Sans, Arial, sans-serif",
+    "font-body": "Open Sans, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://alaska.gov",
+    "source": "inferred",
+    "notes": "Alaska.gov uses navy blue header and gold accents echoing the state flag (Big Dipper on deep blue). Open Sans observed on state digital properties."
+  }
+}

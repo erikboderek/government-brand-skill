@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "state": "Connecticut",
+    "abbreviation": "CT"
+  },
+  "state": {
+    "name": "Connecticut",
+    "abbreviation": "CT"
+  },
+  "color": {
+    "primary": "#003087",
+    "secondary": "#0057A8",
+    "accent": "#FFFFFF",
+    "background": "#FFFFFF",
+    "surface": "#EEF4FA",
+    "text-primary": "#1A1A1A",
+    "text-on-primary": "#FFFFFF",
+    "border": "#CCCCCC"
+  },
+  "typography": {
+    "font-heading": "Open Sans, Arial, sans-serif",
+    "font-body": "Open Sans, Arial, sans-serif",
+    "font-mono": null
+  },
+  "theme": {
+    "design-system-url": "https://portal.ct.gov",
+    "source": "inferred",
+    "notes": "Connecticut portal uses deep navy #003087 as primary brand color. CT state seal is deep blue. Open Sans used across CT digital properties. Sitecore CMS-based design system per portal.ct.gov/sitecore-center."
+  }
+}

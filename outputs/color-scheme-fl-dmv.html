@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Florida Department of Motor Vehicles — Color Palette</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      color-scheme: light;
+      --fl-primary: #003087;
+      --fl-secondary: #00205B;
+      --fl-accent: #F47920;
+      --fl-background: #FFFFFF;
+      --fl-surface: #F0F4F8;
+      --fl-text-primary: #1A1A1A;
+      --fl-text-on-primary: #FFFFFF;
+      --fl-border: #CCCCCC;
+      --fl-status-active: #27AE60;
+      --fl-status-expired: #C0392B;
+      --fl-status-pending: #D4860A;
+      --fl-status-inactive: #6B7280;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Open Sans', sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      background: #fafafa;
+      color: var(--fl-text-primary);
+    }
+    .page-header {
+      background: var(--fl-primary);
+      color: #fff;
+      padding: 28px 40px 24px;
+    }
+    .page-header h1 {
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+      margin-bottom: 4px;
+    }
+    .page-header-meta {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+      font-size: 13px;
+      opacity: .85;
+    }
+    .page-header-meta a {
+      color: var(--fl-accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .page-header-meta a:hover { text-decoration: underline; }
+    .source-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255,255,255,.12);
+      border: 1px solid rgba(255,255,255,.25);
+      border-radius: 20px;
+      padding: 2px 10px;
+      font-size: 12px;
+      font-weight: 500;
+    }
+    .container { max-width: 1080px; margin: 0 auto; padding: 36px 40px 60px; }
+    .section-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: var(--fl-primary);
+      margin-bottom: 16px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid var(--fl-accent);
+      display: inline-block;
+    }
+    section { margin-bottom: 48px; }
+    .swatch-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+      gap: 16px;
+    }
+    .swatch-card {
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--fl-border);
+      background: #fff;
+    }
+    .swatch-color { height: 80px; }
+    .swatch-info { padding: 10px 12px; }
+    .swatch-name { font-size: 12px; font-weight: 700; color: var(--fl-text-primary); margin-bottom: 2px; }
+    .swatch-hex { font-size: 12px; font-family: 'Courier New', monospace; color: #555; }
+    .swatch-label { font-size: 10px; color: #888; margin-top: 2px; text-transform: uppercase; letter-spacing: .6px; }
+    .type-samples { display: flex; flex-direction: column; gap: 18px; }
+    .type-row {
+      display: flex;
+      align-items: baseline;
+      gap: 24px;
+      padding: 14px 18px;
+      background: #fff;
+      border: 1px solid var(--fl-border);
+      border-radius: 8px;
+    }
+    .type-meta { min-width: 110px; font-size: 11px; color: #777; text-transform: uppercase; letter-spacing: .7px; }
+    .type-sample { color: var(--fl-text-primary); }
+    .preview-nav {
+      background: var(--fl-primary);
+      display: flex;
+      align-items: stretch;
+      border-radius: 8px 8px 0 0;
+      overflow: hidden;
+    }
+    .preview-nav-brand {
+      color: #fff;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border-right: 1px solid rgba(255,255,255,.15);
+      white-space: nowrap;
+    }
+    .nav-fl-badge {
+      display: inline-block;
+      width: 28px;
+      height: 28px;
+      background: var(--fl-accent);
+      border-radius: 4px;
+      line-height: 28px;
+      text-align: center;
+      font-size: 12px;
+      font-weight: 800;
+      color: #fff;
+    }
+    .nav-links { display: flex; align-items: stretch; list-style: none; }
+    .nav-links li a {
+      display: flex;
+      align-items: center;
+      color: rgba(255,255,255,.8);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      padding: 0 18px;
+      height: 100%;
+      position: relative;
+      transition: color .15s;
+    }
+    .nav-links li a:hover { color: #fff; }
+    .nav-links li.active a { color: #fff; }
+    .nav-links li.active a::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 3px;
+      background: var(--fl-accent);
+      border-radius: 2px 2px 0 0;
+    }
+    .preview-body {
+      background: var(--fl-surface);
+      padding: 24px;
+      border: 1px solid var(--fl-border);
+      border-top: none;
+      border-radius: 0 0 8px 8px;
+    }
+    .sub-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: #555;
+      text-transform: uppercase;
+      letter-spacing: .7px;
+      margin-bottom: 8px;
+    }
+    .btn-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 16px; }
+    .btn {
+      font-family: 'Open Sans', sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 9px 22px;
+      border-radius: 5px;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: all .15s;
+      display: inline-flex;
+      align-items: center;
+    }
+    .btn-primary { background: var(--fl-primary); color: #fff; border-color: var(--fl-primary); }
+    .btn-primary:hover { background: var(--fl-secondary); border-color: var(--fl-secondary); }
+    .btn-accent { background: var(--fl-accent); color: #fff; border-color: var(--fl-accent); }
+    .btn-accent:hover { background: #d96a10; border-color: #d96a10; }
+    .btn-ghost { background: transparent; color: var(--fl-primary); border-color: var(--fl-primary); }
+    .btn-ghost:hover { background: var(--fl-primary); color: #fff; }
+    .status-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 14px;
+      margin-top: 12px;
+    }
+    .status-card {
+      background: #fff;
+      border: 1px solid var(--fl-border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      border-left: 4px solid;
+    }
+    .status-card.active { border-left-color: var(--fl-status-active); }
+    .status-card.expired { border-left-color: var(--fl-status-expired); }
+    .status-card.pending { border-left-color: var(--fl-status-pending); }
+    .status-card.inactive { border-left-color: var(--fl-status-inactive); }
+    .card-type { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .8px; color: #555; margin-bottom: 4px; }
+    .card-main { font-size: 15px; font-weight: 700; color: var(--fl-text-primary); margin-bottom: 2px; }
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 20px;
+      margin-top: 6px;
+    }
+    .badge-active { background: #E8F8EF; color: var(--fl-status-active); }
+    .badge-expired { background: #FDECEA; color: var(--fl-status-expired); }
+    .badge-pending { background: #FEF3E2; color: var(--fl-status-pending); }
+    .badge-inactive { background: #F3F4F6; color: var(--fl-status-inactive); }
+    .status-dot { width: 7px; height: 7px; border-radius: 50%; display: inline-block; }
+    .dot-active { background: var(--fl-status-active); }
+    .dot-expired { background: var(--fl-status-expired); }
+    .dot-pending { background: var(--fl-status-pending); }
+    .dot-inactive { background: var(--fl-status-inactive); }
+    .vehicle-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--fl-border);
+      font-size: 13.5px;
+      margin-top: 12px;
+    }
+    .vehicle-table thead tr { background: var(--fl-primary); color: #fff; }
+    .vehicle-table th { padding: 11px 14px; text-align: left; font-size: 11px; font-weight: 600; letter-spacing: .7px; text-transform: uppercase; }
+    .vehicle-table td { padding: 11px 14px; border-bottom: 1px solid var(--fl-border); vertical-align: middle; }
+    .vehicle-table tbody tr:last-child td { border-bottom: none; }
+    .vehicle-table tbody tr:hover { background: var(--fl-surface); }
+    .td-status { display: flex; align-items: center; gap: 7px; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 12px; max-width: 600px; }
+    .form-group { display: flex; flex-direction: column; gap: 5px; }
+    .form-group.full { grid-column: 1 / -1; }
+    label { font-size: 12.5px; font-weight: 600; color: var(--fl-primary); }
+    input[type="text"], input[type="email"], select {
+      font-family: 'Open Sans', sans-serif;
+      font-size: 14px;
+      padding: 9px 12px;
+      border: 1.5px solid var(--fl-border);
+      border-radius: 5px;
+      outline: none;
+      transition: border-color .15s, box-shadow .15s;
+      background: #fff;
+      color: var(--fl-text-primary);
+      width: 100%;
+    }
+    input[type="text"]:focus, input[type="email"]:focus, select:focus {
+      border-color: var(--fl-primary);
+      box-shadow: 0 0 0 3px rgba(0,48,135,.15);
+    }
+    .input-hint { font-size: 11px; color: #888; }
+    .spacer-sm { margin-top: 20px; }
+    @media (max-width: 640px) {
+      .container { padding: 24px 20px 40px; }
+      .page-header { padding: 20px; }
+      .form-grid { grid-template-columns: 1fr; }
+      .form-group.full { grid-column: 1; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="page-header">
+  <h1>Florida Department of Motor Vehicles — Color Palette</h1>
+  <div class="page-header-meta">
+    <a href="https://www.myflorida.com" target="_blank" rel="noopener">Florida Digital Service ↗</a>
+    <span class="source-badge">&#x1F7E0; gov-website</span>
+    <span>FL · DMV · 2026</span>
+  </div>
+</header>
+
+<div class="container">
+
+  <section>
+    <div class="section-label">Brand Tokens</div>
+    <div class="swatch-grid">
+      <div class="swatch-card">
+        <div class="swatch-color" style="background:#003087;"></div>
+        <div class="swatch-info"><div class="swatch-name">Primary</div><div class="swatch-hex">#003087</div><div class="swatch-label">fl-primary</div></div>
+      </div>
+      <div class="swatch-card">
+        <div class="swatch-color" style="background:#00205B;"></div>
+        <div class="swatch-info"><div class="swatch-name">Secondary</div><div class="swatch-hex">#00205B</div><div class="swatch-label">fl-secondary</div></div>
+      </div>
+      <div class="swatch-card">
+        <div class="swatch-color" style="background:#F47920;"></div>
+        <div class="swatch-info"><div class="swatch-name">Accent</div><div class="swatch-hex">#F47920</div><div class="swatch-label">fl-accent</div></div>
+      </div>
+      <div class="swatch-card">
+        <div class="swatch-color" style="background:#FFFFFF; border-bottom:1px solid #e0e0e0;"></div>
+        <div class="swatch-info"><div class="swatch-name">Background</div><div class="swatch-hex">#FFFFFF</div><div class="swatch-label">fl-background</div></div>
+      </div>
+      <div class="swatch-card">
+        <div class="swatch-color" style="background:#F0F4F8;"></div>
+        <div class="swatch-info"><div class="swatch-name">Surface</div><div class="swatch-hex">#F0F4F8</div><div class="swatch-label">fl-surface</div></div>
+      </div>
+      <div class="swatch-card">
+        <div class="swatch-color" style="background:#1A1A1A;"></div>
+        <div class="swatch-info"><div class="swatch-name">Text Primary</div><div class="swatch-hex">#1A1A1A</div><div class="swatch-label">fl-text-primary</div></div>
+      </div>
+      <div class="swatch-card">
+        <div class="swatch-color" style="background:#FFFFFF; border-bottom:1px solid #e0e0e0;"></div>
+        <div class="swatch-info"><div class="swatch-name">Text on Primary</div><div class="swatch-hex">#FFFFFF</div><div class="swatch-label">fl-text-on-primary</div></div>
+      </div>
+      <div class="swatch-card">
+        <div class="swatch-color" style="background:#CCCCCC;"></div>
+        <div class="swatch-info"><div class="swatch-name">Border</div><div class="swatch-hex">#CCCCCC</div><div class="swatch-label">fl-border</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-label">DMV Semantic Extensions</div>
+    <div class="swatch-grid">
+      <div class="swatch-card">
+        <div class="swatch-color" style="background:#27AE60;"></div>
+        <div class="swatch-info"><div class="swatch-name">Status Active</div><div class="swatch-hex">#27AE60</div><div class="swatch-label">status-active</div></div>
+      </div>
+      <div class="swatch-card">
+        <div class="swatch-color" style="background:#C0392B;"></div>
+        <div class="swatch-info"><div class="swatch-name">Status Expired</div><div class="swatch-hex">#C0392B</div><div class="swatch-label">status-expired</div></div>
+      </div>
+      <div class="swatch-card">
+        <div class="swatch-color" style="background:#D4860A;"></div>
+        <div class="swatch-info"><div class="swatch-name">Status Pending</div><div class="swatch-hex">#D4860A</div><div class="swatch-label">status-pending</div></div>
+      </div>
+      <div class="swatch-card">
+        <div class="swatch-color" style="background:#6B7280;"></div>
+        <div class="swatch-info"><div class="swatch-name">Status Inactive</div><div class="swatch-hex">#6B7280</div><div class="swatch-label">status-inactive</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-label">Typography — Open Sans</div>
+    <div class="type-samples">
+      <div class="type-row">
+        <div class="type-meta">300 · Light</div>
+        <div class="type-sample" style="font-weight:300;font-size:20px;">Florida Department of Motor Vehicles</div>
+      </div>
+      <div class="type-row">
+        <div class="type-meta">400 · Regular</div>
+        <div class="type-sample" style="font-weight:400;font-size:18px;">Registration &amp; Title Services Portal</div>
+      </div>
+      <div class="type-row">
+        <div class="type-meta">500 · Medium</div>
+        <div class="type-sample" style="font-weight:500;font-size:16px;">Driver License Renewal — Online Application</div>
+      </div>
+      <div class="type-row">
+        <div class="type-meta">600 · SemiBold</div>
+        <div class="type-sample" style="font-weight:600;font-size:15px;">Vehicle registration expires 09/2026 — Renew Now</div>
+      </div>
+      <div class="type-row">
+        <div class="type-meta">700 · Bold</div>
+        <div class="type-sample" style="font-weight:700;font-size:14px;">FLORIDA DMV · STATE OF FLORIDA · OFFICIAL SERVICE</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-label">UI Preview</div>
+
+    <nav class="preview-nav">
+      <div class="preview-nav-brand">
+        <span class="nav-fl-badge">FL</span>
+        Motor Vehicles
+      </div>
+      <ul class="nav-links">
+        <li class="active"><a href="#">Registration</a></li>
+        <li><a href="#">Driver License</a></li>
+        <li><a href="#">Title Services</a></li>
+        <li><a href="#">My Account</a></li>
+      </ul>
+    </nav>
+
+    <div class="preview-body">
+
+      <div class="sub-label">Buttons</div>
+      <div class="btn-row">
+        <button class="btn btn-primary">Renew Registration</button>
+        <button class="btn btn-accent">Pay Fee</button>
+        <button class="btn btn-ghost">View Details</button>
+      </div>
+
+      <div class="sub-label spacer-sm">Registration Status Cards</div>
+      <div class="status-cards">
+        <div class="status-card active">
+          <div class="card-type">Passenger Vehicle</div>
+          <div class="card-main">2022 Honda Accord</div>
+          <div style="font-size:13px;">Plate: <strong>ABC-1234</strong></div>
+          <span class="status-badge badge-active"><span class="status-dot dot-active"></span>Active</span>
+        </div>
+        <div class="status-card expired">
+          <div class="card-type">Commercial Truck</div>
+          <div class="card-main">2018 Ford F-250</div>
+          <div style="font-size:13px;">Plate: <strong>XYZ-5678</strong></div>
+          <span class="status-badge badge-expired"><span class="status-dot dot-expired"></span>Expired</span>
+        </div>
+        <div class="status-card pending">
+          <div class="card-type">Motorcycle</div>
+          <div class="card-main">2023 Harley-Davidson</div>
+          <div style="font-size:13px;">Plate: <strong>MTC-9900</strong></div>
+          <span class="status-badge badge-pending"><span class="status-dot dot-pending"></span>Pending Review</span>
+        </div>
+        <div class="status-card inactive">
+          <div class="card-type">Trailer</div>
+          <div class="card-main">2015 Utility Trailer</div>
+          <div style="font-size:13px;">Plate: <strong>TRL-4421</strong></div>
+          <span class="status-badge badge-inactive"><span class="status-dot dot-inactive"></span>Inactive</span>
+        </div>
+      </div>
+
+      <div class="sub-label spacer-sm">Vehicle Data Table</div>
+      <table class="vehicle-table">
+        <thead>
+          <tr>
+            <th>Plate</th>
+            <th>Make / Model</th>
+            <th>Year</th>
+            <th>Expires</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>ABC-1234</strong></td><td>Honda Accord</td><td>2022</td><td>09/2026</td>
+            <td><span class="td-status"><span class="status-dot dot-active"></span>Active</span></td>
+          </tr>
+          <tr>
+            <td><strong>XYZ-5678</strong></td><td>Ford F-250</td><td>2018</td><td>03/2025</td>
+            <td><span class="td-status"><span class="status-dot dot-expired"></span>Expired</span></td>
+          </tr>
+          <tr>
+            <td><strong>MTC-9900</strong></td><td>Harley-Davidson Street</td><td>2023</td><td>—</td>
+            <td><span class="td-status"><span class="status-dot dot-pending"></span>Pending</span></td>
+          </tr>
+          <tr>
+            <td><strong>TRL-4421</strong></td><td>Utility Trailer</td><td>2015</td><td>01/2024</td>
+            <td><span class="td-status"><span class="status-dot dot-inactive"></span>Inactive</span></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="sub-label spacer-sm">Form Inputs</div>
+      <form onsubmit="return false;">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="plate">License Plate Number</label>
+            <input type="text" id="plate" placeholder="ABC-1234" />
+          </div>
+          <div class="form-group">
+            <label for="vin">VIN (last 8)</label>
+            <input type="text" id="vin" placeholder="XXXXXXXX" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="you@example.com" />
+            <span class="input-hint">Confirmation will be sent here</span>
+          </div>
+          <div class="form-group">
+            <label for="vtype">Vehicle Type</label>
+            <select id="vtype">
+              <option>Passenger Vehicle</option>
+              <option>Commercial Truck</option>
+              <option>Motorcycle</option>
+              <option>Trailer</option>
+            </select>
+          </div>
+          <div class="form-group full">
+            <label for="address">Mailing Address</label>
+            <input type="text" id="address" placeholder="123 Main St, Tallahassee, FL 32301" />
+          </div>
+        </div>
+        <div class="btn-row" style="margin-top:16px;">
+          <button class="btn btn-primary" type="submit">Submit Application</button>
+          <button class="btn btn-ghost" type="reset">Clear Form</button>
+        </div>
+      </form>
+
+    </div>
+  </section>
+
+</div>
+</body>
+</html>
