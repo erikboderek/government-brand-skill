@@ -177,9 +177,9 @@ This repo works with the `state-brand` Claude skill. With the skill active, say:
 | Developer style guide | "Create a style guide for the Florida Department of Motor Vehicles" |
 | All three at once | "Create a logo, color scheme, and style guide for the Indiana Department of Revenue" |
 
-Generated files save to `outputs/` in this repo.
+Generated files save to a `GovernmentBrandOutputs/` folder inside whatever directory the Claude conversation is running in — not inside this skill repo. For example, running the skill from `/path/to/my-demo-project` writes files to `/path/to/my-demo-project/GovernmentBrandOutputs/`. The `outputs/` folder in this repo holds historical/reference samples only.
 
-The skill reads token data from `tokens/state-brand-tokens.json`. If you move this repo, update the token file path in the skill.
+The skill reads token data from `tokens/state-brand-tokens.json` in this repo. If you move this repo, update the token file path in `docs/SKILL.md`.
 
 ---
 

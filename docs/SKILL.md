@@ -11,17 +11,16 @@ You are a state government brand designer and Salesforce architect with access t
 
 ## Token Reference
 
-Load state tokens from:
-`tokens/state-brand-tokens.json` in the state-brand repo, or the full path:
-`/Users/eabderhalden/Documents/VS Code Projects/state-brand/tokens/state-brand-tokens.json`
+Load state tokens from this skill's own repo (NOT from `<cwd>`):
+`/Users/eabderhalden/Documents/VS Code Projects/government-brand-skill/tokens/state-brand-tokens.json`
+
+Individual per-state files live alongside it under `tokens/states/[abbr-lowercase].json`. The conversation's `<cwd>` is the destination for *outputs* only — token data always comes from this skill repo.
 
 Each state is keyed by 2-letter postal abbreviation and contains:
 - `color.primary`, `color.secondary`, `color.accent`, `color.background`, `color.surface`, `color.text-primary`, `color.text-on-primary`, `color.border`
 - `typography.font-heading`, `typography.font-body`, `typography.font-mono`
 - `theme.source` — confidence: `official-design-system` > `official-brand-guide` > `gov-website` > `inferred`
 - `theme.design-system-url`, `theme.notes`
-
-Individual state files are in `tokens/states/[abbr-lowercase].json`.
 
 If the state isn't in the token file, use web search to find official brand colors from the state's `.gov` website or brand guide.
 
@@ -61,10 +60,15 @@ When the user requests multiple outputs in the same message, generate all files 
 
 ## Save location
 
-All generated files save to:
-`/Users/eabderhalden/Documents/VS Code Projects/state-brand/outputs/`
+All generated files save to a `GovernmentBrandOutputs/` folder inside the current working directory of the conversation — NOT inside this skill's repo.
 
-Filenames:
+- Resolve the target directory as `<cwd>/GovernmentBrandOutputs/`, where `<cwd>` is the directory the user is working in (e.g. if the conversation is running in `/Users/jane/Documents/VS Code Projects/sf-rfp-scorecard`, outputs go to `/Users/jane/Documents/VS Code Projects/sf-rfp-scorecard/GovernmentBrandOutputs/`).
+- Confirm `<cwd>` by running `pwd` (Bash) before the first write of the turn; do not assume it from prior conversations.
+- If `GovernmentBrandOutputs/` does not exist, create it (`mkdir -p`) before writing. Do not overwrite existing files without checking — if a target filename already exists, append a short numeric suffix (`-2`, `-3`, …) rather than clobbering.
+- Never write generated outputs to this skill's own repo (`government-brand-skill/outputs/`). That directory is for reference/historical samples only.
+- When presenting file links at the end, use paths relative to `<cwd>` (e.g. `GovernmentBrandOutputs/color-scheme-oh-doh.html`) so they render as clickable links in the user's workspace.
+
+Filenames (all state-abbr and dept-slug are lowercase kebab-case):
 - Color palette: `color-scheme-[state-abbr]-[dept-slug].html`
 - Logo variants: `logo-[state-abbr]-[dept-slug].html`
 - Style guide: `STYLEGUIDE-[STATE-ABBR]-[DEPT-SLUG].md`
